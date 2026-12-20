@@ -1896,9 +1896,9 @@
       "code": "US",
       "nameRu": "США",
       "nameEn": "United States",
-      "slug": "united-states",
-      "urlRu": "https://esims.host/destinations/united-states",
-      "urlEn": "https://esims.host/en/destinations/united-states",
+      "slug": "usa",
+      "urlRu": "https://esims.host/destinations/usa",
+      "urlEn": "https://esims.host/en/destinations/usa",
       "planCount": 38,
       "fromRetailRub": 38,
       "fromSbpRub": 42,
@@ -1953,9 +1953,9 @@
       "code": "GB",
       "nameRu": "Великобритания",
       "nameEn": "United Kingdom",
-      "slug": "united-kingdom",
-      "urlRu": "https://esims.host/destinations/united-kingdom",
-      "urlEn": "https://esims.host/en/destinations/united-kingdom",
+      "slug": "uk",
+      "urlRu": "https://esims.host/destinations/uk",
+      "urlEn": "https://esims.host/en/destinations/uk",
       "planCount": 19,
       "fromRetailRub": 38,
       "fromSbpRub": 42,
@@ -2133,63 +2133,6 @@
       }
     },
     {
-      "code": "AS-20",
-      "nameRu": "Азия (20 зон)",
-      "nameEn": "Asia (20 areas)",
-      "slug": "as-20",
-      "urlRu": "https://esims.host/destinations/as-20",
-      "urlEn": "https://esims.host/en/destinations/as-20",
-      "planCount": 9,
-      "fromRetailRub": 316,
-      "fromSbpRub": 342,
-      "operators": [
-        "AirTel",
-        "CTM",
-        "CelcomDigi",
-        "China Telecom",
-        "China Unicom",
-        "DTAC"
-      ],
-      "speeds": [
-        "3G",
-        "4G",
-        "5G"
-      ],
-      "topUpSupported": true,
-      "tiers": {
-        "1gb_7d": {
-          "days": 7,
-          "retailRub": 316,
-          "sbpRub": 342,
-          "cardRub": 345
-        },
-        "3gb_15d": {
-          "days": 15,
-          "retailRub": 780,
-          "sbpRub": 843,
-          "cardRub": 851
-        },
-        "5gb_30d": {
-          "days": 30,
-          "retailRub": 1192,
-          "sbpRub": 1288,
-          "cardRub": 1300
-        },
-        "10gb_30d": {
-          "days": 30,
-          "retailRub": 2016,
-          "sbpRub": 2178,
-          "cardRub": 2198
-        },
-        "20gb_30d": {
-          "days": 30,
-          "retailRub": 3505,
-          "sbpRub": 3786,
-          "cardRub": 3821
-        }
-      }
-    },
-    {
       "code": "SEA-8",
       "nameRu": "Юго-Восточная Азия (8 зон)",
       "nameEn": "Southeast Asia (8 areas)",
@@ -2248,179 +2191,6 @@
           "retailRub": 139,
           "sbpRub": 151,
           "cardRub": 152
-        }
-      }
-    },
-    {
-      "code": "ME-6",
-      "nameRu": "Ближний Восток (6 зон)",
-      "nameEn": "Middle East (6 areas)",
-      "slug": "me-6",
-      "urlRu": "https://esims.host/destinations/me-6",
-      "urlEn": "https://esims.host/en/destinations/me-6",
-      "planCount": 8,
-      "fromRetailRub": 226,
-      "fromSbpRub": 245,
-      "operators": [
-        "Asia Cell",
-        "Du",
-        "Etisalat",
-        "Korek",
-        "Mobily",
-        "Ooredoo"
-      ],
-      "speeds": [
-        "4G",
-        "5G"
-      ],
-      "topUpSupported": true,
-      "tiers": {
-        "1gb_7d": {
-          "days": 7,
-          "retailRub": 288,
-          "sbpRub": 312,
-          "cardRub": 314
-        },
-        "3gb_15d": {
-          "days": 30,
-          "retailRub": 852,
-          "sbpRub": 921,
-          "cardRub": 929
-        },
-        "5gb_30d": {
-          "days": 30,
-          "retailRub": 1352,
-          "sbpRub": 1461,
-          "cardRub": 1474
-        },
-        "10gb_30d": {
-          "days": 30,
-          "retailRub": 2754,
-          "sbpRub": 2975,
-          "cardRub": 3002
-        },
-        "1gb_per_day": {
-          "days": 1,
-          "retailRub": 363,
-          "sbpRub": 393,
-          "cardRub": 396
-        }
-      }
-    },
-    {
-      "code": "NA-3",
-      "nameRu": "Северная Америка (3 зоны)",
-      "nameEn": "North America (3 areas)",
-      "slug": "na-3",
-      "urlRu": "https://esims.host/destinations/na-3",
-      "urlEn": "https://esims.host/en/destinations/na-3",
-      "planCount": 19,
-      "fromRetailRub": 142,
-      "fromSbpRub": 154,
-      "operators": [
-        "AT&T",
-        "Movistar",
-        "Rogers Wireless",
-        "Verizon"
-      ],
-      "speeds": [
-        "4G",
-        "5G"
-      ],
-      "topUpSupported": true,
-      "tiers": {
-        "1gb_7d": {
-          "days": 7,
-          "retailRub": 248,
-          "sbpRub": 268,
-          "cardRub": 271
-        },
-        "3gb_15d": {
-          "days": 15,
-          "retailRub": 661,
-          "sbpRub": 714,
-          "cardRub": 721
-        },
-        "5gb_30d": {
-          "days": 30,
-          "retailRub": 1102,
-          "sbpRub": 1191,
-          "cardRub": 1202
-        },
-        "10gb_30d": {
-          "days": 30,
-          "retailRub": 1903,
-          "sbpRub": 2056,
-          "cardRub": 2075
-        },
-        "20gb_30d": {
-          "days": 30,
-          "retailRub": 3192,
-          "sbpRub": 3448,
-          "cardRub": 3480
-        },
-        "1gb_per_day": {
-          "days": 1,
-          "retailRub": 235,
-          "sbpRub": 254,
-          "cardRub": 257
-        }
-      }
-    },
-    {
-      "code": "AUNZ-2",
-      "nameRu": "Австралия и Новая Зеландия",
-      "nameEn": "Australia & New Zealand",
-      "slug": "aunz-2",
-      "urlRu": "https://esims.host/destinations/aunz-2",
-      "urlEn": "https://esims.host/en/destinations/aunz-2",
-      "planCount": 15,
-      "fromRetailRub": 111,
-      "fromSbpRub": 120,
-      "operators": [
-        "Optus",
-        "Spark"
-      ],
-      "speeds": [
-        "5G"
-      ],
-      "topUpSupported": true,
-      "tiers": {
-        "1gb_7d": {
-          "days": 7,
-          "retailRub": 191,
-          "sbpRub": 207,
-          "cardRub": 209
-        },
-        "3gb_15d": {
-          "days": 15,
-          "retailRub": 511,
-          "sbpRub": 552,
-          "cardRub": 557
-        },
-        "5gb_30d": {
-          "days": 30,
-          "retailRub": 852,
-          "sbpRub": 921,
-          "cardRub": 929
-        },
-        "10gb_30d": {
-          "days": 30,
-          "retailRub": 1583,
-          "sbpRub": 1710,
-          "cardRub": 1726
-        },
-        "20gb_30d": {
-          "days": 30,
-          "retailRub": 2904,
-          "sbpRub": 3137,
-          "cardRub": 3166
-        },
-        "1gb_per_day": {
-          "days": 1,
-          "retailRub": 161,
-          "sbpRub": 174,
-          "cardRub": 176
         }
       }
     }

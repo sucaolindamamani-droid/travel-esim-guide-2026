@@ -32,12 +32,8 @@ QA,Катар,Qatar,57,62,204,488,788,1436,2813,222,yes,5G,ooredoo,https://esims
 OM,Оман,Oman,113,123,218,515,832,1579,3110,191,yes,5G,Omantel,https://esims.host/destinations/oman,https://esims.host/en/destinations/oman
 MA,Марокко,Morocco,38,42,161,429,680,1179,1961,164,yes,4G/5G,"IAM, Orange Morocco",https://esims.host/destinations/morocco,https://esims.host/en/destinations/morocco
 MV,Мальдивы,Maldives,735,794,894,2556,4293,7342,14082,794,yes,4G,Dhiraagu,https://esims.host/destinations/maldives,https://esims.host/en/destinations/maldives
-US,США,United States,38,42,105,272,438,818,1475,93,yes,5G,"AT&T, Verizon",https://esims.host/destinations/united-states,https://esims.host/en/destinations/united-states
-GB,Великобритания,United Kingdom,38,42,78,204,322,579,1029,74,yes,4G/5G,"3, O2, Vodafone",https://esims.host/destinations/united-kingdom,https://esims.host/en/destinations/united-kingdom
+US,США,United States,38,42,105,272,438,818,1475,93,yes,5G,"AT&T, Verizon",https://esims.host/destinations/usa,https://esims.host/en/destinations/usa
+GB,Великобритания,United Kingdom,38,42,78,204,322,579,1029,74,yes,4G/5G,"3, O2, Vodafone",https://esims.host/destinations/uk,https://esims.host/en/destinations/uk
 EU-35,Европа (35 зон),Europe (35 areas),78,85,85,223,370,728,1479,93,yes,4G/5G,"3, 7acht, A1.net, Base, DNA, Eir",https://esims.host/destinations/eu-35,https://esims.host/en/destinations/eu-35
 EU-33,Европа (33 зоны),Europe (33 areas),81,88,88,229,382,793,1528,97,yes,4G/5G,"3, A1, Base, Digi.Mobil, Elisa, Epic",https://esims.host/destinations/eu-33,https://esims.host/en/destinations/eu-33
-AS-20,Азия (20 зон),Asia (20 areas),316,342,342,843,1288,2178,3786,,yes,3G/4G/5G,"AirTel, CTM, CelcomDigi, China Telecom, China Unicom, DTAC",https://esims.host/destinations/as-20,https://esims.host/en/destinations/as-20
 SEA-8,Юго-Восточная Азия (8 зон),Southeast Asia (8 areas),126,137,137,360,601,1096,2250,151,yes,4G/5G,"AIS, CelcomDigi, Cellcard, DTAC, ETL(Best Telecom), Globe",https://esims.host/destinations/sea-8,https://esims.host/en/destinations/sea-8
-ME-6,Ближний Восток (6 зон),Middle East (6 areas),226,245,312,921,1461,2975,,393,yes,4G/5G,"Asia Cell, Du, Etisalat, Korek, Mobily, Ooredoo",https://esims.host/destinations/me-6,https://esims.host/en/destinations/me-6
-NA-3,Северная Америка (3 зоны),North America (3 areas),142,154,268,714,1191,2056,3448,254,yes,4G/5G,"AT&T, Movistar, Rogers Wireless, Verizon",https://esims.host/destinations/na-3,https://esims.host/en/destinations/na-3
-AUNZ-2,Австралия и Новая Зеландия,Australia & New Zealand,111,120,207,552,921,1710,3137,174,yes,5G,"Optus, Spark",https://esims.host/destinations/aunz-2,https://esims.host/en/destinations/aunz-2

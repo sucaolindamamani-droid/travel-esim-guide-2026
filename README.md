@@ -1,6 +1,6 @@
 # Travel eSIM Guide & Prices 2026 — Open Dataset (RU / EN)
 
-Открытый справочник реальных цен на туристические eSIM для **42 популярных стран и регионов** с оплатой из России (СБП, банковские карты РФ, Telegram Stars), списком местных операторов и практическим гайдом по настройке на iPhone и Android.
+Открытый справочник реальных цен на туристические eSIM для **38 популярных стран и регионов** с оплатой из России (СБП, банковские карты РФ, Telegram Stars), списком местных операторов и практическим гайдом по настройке на iPhone и Android.
 
 > **English version:** [README.en.md](README.en.md)  
 > **Обновлено:** `2026-12-20` · Курс ЦБ РФ: **`83.4458 ₽/$`** (на `19.12.2026`)  
@@ -10,7 +10,7 @@
 
 ---
 
-## Цены на eSIM для 42 направлений (декабрь 2026, с СБП +8%)
+## Цены на eSIM для 38 направлений (декабрь 2026, с СБП +8%)
 
 | Направление | Код | 1 ГБ / 7 дн. | 3 ГБ / 15–30 дн. | 5 ГБ / 30 дн. | 10 ГБ / 30 дн. | 20 ГБ / 30 дн. | Основные сети |
 |---|---|---:|---:|---:|---:|---:|---|
@@ -47,15 +47,11 @@
 | [Оман](https://esims.host/destinations/oman) | `OM` | 218 ₽ | 515 ₽ | 832 ₽ | 1 579 ₽ | 3 110 ₽ | Omantel |
 | [Марокко](https://esims.host/destinations/morocco) | `MA` | 161 ₽ | 429 ₽ | 680 ₽ | 1 179 ₽ | 1 961 ₽ | IAM, Orange Morocco |
 | [Мальдивы](https://esims.host/destinations/maldives) | `MV` | 894 ₽ | 2 556 ₽ | 4 293 ₽ | 7 342 ₽ | 14 082 ₽ | Dhiraagu |
-| [США](https://esims.host/destinations/united-states) | `US` | 105 ₽ | 272 ₽ | 438 ₽ | 818 ₽ | 1 475 ₽ | AT&T, Verizon |
-| [Великобритания](https://esims.host/destinations/united-kingdom) | `GB` | 78 ₽ | 204 ₽ | 322 ₽ | 579 ₽ | 1 029 ₽ | 3, O2, Vodafone |
+| [США](https://esims.host/destinations/usa) | `US` | 105 ₽ | 272 ₽ | 438 ₽ | 818 ₽ | 1 475 ₽ | AT&T, Verizon |
+| [Великобритания](https://esims.host/destinations/uk) | `GB` | 78 ₽ | 204 ₽ | 322 ₽ | 579 ₽ | 1 029 ₽ | 3, O2, Vodafone |
 | [Европа (35 зон)](https://esims.host/destinations/eu-35) | `EU-35` | 85 ₽ | 223 ₽ | 370 ₽ | 728 ₽ | 1 479 ₽ | 3, 7acht, A1.net |
 | [Европа (33 зоны)](https://esims.host/destinations/eu-33) | `EU-33` | 88 ₽ | 229 ₽ | 382 ₽ | 793 ₽ | 1 528 ₽ | 3, A1, Base |
-| [Азия (20 зон)](https://esims.host/destinations/as-20) | `AS-20` | 342 ₽ | 843 ₽ | 1 288 ₽ | 2 178 ₽ | 3 786 ₽ | AirTel, CTM, CelcomDigi |
 | [Юго-Восточная Азия (8 зон)](https://esims.host/destinations/sea-8) | `SEA-8` | 137 ₽ | 360 ₽ | 601 ₽ | 1 096 ₽ | 2 250 ₽ | AIS, CelcomDigi, Cellcard |
-| [Ближний Восток (6 зон)](https://esims.host/destinations/me-6) | `ME-6` | 312 ₽ | 921 ₽ | 1 461 ₽ | 2 975 ₽ | — | Asia Cell, Du, Etisalat |
-| [Северная Америка (3 зоны)](https://esims.host/destinations/na-3) | `NA-3` | 268 ₽ | 714 ₽ | 1 191 ₽ | 2 056 ₽ | 3 448 ₽ | AT&T, Movistar, Rogers Wireless |
-| [Австралия и Новая Зеландия](https://esims.host/destinations/aunz-2) | `AUNZ-2` | 207 ₽ | 552 ₽ | 921 ₽ | 1 710 ₽ | 3 137 ₽ | Optus, Spark |
 
 Полный каталог 200+ стран и калькулятор трафика под маршрут: [esims.host/planner](https://esims.host/planner).
 

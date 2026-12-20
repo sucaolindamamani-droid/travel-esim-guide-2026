@@ -1,6 +1,6 @@
 # Travel eSIM Guide & Prices 2026 — Open Dataset (EN / RU)
 
-Open dataset and practical guide comparing real travel eSIM retail prices across **42 popular destinations and regional bundles** (with local carrier networks, dual-SIM setup instructions, iOS `Activating...` troubleshooting, and SBP/card/Telegram Stars payment fees).
+Open dataset and practical guide comparing real travel eSIM retail prices across **38 popular destinations and regional bundles** (with local carrier networks, dual-SIM setup instructions, iOS `Activating...` troubleshooting, and SBP/card/Telegram Stars payment fees).
 
 > **Русская версия:** [README.md](README.md)  
 > **Updated:** `2026-12-20` · CBR USD/RUB FX rate: **`83.4458`** (date `19.12.2026`)  
@@ -10,7 +10,7 @@ Prices below include the **SBP payment gateway fee (+8%)** on top of catalog ret
 
 ---
 
-## Travel eSIM Prices for 42 Destinations (December 2026, incl. SBP +8%)
+## Travel eSIM Prices for 38 Destinations (December 2026, incl. SBP +8%)
 
 | Destination | Code | 1 GB / 7d | 3 GB / 15–30d | 5 GB / 30d | 10 GB / 30d | 20 GB / 30d | Local Networks |
 |---|---|---:|---:|---:|---:|---:|---|
@@ -47,15 +47,11 @@ Prices below include the **SBP payment gateway fee (+8%)** on top of catalog ret
 | [Oman](https://esims.host/en/destinations/oman) | `OM` | 218 RUB | 515 RUB | 832 RUB | 1 579 RUB | 3 110 RUB | Omantel |
 | [Morocco](https://esims.host/en/destinations/morocco) | `MA` | 161 RUB | 429 RUB | 680 RUB | 1 179 RUB | 1 961 RUB | IAM, Orange Morocco |
 | [Maldives](https://esims.host/en/destinations/maldives) | `MV` | 894 RUB | 2 556 RUB | 4 293 RUB | 7 342 RUB | 14 082 RUB | Dhiraagu |
-| [United States](https://esims.host/en/destinations/united-states) | `US` | 105 RUB | 272 RUB | 438 RUB | 818 RUB | 1 475 RUB | AT&T, Verizon |
-| [United Kingdom](https://esims.host/en/destinations/united-kingdom) | `GB` | 78 RUB | 204 RUB | 322 RUB | 579 RUB | 1 029 RUB | 3, O2, Vodafone |
+| [United States](https://esims.host/en/destinations/usa) | `US` | 105 RUB | 272 RUB | 438 RUB | 818 RUB | 1 475 RUB | AT&T, Verizon |
+| [United Kingdom](https://esims.host/en/destinations/uk) | `GB` | 78 RUB | 204 RUB | 322 RUB | 579 RUB | 1 029 RUB | 3, O2, Vodafone |
 | [Europe (35 areas)](https://esims.host/en/destinations/eu-35) | `EU-35` | 85 RUB | 223 RUB | 370 RUB | 728 RUB | 1 479 RUB | 3, 7acht, A1.net |
 | [Europe (33 areas)](https://esims.host/en/destinations/eu-33) | `EU-33` | 88 RUB | 229 RUB | 382 RUB | 793 RUB | 1 528 RUB | 3, A1, Base |
-| [Asia (20 areas)](https://esims.host/en/destinations/as-20) | `AS-20` | 342 RUB | 843 RUB | 1 288 RUB | 2 178 RUB | 3 786 RUB | AirTel, CTM, CelcomDigi |
 | [Southeast Asia (8 areas)](https://esims.host/en/destinations/sea-8) | `SEA-8` | 137 RUB | 360 RUB | 601 RUB | 1 096 RUB | 2 250 RUB | AIS, CelcomDigi, Cellcard |
-| [Middle East (6 areas)](https://esims.host/en/destinations/me-6) | `ME-6` | 312 RUB | 921 RUB | 1 461 RUB | 2 975 RUB | — | Asia Cell, Du, Etisalat |
-| [North America (3 areas)](https://esims.host/en/destinations/na-3) | `NA-3` | 268 RUB | 714 RUB | 1 191 RUB | 2 056 RUB | 3 448 RUB | AT&T, Movistar, Rogers Wireless |
-| [Australia & New Zealand](https://esims.host/en/destinations/aunz-2) | `AUNZ-2` | 207 RUB | 552 RUB | 921 RUB | 1 710 RUB | 3 137 RUB | Optus, Spark |
 
 Browse all 200+ destinations and the multi-country trip planner at [esims.host/en/planner](https://esims.host/en/planner).
 
