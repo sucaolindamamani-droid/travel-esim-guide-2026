@@ -24,3 +24,7 @@
 - https://esims.host/help
 - https://esims.host/en/help
 - https://esims.host/llms.txt
+
+## Web version
+- https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/
+- https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/sitemap.xml

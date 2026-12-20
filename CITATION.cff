@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Travel eSIM prices 2026: open dataset for 38 destinations (RU/EN)"
+type: dataset
+authors:
+  - name: "eSIMs.Host"
+    website: "https://esims.host"
+date-released: "2026-12-20"
+license: CC-BY-4.0
+url: "https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/"
+repository-code: "https://github.com/sucaolindamamani-droid/travel-esim-guide-2026"
+keywords: [esim, travel, pricing, dataset, russia, sbp]

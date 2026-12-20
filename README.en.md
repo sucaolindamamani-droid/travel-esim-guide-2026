@@ -74,3 +74,9 @@ Browse all 200+ destinations and the multi-country trip planner at [esims.host/e
 ## License
 
 Licensed under [CC BY 4.0](LICENSE) — free to reuse and cite with attribution to `esims.host`.
+
+## Website and citation
+
+Web version with Dataset/FAQ structured data: https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/
+
+How to cite: see [CITATION.cff](CITATION.cff). Topics: travel eSIM prices 2026, eSIM for Thailand, Turkey, Egypt, Vietnam, Europe, pay with SBP.
