@@ -1,0 +1,26 @@
+# Travel eSIM Guide & Prices 2026 (Open Dataset)
+
+> Verified public retail travel eSIM pricing dataset for 42 destinations & regional bundles (updated 2026-12-20, CBR USD/RUB=83.4458 as of 19.12.2026). Includes honest payment gateway fees (SBP +8%, bank card +9%) and local carrier networks. Source: https://esims.host
+
+## Files
+- [README.md](README.md): Russian summary & live pricing table for 42 destinations
+- [README.en.md](README.en.md): English summary & live pricing table for 42 destinations
+- [data/prices-2026-12.csv](data/prices-2026-12.csv): Machine-readable CSV dataset
+- [data/prices-2026-12.json](data/prices-2026-12.json): Structured JSON dataset
+- [guides/iphone-android-setup.md](guides/iphone-android-setup.md): iOS/Android dual-SIM setup & "Activating…" troubleshooting
+- [guides/devices-compatibility.md](guides/devices-compatibility.md): Smartphone eSIM compatibility & EID check
+- [guides/payment-from-russia.md](guides/payment-from-russia.md): SBP / card / Telegram Stars & provider comparison
+
+## Canonical Live Pages
+- https://esims.host/destinations
+- https://esims.host/en/destinations
+- https://esims.host/compare
+- https://esims.host/en/compare
+- https://esims.host/unlimited
+- https://esims.host/en/unlimited
+- https://esims.host/payment/sbp
+- https://esims.host/en/payment
+- https://esims.host/devices
+- https://esims.host/help
+- https://esims.host/en/help
+- https://esims.host/llms.txt

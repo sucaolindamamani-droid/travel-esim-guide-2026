@@ -1,0 +1,2428 @@
+{
+  "updatedAtUtc": "2026-12-20T20:03:26.200023+00:00",
+  "cbrFxDate": "19.12.2026",
+  "usdRubRate": 83.4458,
+  "currency": "RUB",
+  "paymentFeesNote": "SBP adds +8%, Russian bank card adds +9% on top of retail price. Telegram Stars also supported.",
+  "source": "https://esims.host/destinations",
+  "destinations": [
+    {
+      "code": "TH",
+      "nameRu": "Таиланд",
+      "nameEn": "Thailand",
+      "slug": "thailand",
+      "urlRu": "https://esims.host/destinations/thailand",
+      "urlEn": "https://esims.host/en/destinations/thailand",
+      "planCount": 35,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "AIS",
+        "DTAC",
+        "True Move",
+        "TrueMove H"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 88,
+          "sbpRub": 96,
+          "cardRub": 96
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 213,
+          "sbpRub": 231,
+          "cardRub": 233
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 338,
+          "sbpRub": 366,
+          "cardRub": 369
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 589,
+          "sbpRub": 637,
+          "cardRub": 643
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1102,
+          "sbpRub": 1191,
+          "cardRub": 1202
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 101,
+          "sbpRub": 110,
+          "cardRub": 111
+        }
+      }
+    },
+    {
+      "code": "TR",
+      "nameRu": "Турция",
+      "nameEn": "Turkey",
+      "slug": "turkey",
+      "urlRu": "https://esims.host/destinations/turkey",
+      "urlEn": "https://esims.host/en/destinations/turkey",
+      "planCount": 31,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Avea/Türk Telekom",
+        "Vodafone"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 58,
+          "sbpRub": 63,
+          "cardRub": 64
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 166,
+          "sbpRub": 180,
+          "cardRub": 181
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 211,
+          "sbpRub": 228,
+          "cardRub": 230
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 366,
+          "sbpRub": 396,
+          "cardRub": 399
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 651,
+          "sbpRub": 704,
+          "cardRub": 710
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 53,
+          "sbpRub": 58,
+          "cardRub": 58
+        }
+      }
+    },
+    {
+      "code": "VN",
+      "nameRu": "Вьетнам",
+      "nameEn": "Vietnam",
+      "slug": "vietnam",
+      "urlRu": "https://esims.host/destinations/vietnam",
+      "urlEn": "https://esims.host/en/destinations/vietnam",
+      "planCount": 39,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "MobiFone",
+        "Viettel Mobile",
+        "Vinaphone"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 107,
+          "sbpRub": 116,
+          "cardRub": 117
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 126,
+          "sbpRub": 137,
+          "cardRub": 138
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 210,
+          "sbpRub": 227,
+          "cardRub": 229
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 382,
+          "sbpRub": 413,
+          "cardRub": 417
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 785,
+          "sbpRub": 848,
+          "cardRub": 856
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 101,
+          "sbpRub": 110,
+          "cardRub": 111
+        }
+      }
+    },
+    {
+      "code": "EG",
+      "nameRu": "Египет",
+      "nameEn": "Egypt",
+      "slug": "egypt",
+      "urlRu": "https://esims.host/destinations/egypt",
+      "urlEn": "https://esims.host/en/destinations/egypt",
+      "planCount": 17,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Orange"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 163,
+          "sbpRub": 177,
+          "cardRub": 178
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 451,
+          "sbpRub": 488,
+          "cardRub": 492
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 689,
+          "sbpRub": 745,
+          "cardRub": 752
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1240,
+          "sbpRub": 1340,
+          "cardRub": 1352
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2128,
+          "sbpRub": 2299,
+          "cardRub": 2320
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 182,
+          "sbpRub": 197,
+          "cardRub": 199
+        }
+      }
+    },
+    {
+      "code": "BY",
+      "nameRu": "Беларусь",
+      "nameEn": "Belarus",
+      "slug": "belarus",
+      "urlRu": "https://esims.host/destinations/belarus",
+      "urlEn": "https://esims.host/en/destinations/belarus",
+      "planCount": 12,
+      "fromRetailRub": 71,
+      "fromSbpRub": 77,
+      "operators": [
+        "A1"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 123,
+          "sbpRub": 133,
+          "cardRub": 135
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 326,
+          "sbpRub": 353,
+          "cardRub": 356
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 542,
+          "sbpRub": 586,
+          "cardRub": 591
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 991,
+          "sbpRub": 1071,
+          "cardRub": 1081
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2034,
+          "sbpRub": 2197,
+          "cardRub": 2218
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 116,
+          "sbpRub": 126,
+          "cardRub": 127
+        }
+      }
+    },
+    {
+      "code": "PH",
+      "nameRu": "Филиппины",
+      "nameEn": "Philippines",
+      "slug": "philippines",
+      "urlRu": "https://esims.host/destinations/philippines",
+      "urlEn": "https://esims.host/en/destinations/philippines",
+      "planCount": 20,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Globe",
+        "SMART"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 107,
+          "sbpRub": 116,
+          "cardRub": 117
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 276,
+          "sbpRub": 299,
+          "cardRub": 301
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 460,
+          "sbpRub": 497,
+          "cardRub": 502
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 838,
+          "sbpRub": 906,
+          "cardRub": 914
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1653,
+          "sbpRub": 1786,
+          "cardRub": 1802
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 94,
+          "sbpRub": 102,
+          "cardRub": 103
+        }
+      }
+    },
+    {
+      "code": "AE",
+      "nameRu": "ОАЭ",
+      "nameEn": "UAE",
+      "slug": "uae",
+      "urlRu": "https://esims.host/destinations/uae",
+      "urlEn": "https://esims.host/en/destinations/uae",
+      "planCount": 20,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Du"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 220,
+          "sbpRub": 238,
+          "cardRub": 240
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 586,
+          "sbpRub": 633,
+          "cardRub": 639
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 951,
+          "sbpRub": 1028,
+          "cardRub": 1037
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1427,
+          "sbpRub": 1542,
+          "cardRub": 1556
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2510,
+          "sbpRub": 2711,
+          "cardRub": 2736
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 190,
+          "sbpRub": 206,
+          "cardRub": 208
+        }
+      }
+    },
+    {
+      "code": "GE",
+      "nameRu": "Грузия",
+      "nameEn": "Georgia",
+      "slug": "georgia",
+      "urlRu": "https://esims.host/destinations/georgia",
+      "urlEn": "https://esims.host/en/destinations/georgia",
+      "planCount": 14,
+      "fromRetailRub": 68,
+      "fromSbpRub": 74,
+      "operators": [
+        "Beeline",
+        "Geocell(Silknet)",
+        "Magti"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 108,
+          "sbpRub": 117,
+          "cardRub": 118
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 311,
+          "sbpRub": 336,
+          "cardRub": 339
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 479,
+          "sbpRub": 518,
+          "cardRub": 523
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 956,
+          "sbpRub": 1033,
+          "cardRub": 1043
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1792,
+          "sbpRub": 1936,
+          "cardRub": 1954
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 117,
+          "sbpRub": 127,
+          "cardRub": 128
+        }
+      }
+    },
+    {
+      "code": "KZ",
+      "nameRu": "Казахстан",
+      "nameEn": "Kazakhstan",
+      "slug": "kazakhstan",
+      "urlRu": "https://esims.host/destinations/kazakhstan",
+      "urlEn": "https://esims.host/en/destinations/kazakhstan",
+      "planCount": 14,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Beeline"
+      ],
+      "speeds": [
+        "4G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 97,
+          "sbpRub": 105,
+          "cardRub": 106
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 258,
+          "sbpRub": 279,
+          "cardRub": 282
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 430,
+          "sbpRub": 465,
+          "cardRub": 469
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 784,
+          "sbpRub": 847,
+          "cardRub": 855
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1440,
+          "sbpRub": 1556,
+          "cardRub": 1570
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 87,
+          "sbpRub": 94,
+          "cardRub": 95
+        }
+      }
+    },
+    {
+      "code": "SA",
+      "nameRu": "Саудовская Аравия",
+      "nameEn": "Saudi Arabia",
+      "slug": "saudi-arabia",
+      "urlRu": "https://esims.host/destinations/saudi-arabia",
+      "urlEn": "https://esims.host/en/destinations/saudi-arabia",
+      "planCount": 15,
+      "fromRetailRub": 119,
+      "fromSbpRub": 129,
+      "operators": [
+        "STC"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 203,
+          "sbpRub": 220,
+          "cardRub": 222
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 542,
+          "sbpRub": 586,
+          "cardRub": 591
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 852,
+          "sbpRub": 921,
+          "cardRub": 929
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1440,
+          "sbpRub": 1556,
+          "cardRub": 1570
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2441,
+          "sbpRub": 2637,
+          "cardRub": 2661
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 203,
+          "sbpRub": 220,
+          "cardRub": 222
+        }
+      }
+    },
+    {
+      "code": "CN",
+      "nameRu": "Китай",
+      "nameEn": "China",
+      "slug": "china",
+      "urlRu": "https://esims.host/destinations/china",
+      "urlEn": "https://esims.host/en/destinations/china",
+      "planCount": 35,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "China Mobile",
+        "China Telecom",
+        "China Unicom"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 88,
+          "sbpRub": 96,
+          "cardRub": 96
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 238,
+          "sbpRub": 258,
+          "cardRub": 260
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 371,
+          "sbpRub": 401,
+          "cardRub": 405
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 733,
+          "sbpRub": 792,
+          "cardRub": 799
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1283,
+          "sbpRub": 1386,
+          "cardRub": 1399
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 82,
+          "sbpRub": 89,
+          "cardRub": 90
+        }
+      }
+    },
+    {
+      "code": "JP",
+      "nameRu": "Япония",
+      "nameEn": "Japan",
+      "slug": "japan",
+      "urlRu": "https://esims.host/destinations/japan",
+      "urlEn": "https://esims.host/en/destinations/japan",
+      "planCount": 55,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "KDDI/au",
+        "NTT docomo",
+        "Rakuten Mobile",
+        "SoftBank"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 88,
+          "sbpRub": 96,
+          "cardRub": 96
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 213,
+          "sbpRub": 231,
+          "cardRub": 233
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 338,
+          "sbpRub": 366,
+          "cardRub": 369
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 589,
+          "sbpRub": 637,
+          "cardRub": 643
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1027,
+          "sbpRub": 1110,
+          "cardRub": 1120
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 101,
+          "sbpRub": 110,
+          "cardRub": 111
+        }
+      }
+    },
+    {
+      "code": "KR",
+      "nameRu": "Южная Корея",
+      "nameEn": "South Korea",
+      "slug": "south-korea",
+      "urlRu": "https://esims.host/destinations/south-korea",
+      "urlEn": "https://esims.host/en/destinations/south-korea",
+      "planCount": 34,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "LG Uplus",
+        "SKTelecom"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 88,
+          "sbpRub": 96,
+          "cardRub": 96
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 213,
+          "sbpRub": 231,
+          "cardRub": 233
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 338,
+          "sbpRub": 366,
+          "cardRub": 369
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 589,
+          "sbpRub": 637,
+          "cardRub": 643
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1027,
+          "sbpRub": 1110,
+          "cardRub": 1120
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 101,
+          "sbpRub": 110,
+          "cardRub": 111
+        }
+      }
+    },
+    {
+      "code": "IN",
+      "nameRu": "Индия",
+      "nameEn": "India",
+      "slug": "india",
+      "urlRu": "https://esims.host/destinations/india",
+      "urlEn": "https://esims.host/en/destinations/india",
+      "planCount": 28,
+      "fromRetailRub": 52,
+      "fromSbpRub": 57,
+      "operators": [
+        "AirTel",
+        "Jio"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 151,
+          "sbpRub": 164,
+          "cardRub": 165
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 401,
+          "sbpRub": 434,
+          "cardRub": 438
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 668,
+          "sbpRub": 722,
+          "cardRub": 729
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1327,
+          "sbpRub": 1434,
+          "cardRub": 1447
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2311,
+          "sbpRub": 2496,
+          "cardRub": 2519
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 134,
+          "sbpRub": 145,
+          "cardRub": 147
+        }
+      }
+    },
+    {
+      "code": "ID",
+      "nameRu": "Индонезия",
+      "nameEn": "Indonesia",
+      "slug": "indonesia",
+      "urlRu": "https://esims.host/destinations/indonesia",
+      "urlEn": "https://esims.host/en/destinations/indonesia",
+      "planCount": 33,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Indosat",
+        "Telkomsel",
+        "XL"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 88,
+          "sbpRub": 96,
+          "cardRub": 96
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 213,
+          "sbpRub": 231,
+          "cardRub": 233
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 338,
+          "sbpRub": 366,
+          "cardRub": 369
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 589,
+          "sbpRub": 637,
+          "cardRub": 643
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1027,
+          "sbpRub": 1110,
+          "cardRub": 1120
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 93,
+          "sbpRub": 101,
+          "cardRub": 102
+        }
+      }
+    },
+    {
+      "code": "MY",
+      "nameRu": "Малайзия",
+      "nameEn": "Malaysia",
+      "slug": "malaysia",
+      "urlRu": "https://esims.host/destinations/malaysia",
+      "urlEn": "https://esims.host/en/destinations/malaysia",
+      "planCount": 45,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "CelcomDigi",
+        "Maxis",
+        "U Mobile"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 49,
+          "sbpRub": 53,
+          "cardRub": 54
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 131,
+          "sbpRub": 142,
+          "cardRub": 143
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 217,
+          "sbpRub": 235,
+          "cardRub": 237
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 396,
+          "sbpRub": 428,
+          "cardRub": 432
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 752,
+          "sbpRub": 813,
+          "cardRub": 820
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 54,
+          "sbpRub": 59,
+          "cardRub": 59
+        }
+      }
+    },
+    {
+      "code": "SG",
+      "nameRu": "Сингапур",
+      "nameEn": "Singapore",
+      "slug": "singapore",
+      "urlRu": "https://esims.host/destinations/singapore",
+      "urlEn": "https://esims.host/en/destinations/singapore",
+      "planCount": 32,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "M1",
+        "Starhub"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 69,
+          "sbpRub": 75,
+          "cardRub": 76
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 182,
+          "sbpRub": 197,
+          "cardRub": 199
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 302,
+          "sbpRub": 327,
+          "cardRub": 330
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 589,
+          "sbpRub": 637,
+          "cardRub": 643
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 777,
+          "sbpRub": 840,
+          "cardRub": 847
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 63,
+          "sbpRub": 69,
+          "cardRub": 69
+        }
+      }
+    },
+    {
+      "code": "LK",
+      "nameRu": "Шри-Ланка",
+      "nameEn": "Sri Lanka",
+      "slug": "sri-lanka",
+      "urlRu": "https://esims.host/destinations/sri-lanka",
+      "urlEn": "https://esims.host/en/destinations/sri-lanka",
+      "planCount": 18,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Hutch"
+      ],
+      "speeds": [
+        "4G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 132,
+          "sbpRub": 143,
+          "cardRub": 144
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 363,
+          "sbpRub": 393,
+          "cardRub": 396
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 576,
+          "sbpRub": 623,
+          "cardRub": 628
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 989,
+          "sbpRub": 1069,
+          "cardRub": 1079
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1949,
+          "sbpRub": 2105,
+          "cardRub": 2125
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 196,
+          "sbpRub": 212,
+          "cardRub": 214
+        }
+      }
+    },
+    {
+      "code": "UZ",
+      "nameRu": "Узбекистан",
+      "nameEn": "Uzbekistan",
+      "slug": "uzbekistan",
+      "urlRu": "https://esims.host/destinations/uzbekistan",
+      "urlEn": "https://esims.host/en/destinations/uzbekistan",
+      "planCount": 14,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Beeline"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 88,
+          "sbpRub": 96,
+          "cardRub": 96
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 232,
+          "sbpRub": 251,
+          "cardRub": 253
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 363,
+          "sbpRub": 393,
+          "cardRub": 396
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 730,
+          "sbpRub": 789,
+          "cardRub": 796
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1422,
+          "sbpRub": 1536,
+          "cardRub": 1550
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 88,
+          "sbpRub": 96,
+          "cardRub": 96
+        }
+      }
+    },
+    {
+      "code": "AM",
+      "nameRu": "Армения",
+      "nameEn": "Armenia",
+      "slug": "armenia",
+      "urlRu": "https://esims.host/destinations/armenia",
+      "urlEn": "https://esims.host/en/destinations/armenia",
+      "planCount": 14,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Ucom",
+        "Vivacell"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 138,
+          "sbpRub": 150,
+          "cardRub": 151
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 367,
+          "sbpRub": 397,
+          "cardRub": 401
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 611,
+          "sbpRub": 660,
+          "cardRub": 666
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1116,
+          "sbpRub": 1206,
+          "cardRub": 1217
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2231,
+          "sbpRub": 2410,
+          "cardRub": 2432
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 123,
+          "sbpRub": 133,
+          "cardRub": 135
+        }
+      }
+    },
+    {
+      "code": "AZ",
+      "nameRu": "Азербайджан",
+      "nameEn": "Azerbaijan",
+      "slug": "azerbaijan",
+      "urlRu": "https://esims.host/destinations/azerbaijan",
+      "urlEn": "https://esims.host/en/destinations/azerbaijan",
+      "planCount": 17,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Azercell",
+        "Bakcell"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 218,
+          "sbpRub": 236,
+          "cardRub": 238
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 580,
+          "sbpRub": 627,
+          "cardRub": 633
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 966,
+          "sbpRub": 1044,
+          "cardRub": 1053
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1763,
+          "sbpRub": 1905,
+          "cardRub": 1922
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 3235,
+          "sbpRub": 3494,
+          "cardRub": 3527
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 206,
+          "sbpRub": 223,
+          "cardRub": 225
+        }
+      }
+    },
+    {
+      "code": "IT",
+      "nameRu": "Италия",
+      "nameEn": "Italy",
+      "slug": "italy",
+      "urlRu": "https://esims.host/destinations/italy",
+      "urlEn": "https://esims.host/en/destinations/italy",
+      "planCount": 17,
+      "fromRetailRub": 41,
+      "fromSbpRub": 45,
+      "operators": [
+        "Iliad",
+        "TIM",
+        "Wind"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 72,
+          "sbpRub": 78,
+          "cardRub": 79
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 188,
+          "sbpRub": 204,
+          "cardRub": 205
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 298,
+          "sbpRub": 322,
+          "cardRub": 325
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 536,
+          "sbpRub": 579,
+          "cardRub": 585
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 952,
+          "sbpRub": 1029,
+          "cardRub": 1038
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 68,
+          "sbpRub": 74,
+          "cardRub": 75
+        }
+      }
+    },
+    {
+      "code": "FR",
+      "nameRu": "Франция",
+      "nameEn": "France",
+      "slug": "france",
+      "urlRu": "https://esims.host/destinations/france",
+      "urlEn": "https://esims.host/en/destinations/france",
+      "planCount": 19,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "SFR"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 88,
+          "sbpRub": 96,
+          "cardRub": 96
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 213,
+          "sbpRub": 231,
+          "cardRub": 233
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 338,
+          "sbpRub": 366,
+          "cardRub": 369
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 589,
+          "sbpRub": 637,
+          "cardRub": 643
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 952,
+          "sbpRub": 1029,
+          "cardRub": 1038
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 82,
+          "sbpRub": 89,
+          "cardRub": 90
+        }
+      }
+    },
+    {
+      "code": "ES",
+      "nameRu": "Испания",
+      "nameEn": "Spain",
+      "slug": "spain",
+      "urlRu": "https://esims.host/destinations/spain",
+      "urlEn": "https://esims.host/en/destinations/spain",
+      "planCount": 17,
+      "fromRetailRub": 41,
+      "fromSbpRub": 45,
+      "operators": [
+        "Movistar",
+        "Orange"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 72,
+          "sbpRub": 78,
+          "cardRub": 79
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 188,
+          "sbpRub": 204,
+          "cardRub": 205
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 298,
+          "sbpRub": 322,
+          "cardRub": 325
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 536,
+          "sbpRub": 579,
+          "cardRub": 585
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 952,
+          "sbpRub": 1029,
+          "cardRub": 1038
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 68,
+          "sbpRub": 74,
+          "cardRub": 75
+        }
+      }
+    },
+    {
+      "code": "DE",
+      "nameRu": "Германия",
+      "nameEn": "Germany",
+      "slug": "germany",
+      "urlRu": "https://esims.host/destinations/germany",
+      "urlEn": "https://esims.host/en/destinations/germany",
+      "planCount": 18,
+      "fromRetailRub": 41,
+      "fromSbpRub": 45,
+      "operators": [
+        "O2",
+        "Vodafone"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 72,
+          "sbpRub": 78,
+          "cardRub": 79
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 188,
+          "sbpRub": 204,
+          "cardRub": 205
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 298,
+          "sbpRub": 322,
+          "cardRub": 325
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 536,
+          "sbpRub": 579,
+          "cardRub": 585
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 952,
+          "sbpRub": 1029,
+          "cardRub": 1038
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 68,
+          "sbpRub": 74,
+          "cardRub": 75
+        }
+      }
+    },
+    {
+      "code": "GR",
+      "nameRu": "Греция",
+      "nameEn": "Greece",
+      "slug": "greece",
+      "urlRu": "https://esims.host/destinations/greece",
+      "urlEn": "https://esims.host/en/destinations/greece",
+      "planCount": 20,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "Vodafone",
+        "Wind"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 72,
+          "sbpRub": 78,
+          "cardRub": 79
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 188,
+          "sbpRub": 204,
+          "cardRub": 205
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 298,
+          "sbpRub": 322,
+          "cardRub": 325
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 536,
+          "sbpRub": 579,
+          "cardRub": 585
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1185,
+          "sbpRub": 1280,
+          "cardRub": 1292
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 68,
+          "sbpRub": 74,
+          "cardRub": 75
+        }
+      }
+    },
+    {
+      "code": "CY",
+      "nameRu": "Кипр",
+      "nameEn": "Cyprus",
+      "slug": "cyprus",
+      "urlRu": "https://esims.host/destinations/cyprus",
+      "urlEn": "https://esims.host/en/destinations/cyprus",
+      "planCount": 16,
+      "fromRetailRub": 41,
+      "fromSbpRub": 45,
+      "operators": [
+        "Epic",
+        "Vodafone"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 72,
+          "sbpRub": 78,
+          "cardRub": 79
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 188,
+          "sbpRub": 204,
+          "cardRub": 205
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 298,
+          "sbpRub": 322,
+          "cardRub": 325
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 536,
+          "sbpRub": 579,
+          "cardRub": 585
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1185,
+          "sbpRub": 1280,
+          "cardRub": 1292
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 68,
+          "sbpRub": 74,
+          "cardRub": 75
+        }
+      }
+    },
+    {
+      "code": "RS",
+      "nameRu": "Сербия",
+      "nameEn": "Serbia",
+      "slug": "serbia",
+      "urlRu": "https://esims.host/destinations/serbia",
+      "urlEn": "https://esims.host/en/destinations/serbia",
+      "planCount": 14,
+      "fromRetailRub": 41,
+      "fromSbpRub": 45,
+      "operators": [
+        "VIP"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 108,
+          "sbpRub": 117,
+          "cardRub": 118
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 287,
+          "sbpRub": 310,
+          "cardRub": 313
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 479,
+          "sbpRub": 518,
+          "cardRub": 523
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 874,
+          "sbpRub": 944,
+          "cardRub": 953
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1454,
+          "sbpRub": 1571,
+          "cardRub": 1585
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 96,
+          "sbpRub": 104,
+          "cardRub": 105
+        }
+      }
+    },
+    {
+      "code": "ME",
+      "nameRu": "Черногория",
+      "nameEn": "Montenegro",
+      "slug": "montenegro",
+      "urlRu": "https://esims.host/destinations/montenegro",
+      "urlEn": "https://esims.host/en/destinations/montenegro",
+      "planCount": 12,
+      "fromRetailRub": 63,
+      "fromSbpRub": 69,
+      "operators": [
+        "m:tel CG"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 119,
+          "sbpRub": 129,
+          "cardRub": 130
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 288,
+          "sbpRub": 312,
+          "cardRub": 314
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 451,
+          "sbpRub": 488,
+          "cardRub": 492
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 827,
+          "sbpRub": 894,
+          "cardRub": 902
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1578,
+          "sbpRub": 1705,
+          "cardRub": 1721
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 121,
+          "sbpRub": 131,
+          "cardRub": 132
+        }
+      }
+    },
+    {
+      "code": "QA",
+      "nameRu": "Катар",
+      "nameEn": "Qatar",
+      "slug": "qatar",
+      "urlRu": "https://esims.host/destinations/qatar",
+      "urlEn": "https://esims.host/en/destinations/qatar",
+      "planCount": 16,
+      "fromRetailRub": 57,
+      "fromSbpRub": 62,
+      "operators": [
+        "ooredoo"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 188,
+          "sbpRub": 204,
+          "cardRub": 205
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 451,
+          "sbpRub": 488,
+          "cardRub": 492
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 729,
+          "sbpRub": 788,
+          "cardRub": 795
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1329,
+          "sbpRub": 1436,
+          "cardRub": 1449
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2604,
+          "sbpRub": 2813,
+          "cardRub": 2839
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 205,
+          "sbpRub": 222,
+          "cardRub": 224
+        }
+      }
+    },
+    {
+      "code": "OM",
+      "nameRu": "Оман",
+      "nameEn": "Oman",
+      "slug": "oman",
+      "urlRu": "https://esims.host/destinations/oman",
+      "urlEn": "https://esims.host/en/destinations/oman",
+      "planCount": 13,
+      "fromRetailRub": 113,
+      "fromSbpRub": 123,
+      "operators": [
+        "Omantel"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 201,
+          "sbpRub": 218,
+          "cardRub": 220
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 476,
+          "sbpRub": 515,
+          "cardRub": 519
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 770,
+          "sbpRub": 832,
+          "cardRub": 840
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1462,
+          "sbpRub": 1579,
+          "cardRub": 1594
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2879,
+          "sbpRub": 3110,
+          "cardRub": 3139
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 176,
+          "sbpRub": 191,
+          "cardRub": 192
+        }
+      }
+    },
+    {
+      "code": "MA",
+      "nameRu": "Марокко",
+      "nameEn": "Morocco",
+      "slug": "morocco",
+      "urlRu": "https://esims.host/destinations/morocco",
+      "urlEn": "https://esims.host/en/destinations/morocco",
+      "planCount": 18,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "IAM",
+        "Orange Morocco"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 149,
+          "sbpRub": 161,
+          "cardRub": 163
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 397,
+          "sbpRub": 429,
+          "cardRub": 433
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 629,
+          "sbpRub": 680,
+          "cardRub": 686
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1091,
+          "sbpRub": 1179,
+          "cardRub": 1190
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1815,
+          "sbpRub": 1961,
+          "cardRub": 1979
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 151,
+          "sbpRub": 164,
+          "cardRub": 165
+        }
+      }
+    },
+    {
+      "code": "MV",
+      "nameRu": "Мальдивы",
+      "nameEn": "Maldives",
+      "slug": "maldives",
+      "urlRu": "https://esims.host/destinations/maldives",
+      "urlEn": "https://esims.host/en/destinations/maldives",
+      "planCount": 10,
+      "fromRetailRub": 735,
+      "fromSbpRub": 794,
+      "operators": [
+        "Dhiraagu"
+      ],
+      "speeds": [
+        "4G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 827,
+          "sbpRub": 894,
+          "cardRub": 902
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 2366,
+          "sbpRub": 2556,
+          "cardRub": 2579
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 3975,
+          "sbpRub": 4293,
+          "cardRub": 4333
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 6798,
+          "sbpRub": 7342,
+          "cardRub": 7410
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 13038,
+          "sbpRub": 14082,
+          "cardRub": 14212
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 735,
+          "sbpRub": 794,
+          "cardRub": 802
+        }
+      }
+    },
+    {
+      "code": "US",
+      "nameRu": "США",
+      "nameEn": "United States",
+      "slug": "united-states",
+      "urlRu": "https://esims.host/destinations/united-states",
+      "urlEn": "https://esims.host/en/destinations/united-states",
+      "planCount": 38,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "AT&T",
+        "Verizon"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 97,
+          "sbpRub": 105,
+          "cardRub": 106
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 251,
+          "sbpRub": 272,
+          "cardRub": 274
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 405,
+          "sbpRub": 438,
+          "cardRub": 442
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 757,
+          "sbpRub": 818,
+          "cardRub": 826
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1365,
+          "sbpRub": 1475,
+          "cardRub": 1488
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 86,
+          "sbpRub": 93,
+          "cardRub": 94
+        }
+      }
+    },
+    {
+      "code": "GB",
+      "nameRu": "Великобритания",
+      "nameEn": "United Kingdom",
+      "slug": "united-kingdom",
+      "urlRu": "https://esims.host/destinations/united-kingdom",
+      "urlEn": "https://esims.host/en/destinations/united-kingdom",
+      "planCount": 19,
+      "fromRetailRub": 38,
+      "fromSbpRub": 42,
+      "operators": [
+        "3",
+        "O2",
+        "Vodafone"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 72,
+          "sbpRub": 78,
+          "cardRub": 79
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 188,
+          "sbpRub": 204,
+          "cardRub": 205
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 298,
+          "sbpRub": 322,
+          "cardRub": 325
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 536,
+          "sbpRub": 579,
+          "cardRub": 585
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 952,
+          "sbpRub": 1029,
+          "cardRub": 1038
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 68,
+          "sbpRub": 74,
+          "cardRub": 75
+        }
+      }
+    },
+    {
+      "code": "EU-35",
+      "nameRu": "Европа (35 зон)",
+      "nameEn": "Europe (35 areas)",
+      "slug": "eu-35",
+      "urlRu": "https://esims.host/destinations/eu-35",
+      "urlEn": "https://esims.host/en/destinations/eu-35",
+      "planCount": 13,
+      "fromRetailRub": 78,
+      "fromSbpRub": 85,
+      "operators": [
+        "3",
+        "7acht",
+        "A1.net",
+        "Base",
+        "DNA",
+        "Eir"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 78,
+          "sbpRub": 85,
+          "cardRub": 86
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 206,
+          "sbpRub": 223,
+          "cardRub": 225
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 342,
+          "sbpRub": 370,
+          "cardRub": 373
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 674,
+          "sbpRub": 728,
+          "cardRub": 735
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1369,
+          "sbpRub": 1479,
+          "cardRub": 1493
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 86,
+          "sbpRub": 93,
+          "cardRub": 94
+        }
+      }
+    },
+    {
+      "code": "EU-33",
+      "nameRu": "Европа (33 зоны)",
+      "nameEn": "Europe (33 areas)",
+      "slug": "eu-33",
+      "urlRu": "https://esims.host/destinations/eu-33",
+      "urlEn": "https://esims.host/en/destinations/eu-33",
+      "planCount": 11,
+      "fromRetailRub": 81,
+      "fromSbpRub": 88,
+      "operators": [
+        "3",
+        "A1",
+        "Base",
+        "Digi.Mobil",
+        "Elisa",
+        "Epic"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 81,
+          "sbpRub": 88,
+          "cardRub": 89
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 212,
+          "sbpRub": 229,
+          "cardRub": 232
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 353,
+          "sbpRub": 382,
+          "cardRub": 385
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 734,
+          "sbpRub": 793,
+          "cardRub": 801
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 1414,
+          "sbpRub": 1528,
+          "cardRub": 1542
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 89,
+          "sbpRub": 97,
+          "cardRub": 98
+        }
+      }
+    },
+    {
+      "code": "AS-20",
+      "nameRu": "Азия (20 зон)",
+      "nameEn": "Asia (20 areas)",
+      "slug": "as-20",
+      "urlRu": "https://esims.host/destinations/as-20",
+      "urlEn": "https://esims.host/en/destinations/as-20",
+      "planCount": 9,
+      "fromRetailRub": 316,
+      "fromSbpRub": 342,
+      "operators": [
+        "AirTel",
+        "CTM",
+        "CelcomDigi",
+        "China Telecom",
+        "China Unicom",
+        "DTAC"
+      ],
+      "speeds": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 316,
+          "sbpRub": 342,
+          "cardRub": 345
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 780,
+          "sbpRub": 843,
+          "cardRub": 851
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 1192,
+          "sbpRub": 1288,
+          "cardRub": 1300
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 2016,
+          "sbpRub": 2178,
+          "cardRub": 2198
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 3505,
+          "sbpRub": 3786,
+          "cardRub": 3821
+        }
+      }
+    },
+    {
+      "code": "SEA-8",
+      "nameRu": "Юго-Восточная Азия (8 зон)",
+      "nameEn": "Southeast Asia (8 areas)",
+      "slug": "sea-8",
+      "urlRu": "https://esims.host/destinations/sea-8",
+      "urlEn": "https://esims.host/en/destinations/sea-8",
+      "planCount": 11,
+      "fromRetailRub": 126,
+      "fromSbpRub": 137,
+      "operators": [
+        "AIS",
+        "CelcomDigi",
+        "Cellcard",
+        "DTAC",
+        "ETL(Best Telecom)",
+        "Globe"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 126,
+          "sbpRub": 137,
+          "cardRub": 138
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 333,
+          "sbpRub": 360,
+          "cardRub": 363
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 556,
+          "sbpRub": 601,
+          "cardRub": 607
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1014,
+          "sbpRub": 1096,
+          "cardRub": 1106
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2083,
+          "sbpRub": 2250,
+          "cardRub": 2271
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 139,
+          "sbpRub": 151,
+          "cardRub": 152
+        }
+      }
+    },
+    {
+      "code": "ME-6",
+      "nameRu": "Ближний Восток (6 зон)",
+      "nameEn": "Middle East (6 areas)",
+      "slug": "me-6",
+      "urlRu": "https://esims.host/destinations/me-6",
+      "urlEn": "https://esims.host/en/destinations/me-6",
+      "planCount": 8,
+      "fromRetailRub": 226,
+      "fromSbpRub": 245,
+      "operators": [
+        "Asia Cell",
+        "Du",
+        "Etisalat",
+        "Korek",
+        "Mobily",
+        "Ooredoo"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 288,
+          "sbpRub": 312,
+          "cardRub": 314
+        },
+        "3gb_15d": {
+          "days": 30,
+          "retailRub": 852,
+          "sbpRub": 921,
+          "cardRub": 929
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 1352,
+          "sbpRub": 1461,
+          "cardRub": 1474
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 2754,
+          "sbpRub": 2975,
+          "cardRub": 3002
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 363,
+          "sbpRub": 393,
+          "cardRub": 396
+        }
+      }
+    },
+    {
+      "code": "NA-3",
+      "nameRu": "Северная Америка (3 зоны)",
+      "nameEn": "North America (3 areas)",
+      "slug": "na-3",
+      "urlRu": "https://esims.host/destinations/na-3",
+      "urlEn": "https://esims.host/en/destinations/na-3",
+      "planCount": 19,
+      "fromRetailRub": 142,
+      "fromSbpRub": 154,
+      "operators": [
+        "AT&T",
+        "Movistar",
+        "Rogers Wireless",
+        "Verizon"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 248,
+          "sbpRub": 268,
+          "cardRub": 271
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 661,
+          "sbpRub": 714,
+          "cardRub": 721
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 1102,
+          "sbpRub": 1191,
+          "cardRub": 1202
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1903,
+          "sbpRub": 2056,
+          "cardRub": 2075
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 3192,
+          "sbpRub": 3448,
+          "cardRub": 3480
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 235,
+          "sbpRub": 254,
+          "cardRub": 257
+        }
+      }
+    },
+    {
+      "code": "AUNZ-2",
+      "nameRu": "Австралия и Новая Зеландия",
+      "nameEn": "Australia & New Zealand",
+      "slug": "aunz-2",
+      "urlRu": "https://esims.host/destinations/aunz-2",
+      "urlEn": "https://esims.host/en/destinations/aunz-2",
+      "planCount": 15,
+      "fromRetailRub": 111,
+      "fromSbpRub": 120,
+      "operators": [
+        "Optus",
+        "Spark"
+      ],
+      "speeds": [
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 191,
+          "sbpRub": 207,
+          "cardRub": 209
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 511,
+          "sbpRub": 552,
+          "cardRub": 557
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 852,
+          "sbpRub": 921,
+          "cardRub": 929
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1583,
+          "sbpRub": 1710,
+          "cardRub": 1726
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2904,
+          "sbpRub": 3137,
+          "cardRub": 3166
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 161,
+          "sbpRub": 174,
+          "cardRub": 176
+        }
+      }
+    }
+  ]
+}
