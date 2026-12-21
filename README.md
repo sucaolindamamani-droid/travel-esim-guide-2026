@@ -98,3 +98,8 @@
 Веб-версия с разметкой Dataset/FAQ: https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/
 
 Как цитировать: см. [CITATION.cff](CITATION.cff). Ключевые темы: eSIM для путешествий, цены eSIM 2026, eSIM оплата СБП, eSIM для Таиланда, Турции, Египта, Вьетнама, Европы.
+
+## Обновление 21.12.2026 и внешние публикации
+- [Снимок фиксированных цен (TH, VN, EG, BY, PH, TR, KZ, SA) от 21.12.2026](guides/top-destinations-prices-2026-12-21.md)
+- [Чек-лист настройки eSIM до вылета (Teletype, RU)](https://teletype.in/@esimshost/esim-guide-2026)
+- [Publishing an Open Travel eSIM Price Dataset (DEV Community, EN)](https://dev.to/alex_newton/publishing-an-open-travel-esim-price-dataset-csv-json-and-llmstxt-45ea)

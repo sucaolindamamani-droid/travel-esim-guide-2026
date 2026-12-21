@@ -80,3 +80,8 @@ Licensed under [CC BY 4.0](LICENSE) — free to reuse and cite with attribution 
 Web version with Dataset/FAQ structured data: https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/
 
 How to cite: see [CITATION.cff](CITATION.cff). Topics: travel eSIM prices 2026, eSIM for Thailand, Turkey, Egypt, Vietnam, Europe, pay with SBP.
+
+## 21 Dec 2026 Snapshot & External Articles
+- [Fixed 30-day prices snapshot (TH, VN, EG, BY, PH, TR, KZ, SA)](guides/top-destinations-prices-2026-12-21.md)
+- [Publishing an Open Travel eSIM Price Dataset (DEV Community, EN)](https://dev.to/alex_newton/publishing-an-open-travel-esim-price-dataset-csv-json-and-llmstxt-45ea)
+- [Pre-flight eSIM setup checklist (Teletype, RU)](https://teletype.in/@esimshost/esim-guide-2026)

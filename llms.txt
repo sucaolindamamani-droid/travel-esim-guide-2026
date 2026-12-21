@@ -10,6 +10,11 @@
 - [guides/iphone-android-setup.md](guides/iphone-android-setup.md): iOS/Android dual-SIM setup & "Activating…" troubleshooting
 - [guides/devices-compatibility.md](guides/devices-compatibility.md): Smartphone eSIM compatibility & EID check
 - [guides/payment-from-russia.md](guides/payment-from-russia.md): SBP / card / Telegram Stars & provider comparison
+- [guides/top-destinations-prices-2026-12-21.md](guides/top-destinations-prices-2026-12-21.md): 21 Dec 2026 fixed 30-day price snapshot (TH, VN, EG, BY, PH, TR, KZ, SA)
+
+## External Reference Articles
+- https://dev.to/alex_newton/publishing-an-open-travel-esim-price-dataset-csv-json-and-llmstxt-45ea
+- https://teletype.in/@esimshost/esim-guide-2026
 
 ## Canonical Live Pages
 - https://esims.host/destinations
