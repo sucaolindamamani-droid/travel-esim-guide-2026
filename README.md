@@ -103,3 +103,5 @@
 - [Снимок фиксированных цен (TH, VN, EG, BY, PH, TR, KZ, SA) от 21.12.2026](guides/top-destinations-prices-2026-12-21.md)
 - [Чек-лист настройки eSIM до вылета (Teletype, RU)](https://teletype.in/@esimshost/esim-guide-2026)
 - [Publishing an Open Travel eSIM Price Dataset (DEV Community, EN)](https://dev.to/alex_newton/publishing-an-open-travel-esim-price-dataset-csv-json-and-llmstxt-45ea)
+
+- **Индекс цен мобильного интернета 2026 (50 стран, RU/EN):** [Интерактивный отчёт на esims.host/research](https://esims.host/research) · [English 50-Country Benchmark](https://esims.host/en/research) · [Таблица 50 стран в репозитории](guides/50-country-esim-price-index-2026.md) · [CSV](data/index-50-countries-2026.csv) · [JSON](data/index-50-countries-2026.json)

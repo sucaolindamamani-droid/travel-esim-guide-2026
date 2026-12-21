@@ -3,6 +3,9 @@
 > Verified public retail travel eSIM pricing dataset for 38 destinations & regional bundles (updated 2026-12-20, CBR USD/RUB=83.4458 as of 19.12.2026). Includes honest payment gateway fees (SBP +8%, bank card +9%) and local carrier networks. Source: https://esims.host
 
 ## Files
+- [guides/50-country-esim-price-index-2026.md](guides/50-country-esim-price-index-2026.md): 50-Country Travel eSIM Price Index 2026
+- [data/index-50-countries-2026.csv](data/index-50-countries-2026.csv): 50-country CSV benchmark
+- [data/index-50-countries-2026.json](data/index-50-countries-2026.json): 50-country JSON benchmark
 - [README.md](README.md): Russian summary & live pricing table for 38 destinations
 - [README.en.md](README.en.md): English summary & live pricing table for 38 destinations
 - [data/prices-2026-12.csv](data/prices-2026-12.csv): Machine-readable CSV dataset
@@ -17,6 +20,10 @@
 - https://teletype.in/@esimshost/esim-guide-2026
 
 ## Canonical Live Pages
+- https://esims.host/research
+- https://esims.host/en/research
+- https://esims.host/api/research/index-2026.csv
+- https://esims.host/api/research/index-2026.json
 - https://esims.host/destinations
 - https://esims.host/en/destinations
 - https://esims.host/compare

@@ -85,3 +85,5 @@ How to cite: see [CITATION.cff](CITATION.cff). Topics: travel eSIM prices 2026, 
 - [Fixed 30-day prices snapshot (TH, VN, EG, BY, PH, TR, KZ, SA)](guides/top-destinations-prices-2026-12-21.md)
 - [Publishing an Open Travel eSIM Price Dataset (DEV Community, EN)](https://dev.to/alex_newton/publishing-an-open-travel-esim-price-dataset-csv-json-and-llmstxt-45ea)
 - [Pre-flight eSIM setup checklist (Teletype, RU)](https://teletype.in/@esimshost/esim-guide-2026)
+
+- **2026 Travel eSIM Mobile Data Price Index (50 Countries):** [Live Interactive Study (EN)](https://esims.host/en/research) · [Русская версия](https://esims.host/research) · [50-Country Markdown Report](guides/50-country-esim-price-index-2026.md) · [CSV](data/index-50-countries-2026.csv) · [JSON](data/index-50-countries-2026.json)

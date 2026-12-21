@@ -1,0 +1,51 @@
+rank,code,slug,country_ru,country_en,offers_count,min_price_rub,min_price_usd,best_rub_per_gb,best_usd_per_gb,best_plan_en,plan_10gb_min_rub,plan_10gb_min_usd,daily_fup_min_rub,daily_fup_min_usd,has_5g,topup_available,operators,url
+1,TR,turkey,Турция,Turkey,70,37,0.44,32,0.38,50 GB · 30 days,366,4.39,37,0.44,yes,yes,Vodafone; Avea/Türk Telekom,https://esims.host/destinations/turkey
+2,SG,singapore,Сингапур,Singapore,73,38,0.46,36,0.43,50 GB · 30 days,589,7.06,58,0.7,yes,yes,M1; StarHub,https://esims.host/destinations/singapore
+3,VN,vietnam,Вьетнам,Vietnam,86,38,0.46,38,0.46,10 GB · 30 days,382,4.58,62,0.74,yes,yes,Viettel Mobile; Vinaphone; MobiFone,https://esims.host/destinations/vietnam
+4,MY,malaysia,Малайзия,Malaysia,109,38,0.46,38,0.46,20 GB · 30 days,396,4.75,52,0.62,yes,yes,Maxis; CelcomDigi; U Mobile,https://esims.host/destinations/malaysia
+5,JP,japan,Япония,Japan,109,38,0.46,43,0.52,50 GB · 30 days,566,6.78,61,0.73,yes,yes,NTT docomo; Rakuten Mobile; KDDI/au,https://esims.host/destinations/japan
+6,FR,france,Франция,France,45,38,0.46,43,0.52,50 GB · 30 days,589,7.06,49,0.59,yes,yes,SFR,https://esims.host/destinations/france
+7,CH,switzerland,Швейцария,Switzerland,46,38,0.46,43,0.52,50 GB · 30 days,536,6.42,39,0.47,yes,yes,Sunrise; Salt,https://esims.host/destinations/switzerland
+8,GB,uk,Великобритания,United Kingdom,42,38,0.46,43,0.52,50 GB · 30 days,536,6.42,39,0.47,yes,yes,3; O2; Vodafone,https://esims.host/destinations/uk
+9,IT,italy,Италия,Italy,40,39,0.47,43,0.52,50 GB · 30 days,536,6.42,39,0.47,yes,yes,TIM; Iliad; Wind,https://esims.host/destinations/italy
+10,ES,spain,Испания,Spain,40,39,0.47,43,0.52,50 GB · 30 days,536,6.42,39,0.47,yes,yes,Orange; Movistar,https://esims.host/destinations/spain
+11,DE,germany,Германия,Germany,44,39,0.47,43,0.52,50 GB · 30 days,536,6.42,39,0.47,yes,yes,O2; Vodafone,https://esims.host/destinations/germany
+12,CA,canada,Канада,Canada,71,38,0.46,48,0.58,75 GB · 30 days,1440,17.26,100,1.2,yes,yes,Rogers Wireless; Bell; Telus,https://esims.host/destinations/canada
+13,ID,indonesia,Индонезия,Indonesia,82,38,0.46,51,0.61,20 GB · 30 days,589,7.06,61,0.73,yes,yes,Telkomsel; XL; Indosat,https://esims.host/destinations/indonesia
+14,KR,south-korea,Южная Корея,South Korea,84,38,0.46,51,0.61,20 GB · 30 days,589,7.06,49,0.59,yes,yes,SKTelecom; LG Uplus,https://esims.host/destinations/south-korea
+15,AU,australia,Австралия,Australia,107,38,0.46,51,0.61,20 GB · 30 days,589,7.06,61,0.73,yes,yes,Optus; Telstra,https://esims.host/destinations/australia
+16,AT,austria,Австрия,Austria,43,39,0.47,51,0.61,20 GB · 30 days,536,6.42,39,0.47,yes,yes,3; A1.net,https://esims.host/destinations/austria
+17,PT,portugal,Португалия,Portugal,43,39,0.47,51,0.61,20 GB · 30 days,536,6.42,39,0.47,yes,yes,Vodafone; NOS,https://esims.host/destinations/portugal
+18,PL,poland,Польша,Poland,39,39,0.47,51,0.61,20 GB · 30 days,536,6.42,39,0.47,yes,yes,Play; Orange,https://esims.host/destinations/poland
+19,HU,hungary,Венгрия,Hungary,39,39,0.47,51,0.61,20 GB · 30 days,536,6.42,39,0.47,yes,yes,Telenor Hungary; Vodafone,https://esims.host/destinations/hungary
+20,GR,greece,Греция,Greece,46,38,0.46,53,0.64,50 GB · 30 days,536,6.42,39,0.47,yes,yes,Wind; Vodafone,https://esims.host/destinations/greece
+21,NL,netherlands,Нидерланды,Netherlands,40,39,0.47,53,0.64,50 GB · 30 days,536,6.42,39,0.47,yes,yes,KPN; Vodafone,https://esims.host/destinations/netherlands
+22,CY,cyprus,Кипр,Cyprus,39,39,0.47,54,0.65,10 GB · 30 days,536,6.42,39,0.47,yes,yes,Vodafone; Epic,https://esims.host/destinations/cyprus
+23,CZ,czechia,Чехия,Czech Republic,39,39,0.47,54,0.65,10 GB · 30 days,536,6.42,39,0.47,yes,yes,O2; Vodafone,https://esims.host/destinations/czechia
+24,TH,thailand,Таиланд,Thailand,78,38,0.46,55,0.66,20 GB · 30 days,589,7.06,61,0.73,yes,yes,TrueMove H; DTAC; AIS,https://esims.host/destinations/thailand
+25,CN,china,Китай,China mainland,83,38,0.46,63,0.75,50 GB · 30 days,733,8.78,61,0.73,yes,yes,China Mobile; China Unicom; China Telecom,https://esims.host/destinations/china
+26,US,usa,США,United States,87,38,0.46,68,0.81,20 GB · 30 days,757,9.07,55,0.66,yes,yes,Verizon; AT&T,https://esims.host/destinations/usa
+27,UZ,uzbekistan,Узбекистан,Uzbekistan,28,38,0.46,71,0.85,20 GB · 30 days,730,8.75,61,0.73,yes,yes,Beeline,https://esims.host/destinations/uzbekistan
+28,KZ,kazakhstan,Казахстан,Kazakhstan,28,38,0.46,72,0.86,20 GB · 30 days,784,9.4,53,0.64,no,yes,Beeline,https://esims.host/destinations/kazakhstan
+29,RS,serbia,Сербия,Serbia,28,41,0.49,73,0.87,20 GB · 30 days,874,10.47,59,0.71,yes,yes,VIP,https://esims.host/destinations/serbia
+30,PH,philippines,Филиппины,Philippines,44,38,0.46,74,0.89,50 GB · 30 days,838,10.04,75,0.9,yes,yes,SMART; Globe,https://esims.host/destinations/philippines
+31,MA,morocco,Марокко,Morocco,38,38,0.46,78,0.93,50 GB · 30 days,1091,13.07,88,1.05,yes,yes,IAM; Orange Morocco,https://esims.host/destinations/morocco
+32,IL,israel,Израиль,Israel,39,59,0.71,78,0.93,10 GB · 30 days,784,9.4,59,0.71,yes,yes,Hot Mobile; Cellcom; Pelephone,https://esims.host/destinations/israel
+33,ME,montenegro,Черногория,Montenegro,26,61,0.73,79,0.95,20 GB · 30 days,827,9.91,61,0.73,yes,yes,m:tel CG,https://esims.host/destinations/montenegro
+34,GE,georgia,Грузия,Georgia,34,65,0.78,90,1.08,20 GB · 30 days,956,11.46,65,0.78,yes,yes,Magti; Beeline; Geocell(Silknet),https://esims.host/destinations/georgia
+35,LK,sri-lanka,Шри-Ланка,Sri Lanka,35,38,0.46,93,1.11,50 GB · 30 days,989,11.85,94,1.13,no,yes,Hutch,https://esims.host/destinations/sri-lanka
+36,BR,brazil,Бразилия,Brazil,38,38,0.46,97,1.16,20 GB · 30 days,1052,12.61,124,1.49,yes,yes,TIM,https://esims.host/destinations/brazil
+37,BY,belarus,Беларусь,Belarus,24,68,0.81,99,1.19,10 GB · 30 days,991,11.88,68,0.81,yes,yes,A1,https://esims.host/destinations/belarus
+38,EG,egypt,Египет,Egypt,36,38,0.46,106,1.27,20 GB · 30 days,1240,14.86,121,1.45,yes,yes,Orange,https://esims.host/destinations/egypt
+39,IN,india,Индия,India,53,52,0.62,108,1.29,50 GB · 30 days,1327,15.9,85,1.02,yes,yes,AirTel; Jio,https://esims.host/destinations/india
+40,AM,armenia,Армения,Armenia,26,38,0.46,112,1.34,10 GB · 30 days,1116,13.37,76,0.91,yes,yes,Vivacell; Ucom,https://esims.host/destinations/armenia
+41,SA,saudi-arabia,Саудовская Аравия,Saudi Arabia,32,115,1.38,122,1.46,20 GB · 30 days,1440,17.26,115,1.38,yes,yes,STC,https://esims.host/destinations/saudi-arabia
+42,AE,uae,ОАЭ,United Arab Emirates,40,38,0.46,125,1.5,50 GB · 180 days,1427,17.1,119,1.43,yes,yes,Du,https://esims.host/destinations/uae
+43,QA,qatar,Катар,Qatar,32,57,0.68,130,1.56,20 GB · 30 days,1329,15.93,143,1.71,yes,yes,ooredoo,https://esims.host/destinations/qatar
+44,OM,oman,Оман,Oman,25,109,1.31,139,1.67,50 GB · 30 days,1462,17.52,109,1.31,yes,yes,Omantel,https://esims.host/destinations/oman
+45,MX,mexico,Мексика,Mexico,34,38,0.46,154,1.85,50 GB · 30 days,1710,20.49,116,1.39,yes,yes,Movistar; Telcel,https://esims.host/destinations/mexico
+46,AZ,azerbaijan,Азербайджан,Azerbaijan,34,38,0.46,162,1.94,20 GB · 30 days,1763,21.13,119,1.43,yes,yes,Bakcell; Azercell,https://esims.host/destinations/azerbaijan
+47,MU,mauritius,Маврикий,Mauritius,30,154,1.85,178,2.13,20 GB · 30 days,1859,22.28,154,1.85,yes,yes,Emtel; my.t,https://esims.host/destinations/mauritius
+48,TZ,tanzania,Танзания,Tanzania,20,86,1.03,282,3.38,20 GB · 30 days,2942,35.26,230,2.76,no,yes,tiGO,https://esims.host/destinations/tanzania
+49,SC,seychelles,Сейшельские о-ва,Seychelles,25,301,3.61,309,3.7,20 GB · 30 days,3222,38.61,301,3.61,no,yes,Airtel,https://esims.host/destinations/seychelles
+50,MV,maldives,Мальдивы,Maldives,11,706,8.46,680,8.15,10 GB · 30 days,6798,81.47,706,8.46,no,yes,Dhiraagu,https://esims.host/destinations/maldives
