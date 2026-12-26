@@ -1,9 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-20T20:03:26.200023+00:00",
-  "cbrFxDate": "19.12.2026",
-  "usdRubRate": 83.4458,
+  "updatedAtUtc": "2026-12-26T21:31:28.827691+00:00",
+  "cbrFxDate": "26.12.2026",
+  "usdRubRate": 81.904,
+  "totalCatalogCountries": 196,
+  "totalCatalogPlans": 6064,
   "currency": "RUB",
-  "paymentFeesNote": "SBP adds +8%, Russian bank card adds +9% on top of retail price. Telegram Stars also supported.",
+  "paymentFeesNote": "SBP adds +8%, Russian bank card adds +9% on top of retail price. Telegram Stars (0%) also supported.",
   "source": "https://esims.host/destinations",
   "destinations": [
     {
@@ -14,8 +16,8 @@
       "urlRu": "https://esims.host/destinations/thailand",
       "urlEn": "https://esims.host/en/destinations/thailand",
       "planCount": 35,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "AIS",
         "DTAC",
@@ -30,39 +32,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 88,
-          "sbpRub": 96,
-          "cardRub": 96
+          "retailRub": 86,
+          "sbpRub": 93,
+          "cardRub": 94
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 213,
-          "sbpRub": 231,
-          "cardRub": 233
+          "retailRub": 209,
+          "sbpRub": 226,
+          "cardRub": 228
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 338,
-          "sbpRub": 366,
-          "cardRub": 369
+          "retailRub": 332,
+          "sbpRub": 359,
+          "cardRub": 362
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 589,
-          "sbpRub": 637,
-          "cardRub": 643
+          "retailRub": 578,
+          "sbpRub": 625,
+          "cardRub": 631
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1102,
-          "sbpRub": 1191,
-          "cardRub": 1202
+          "retailRub": 1082,
+          "sbpRub": 1169,
+          "cardRub": 1180
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 101,
-          "sbpRub": 110,
-          "cardRub": 111
+          "retailRub": 99,
+          "sbpRub": 107,
+          "cardRub": 108
         }
       }
     },
@@ -74,8 +76,8 @@
       "urlRu": "https://esims.host/destinations/turkey",
       "urlEn": "https://esims.host/en/destinations/turkey",
       "planCount": 31,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Avea/Türk Telekom",
         "Vodafone"
@@ -87,39 +89,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 58,
-          "sbpRub": 63,
-          "cardRub": 64
+          "retailRub": 57,
+          "sbpRub": 62,
+          "cardRub": 63
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 166,
-          "sbpRub": 180,
-          "cardRub": 181
+          "retailRub": 163,
+          "sbpRub": 177,
+          "cardRub": 178
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 211,
-          "sbpRub": 228,
-          "cardRub": 230
+          "retailRub": 207,
+          "sbpRub": 224,
+          "cardRub": 226
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 366,
-          "sbpRub": 396,
-          "cardRub": 399
+          "retailRub": 359,
+          "sbpRub": 388,
+          "cardRub": 392
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 651,
-          "sbpRub": 704,
-          "cardRub": 710
+          "retailRub": 639,
+          "sbpRub": 691,
+          "cardRub": 697
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 53,
-          "sbpRub": 58,
-          "cardRub": 58
+          "retailRub": 52,
+          "sbpRub": 57,
+          "cardRub": 57
         }
       }
     },
@@ -131,8 +133,8 @@
       "urlRu": "https://esims.host/destinations/vietnam",
       "urlEn": "https://esims.host/en/destinations/vietnam",
       "planCount": 39,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "MobiFone",
         "Viettel Mobile",
@@ -146,39 +148,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 107,
-          "sbpRub": 116,
-          "cardRub": 117
+          "retailRub": 105,
+          "sbpRub": 114,
+          "cardRub": 115
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 126,
-          "sbpRub": 137,
-          "cardRub": 138
+          "retailRub": 123,
+          "sbpRub": 133,
+          "cardRub": 135
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 210,
-          "sbpRub": 227,
-          "cardRub": 229
+          "retailRub": 206,
+          "sbpRub": 223,
+          "cardRub": 225
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 382,
-          "sbpRub": 413,
-          "cardRub": 417
+          "retailRub": 375,
+          "sbpRub": 405,
+          "cardRub": 409
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 785,
-          "sbpRub": 848,
-          "cardRub": 856
+          "retailRub": 771,
+          "sbpRub": 833,
+          "cardRub": 841
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 101,
-          "sbpRub": 110,
-          "cardRub": 111
+          "retailRub": 99,
+          "sbpRub": 107,
+          "cardRub": 108
         }
       }
     },
@@ -190,8 +192,8 @@
       "urlRu": "https://esims.host/destinations/egypt",
       "urlEn": "https://esims.host/en/destinations/egypt",
       "planCount": 17,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Orange"
       ],
@@ -202,39 +204,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 163,
-          "sbpRub": 177,
-          "cardRub": 178
+          "retailRub": 160,
+          "sbpRub": 173,
+          "cardRub": 175
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 451,
-          "sbpRub": 488,
-          "cardRub": 492
+          "retailRub": 443,
+          "sbpRub": 479,
+          "cardRub": 483
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 689,
-          "sbpRub": 745,
-          "cardRub": 752
+          "retailRub": 676,
+          "sbpRub": 731,
+          "cardRub": 737
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 1240,
-          "sbpRub": 1340,
-          "cardRub": 1352
+          "retailRub": 1217,
+          "sbpRub": 1315,
+          "cardRub": 1327
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 2128,
-          "sbpRub": 2299,
-          "cardRub": 2320
+          "retailRub": 2089,
+          "sbpRub": 2257,
+          "cardRub": 2278
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 182,
-          "sbpRub": 197,
-          "cardRub": 199
+          "retailRub": 179,
+          "sbpRub": 194,
+          "cardRub": 196
         }
       }
     },
@@ -246,8 +248,8 @@
       "urlRu": "https://esims.host/destinations/belarus",
       "urlEn": "https://esims.host/en/destinations/belarus",
       "planCount": 12,
-      "fromRetailRub": 71,
-      "fromSbpRub": 77,
+      "fromRetailRub": 69,
+      "fromSbpRub": 75,
       "operators": [
         "A1"
       ],
@@ -258,39 +260,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 123,
-          "sbpRub": 133,
-          "cardRub": 135
+          "retailRub": 121,
+          "sbpRub": 131,
+          "cardRub": 132
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 326,
-          "sbpRub": 353,
-          "cardRub": 356
+          "retailRub": 320,
+          "sbpRub": 346,
+          "cardRub": 349
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 542,
-          "sbpRub": 586,
-          "cardRub": 591
+          "retailRub": 532,
+          "sbpRub": 575,
+          "cardRub": 580
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 991,
-          "sbpRub": 1071,
-          "cardRub": 1081
+          "retailRub": 972,
+          "sbpRub": 1050,
+          "cardRub": 1060
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 2034,
-          "sbpRub": 2197,
-          "cardRub": 2218
+          "retailRub": 1997,
+          "sbpRub": 2157,
+          "cardRub": 2177
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 116,
-          "sbpRub": 126,
-          "cardRub": 127
+          "retailRub": 114,
+          "sbpRub": 124,
+          "cardRub": 125
         }
       }
     },
@@ -302,8 +304,8 @@
       "urlRu": "https://esims.host/destinations/philippines",
       "urlEn": "https://esims.host/en/destinations/philippines",
       "planCount": 20,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Globe",
         "SMART"
@@ -315,39 +317,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 107,
-          "sbpRub": 116,
-          "cardRub": 117
+          "retailRub": 105,
+          "sbpRub": 114,
+          "cardRub": 115
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 276,
-          "sbpRub": 299,
-          "cardRub": 301
+          "retailRub": 271,
+          "sbpRub": 293,
+          "cardRub": 296
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 460,
-          "sbpRub": 497,
-          "cardRub": 502
+          "retailRub": 451,
+          "sbpRub": 488,
+          "cardRub": 492
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 838,
-          "sbpRub": 906,
-          "cardRub": 914
+          "retailRub": 822,
+          "sbpRub": 888,
+          "cardRub": 896
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1653,
-          "sbpRub": 1786,
-          "cardRub": 1802
+          "retailRub": 1622,
+          "sbpRub": 1752,
+          "cardRub": 1768
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 94,
-          "sbpRub": 102,
-          "cardRub": 103
+          "retailRub": 93,
+          "sbpRub": 101,
+          "cardRub": 102
         }
       }
     },
@@ -359,8 +361,8 @@
       "urlRu": "https://esims.host/destinations/uae",
       "urlEn": "https://esims.host/en/destinations/uae",
       "planCount": 20,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Du"
       ],
@@ -371,39 +373,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 220,
-          "sbpRub": 238,
-          "cardRub": 240
+          "retailRub": 215,
+          "sbpRub": 233,
+          "cardRub": 235
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 586,
-          "sbpRub": 633,
-          "cardRub": 639
+          "retailRub": 575,
+          "sbpRub": 621,
+          "cardRub": 627
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 951,
-          "sbpRub": 1028,
-          "cardRub": 1037
+          "retailRub": 933,
+          "sbpRub": 1008,
+          "cardRub": 1017
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 1427,
-          "sbpRub": 1542,
-          "cardRub": 1556
+          "retailRub": 1401,
+          "sbpRub": 1514,
+          "cardRub": 1528
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 2510,
-          "sbpRub": 2711,
-          "cardRub": 2736
+          "retailRub": 2464,
+          "sbpRub": 2662,
+          "cardRub": 2686
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 190,
-          "sbpRub": 206,
-          "cardRub": 208
+          "retailRub": 186,
+          "sbpRub": 201,
+          "cardRub": 203
         }
       }
     },
@@ -415,8 +417,8 @@
       "urlRu": "https://esims.host/destinations/georgia",
       "urlEn": "https://esims.host/en/destinations/georgia",
       "planCount": 14,
-      "fromRetailRub": 68,
-      "fromSbpRub": 74,
+      "fromRetailRub": 67,
+      "fromSbpRub": 73,
       "operators": [
         "Beeline",
         "Geocell(Silknet)",
@@ -430,39 +432,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 108,
-          "sbpRub": 117,
-          "cardRub": 118
+          "retailRub": 106,
+          "sbpRub": 115,
+          "cardRub": 116
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 311,
-          "sbpRub": 336,
-          "cardRub": 339
+          "retailRub": 305,
+          "sbpRub": 330,
+          "cardRub": 333
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 479,
-          "sbpRub": 518,
-          "cardRub": 523
+          "retailRub": 470,
+          "sbpRub": 508,
+          "cardRub": 513
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 956,
-          "sbpRub": 1033,
-          "cardRub": 1043
+          "retailRub": 938,
+          "sbpRub": 1014,
+          "cardRub": 1023
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1792,
-          "sbpRub": 1936,
-          "cardRub": 1954
+          "retailRub": 1759,
+          "sbpRub": 1900,
+          "cardRub": 1918
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 117,
-          "sbpRub": 127,
-          "cardRub": 128
+          "retailRub": 115,
+          "sbpRub": 125,
+          "cardRub": 126
         }
       }
     },
@@ -474,8 +476,8 @@
       "urlRu": "https://esims.host/destinations/kazakhstan",
       "urlEn": "https://esims.host/en/destinations/kazakhstan",
       "planCount": 14,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Beeline"
       ],
@@ -486,39 +488,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 97,
-          "sbpRub": 105,
-          "cardRub": 106
+          "retailRub": 95,
+          "sbpRub": 103,
+          "cardRub": 104
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 258,
-          "sbpRub": 279,
-          "cardRub": 282
+          "retailRub": 254,
+          "sbpRub": 275,
+          "cardRub": 277
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 430,
-          "sbpRub": 465,
-          "cardRub": 469
+          "retailRub": 422,
+          "sbpRub": 456,
+          "cardRub": 460
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 784,
-          "sbpRub": 847,
-          "cardRub": 855
+          "retailRub": 770,
+          "sbpRub": 832,
+          "cardRub": 840
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1440,
-          "sbpRub": 1556,
-          "cardRub": 1570
+          "retailRub": 1413,
+          "sbpRub": 1527,
+          "cardRub": 1541
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 87,
-          "sbpRub": 94,
-          "cardRub": 95
+          "retailRub": 85,
+          "sbpRub": 92,
+          "cardRub": 93
         }
       }
     },
@@ -530,8 +532,8 @@
       "urlRu": "https://esims.host/destinations/saudi-arabia",
       "urlEn": "https://esims.host/en/destinations/saudi-arabia",
       "planCount": 15,
-      "fromRetailRub": 119,
-      "fromSbpRub": 129,
+      "fromRetailRub": 117,
+      "fromSbpRub": 127,
       "operators": [
         "STC"
       ],
@@ -542,39 +544,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 203,
-          "sbpRub": 220,
-          "cardRub": 222
+          "retailRub": 200,
+          "sbpRub": 216,
+          "cardRub": 219
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 542,
-          "sbpRub": 586,
-          "cardRub": 591
+          "retailRub": 532,
+          "sbpRub": 575,
+          "cardRub": 580
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 852,
-          "sbpRub": 921,
-          "cardRub": 929
+          "retailRub": 836,
+          "sbpRub": 903,
+          "cardRub": 912
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 1440,
-          "sbpRub": 1556,
-          "cardRub": 1570
+          "retailRub": 1413,
+          "sbpRub": 1527,
+          "cardRub": 1541
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 2441,
-          "sbpRub": 2637,
-          "cardRub": 2661
+          "retailRub": 2396,
+          "sbpRub": 2588,
+          "cardRub": 2612
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 203,
-          "sbpRub": 220,
-          "cardRub": 222
+          "retailRub": 200,
+          "sbpRub": 216,
+          "cardRub": 219
         }
       }
     },
@@ -586,8 +588,8 @@
       "urlRu": "https://esims.host/destinations/china",
       "urlEn": "https://esims.host/en/destinations/china",
       "planCount": 35,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "China Mobile",
         "China Telecom",
@@ -600,39 +602,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 88,
-          "sbpRub": 96,
-          "cardRub": 96
+          "retailRub": 86,
+          "sbpRub": 93,
+          "cardRub": 94
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 238,
-          "sbpRub": 258,
-          "cardRub": 260
+          "retailRub": 234,
+          "sbpRub": 253,
+          "cardRub": 256
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 371,
-          "sbpRub": 401,
-          "cardRub": 405
+          "retailRub": 364,
+          "sbpRub": 394,
+          "cardRub": 397
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 733,
-          "sbpRub": 792,
-          "cardRub": 799
+          "retailRub": 719,
+          "sbpRub": 777,
+          "cardRub": 784
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1283,
-          "sbpRub": 1386,
-          "cardRub": 1399
+          "retailRub": 1260,
+          "sbpRub": 1361,
+          "cardRub": 1374
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 82,
-          "sbpRub": 89,
-          "cardRub": 90
+          "retailRub": 80,
+          "sbpRub": 87,
+          "cardRub": 88
         }
       }
     },
@@ -643,9 +645,9 @@
       "slug": "japan",
       "urlRu": "https://esims.host/destinations/japan",
       "urlEn": "https://esims.host/en/destinations/japan",
-      "planCount": 55,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "planCount": 76,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "KDDI/au",
         "NTT docomo",
@@ -659,39 +661,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 88,
-          "sbpRub": 96,
-          "cardRub": 96
+          "retailRub": 86,
+          "sbpRub": 93,
+          "cardRub": 94
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 213,
-          "sbpRub": 231,
-          "cardRub": 233
+          "retailRub": 209,
+          "sbpRub": 226,
+          "cardRub": 228
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 338,
-          "sbpRub": 366,
-          "cardRub": 369
+          "retailRub": 332,
+          "sbpRub": 359,
+          "cardRub": 362
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 589,
-          "sbpRub": 637,
-          "cardRub": 643
+          "retailRub": 578,
+          "sbpRub": 625,
+          "cardRub": 631
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1027,
-          "sbpRub": 1110,
-          "cardRub": 1120
+          "retailRub": 1008,
+          "sbpRub": 1089,
+          "cardRub": 1099
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 101,
-          "sbpRub": 110,
-          "cardRub": 111
+          "retailRub": 99,
+          "sbpRub": 107,
+          "cardRub": 108
         }
       }
     },
@@ -703,8 +705,8 @@
       "urlRu": "https://esims.host/destinations/south-korea",
       "urlEn": "https://esims.host/en/destinations/south-korea",
       "planCount": 34,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "LG Uplus",
         "SKTelecom"
@@ -716,39 +718,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 88,
-          "sbpRub": 96,
-          "cardRub": 96
+          "retailRub": 86,
+          "sbpRub": 93,
+          "cardRub": 94
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 213,
-          "sbpRub": 231,
-          "cardRub": 233
+          "retailRub": 209,
+          "sbpRub": 226,
+          "cardRub": 228
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 338,
-          "sbpRub": 366,
-          "cardRub": 369
+          "retailRub": 332,
+          "sbpRub": 359,
+          "cardRub": 362
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 589,
-          "sbpRub": 637,
-          "cardRub": 643
+          "retailRub": 578,
+          "sbpRub": 625,
+          "cardRub": 631
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1027,
-          "sbpRub": 1110,
-          "cardRub": 1120
+          "retailRub": 1008,
+          "sbpRub": 1089,
+          "cardRub": 1099
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 101,
-          "sbpRub": 110,
-          "cardRub": 111
+          "retailRub": 99,
+          "sbpRub": 107,
+          "cardRub": 108
         }
       }
     },
@@ -759,54 +761,52 @@
       "slug": "india",
       "urlRu": "https://esims.host/destinations/india",
       "urlEn": "https://esims.host/en/destinations/india",
-      "planCount": 28,
-      "fromRetailRub": 52,
-      "fromSbpRub": 57,
+      "planCount": 17,
+      "fromRetailRub": 51,
+      "fromSbpRub": 56,
       "operators": [
-        "AirTel",
-        "Jio"
+        "AirTel"
       ],
       "speeds": [
-        "4G",
         "5G"
       ],
       "topUpSupported": true,
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 151,
-          "sbpRub": 164,
-          "cardRub": 165
+          "retailRub": 148,
+          "sbpRub": 160,
+          "cardRub": 162
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 401,
-          "sbpRub": 434,
-          "cardRub": 438
+          "retailRub": 394,
+          "sbpRub": 426,
+          "cardRub": 430
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 668,
-          "sbpRub": 722,
-          "cardRub": 729
+          "retailRub": 655,
+          "sbpRub": 708,
+          "cardRub": 714
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 1327,
-          "sbpRub": 1434,
-          "cardRub": 1447
+          "retailRub": 1303,
+          "sbpRub": 1408,
+          "cardRub": 1421
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 2311,
-          "sbpRub": 2496,
-          "cardRub": 2519
+          "retailRub": 2268,
+          "sbpRub": 2450,
+          "cardRub": 2473
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 134,
-          "sbpRub": 145,
-          "cardRub": 147
+          "retailRub": 132,
+          "sbpRub": 143,
+          "cardRub": 144
         }
       }
     },
@@ -818,8 +818,8 @@
       "urlRu": "https://esims.host/destinations/indonesia",
       "urlEn": "https://esims.host/en/destinations/indonesia",
       "planCount": 33,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Indosat",
         "Telkomsel",
@@ -833,39 +833,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 88,
-          "sbpRub": 96,
-          "cardRub": 96
+          "retailRub": 86,
+          "sbpRub": 93,
+          "cardRub": 94
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 213,
-          "sbpRub": 231,
-          "cardRub": 233
+          "retailRub": 209,
+          "sbpRub": 226,
+          "cardRub": 228
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 338,
-          "sbpRub": 366,
-          "cardRub": 369
+          "retailRub": 332,
+          "sbpRub": 359,
+          "cardRub": 362
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 589,
-          "sbpRub": 637,
-          "cardRub": 643
+          "retailRub": 578,
+          "sbpRub": 625,
+          "cardRub": 631
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1027,
-          "sbpRub": 1110,
-          "cardRub": 1120
+          "retailRub": 1008,
+          "sbpRub": 1089,
+          "cardRub": 1099
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 93,
-          "sbpRub": 101,
-          "cardRub": 102
+          "retailRub": 91,
+          "sbpRub": 99,
+          "cardRub": 100
         }
       }
     },
@@ -877,8 +877,8 @@
       "urlRu": "https://esims.host/destinations/malaysia",
       "urlEn": "https://esims.host/en/destinations/malaysia",
       "planCount": 45,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "CelcomDigi",
         "Maxis",
@@ -891,39 +891,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 49,
-          "sbpRub": 53,
-          "cardRub": 54
+          "retailRub": 48,
+          "sbpRub": 52,
+          "cardRub": 53
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 131,
-          "sbpRub": 142,
-          "cardRub": 143
+          "retailRub": 128,
+          "sbpRub": 139,
+          "cardRub": 140
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 217,
-          "sbpRub": 235,
-          "cardRub": 237
+          "retailRub": 213,
+          "sbpRub": 231,
+          "cardRub": 233
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 396,
-          "sbpRub": 428,
-          "cardRub": 432
+          "retailRub": 389,
+          "sbpRub": 421,
+          "cardRub": 425
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 752,
-          "sbpRub": 813,
-          "cardRub": 820
+          "retailRub": 738,
+          "sbpRub": 798,
+          "cardRub": 805
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 54,
-          "sbpRub": 59,
-          "cardRub": 59
+          "retailRub": 53,
+          "sbpRub": 58,
+          "cardRub": 58
         }
       }
     },
@@ -935,53 +935,52 @@
       "urlRu": "https://esims.host/destinations/singapore",
       "urlEn": "https://esims.host/en/destinations/singapore",
       "planCount": 32,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "M1",
-        "Starhub"
+        "StarHub"
       ],
       "speeds": [
-        "4G",
         "5G"
       ],
       "topUpSupported": true,
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 69,
-          "sbpRub": 75,
-          "cardRub": 76
+          "retailRub": 68,
+          "sbpRub": 74,
+          "cardRub": 75
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 182,
-          "sbpRub": 197,
-          "cardRub": 199
+          "retailRub": 179,
+          "sbpRub": 194,
+          "cardRub": 196
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 302,
-          "sbpRub": 327,
-          "cardRub": 330
+          "retailRub": 297,
+          "sbpRub": 321,
+          "cardRub": 324
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 589,
-          "sbpRub": 637,
-          "cardRub": 643
+          "retailRub": 578,
+          "sbpRub": 625,
+          "cardRub": 631
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 777,
-          "sbpRub": 840,
-          "cardRub": 847
+          "retailRub": 762,
+          "sbpRub": 823,
+          "cardRub": 831
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 63,
-          "sbpRub": 69,
-          "cardRub": 69
+          "retailRub": 62,
+          "sbpRub": 67,
+          "cardRub": 68
         }
       }
     },
@@ -993,8 +992,8 @@
       "urlRu": "https://esims.host/destinations/sri-lanka",
       "urlEn": "https://esims.host/en/destinations/sri-lanka",
       "planCount": 18,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Hutch"
       ],
@@ -1005,39 +1004,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 132,
-          "sbpRub": 143,
-          "cardRub": 144
+          "retailRub": 129,
+          "sbpRub": 140,
+          "cardRub": 141
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 363,
-          "sbpRub": 393,
-          "cardRub": 396
+          "retailRub": 357,
+          "sbpRub": 386,
+          "cardRub": 390
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 576,
-          "sbpRub": 623,
-          "cardRub": 628
+          "retailRub": 566,
+          "sbpRub": 612,
+          "cardRub": 617
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 989,
-          "sbpRub": 1069,
-          "cardRub": 1079
+          "retailRub": 971,
+          "sbpRub": 1049,
+          "cardRub": 1059
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1949,
-          "sbpRub": 2105,
-          "cardRub": 2125
+          "retailRub": 1913,
+          "sbpRub": 2067,
+          "cardRub": 2086
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 196,
-          "sbpRub": 212,
-          "cardRub": 214
+          "retailRub": 192,
+          "sbpRub": 208,
+          "cardRub": 210
         }
       }
     },
@@ -1049,8 +1048,8 @@
       "urlRu": "https://esims.host/destinations/uzbekistan",
       "urlEn": "https://esims.host/en/destinations/uzbekistan",
       "planCount": 14,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Beeline"
       ],
@@ -1061,39 +1060,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 88,
-          "sbpRub": 96,
-          "cardRub": 96
+          "retailRub": 86,
+          "sbpRub": 93,
+          "cardRub": 94
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 232,
-          "sbpRub": 251,
-          "cardRub": 253
+          "retailRub": 228,
+          "sbpRub": 247,
+          "cardRub": 249
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 363,
-          "sbpRub": 393,
-          "cardRub": 396
+          "retailRub": 357,
+          "sbpRub": 386,
+          "cardRub": 390
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 730,
-          "sbpRub": 789,
-          "cardRub": 796
+          "retailRub": 717,
+          "sbpRub": 775,
+          "cardRub": 782
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1422,
-          "sbpRub": 1536,
-          "cardRub": 1550
+          "retailRub": 1396,
+          "sbpRub": 1508,
+          "cardRub": 1522
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 88,
-          "sbpRub": 96,
-          "cardRub": 96
+          "retailRub": 86,
+          "sbpRub": 93,
+          "cardRub": 94
         }
       }
     },
@@ -1105,8 +1104,8 @@
       "urlRu": "https://esims.host/destinations/armenia",
       "urlEn": "https://esims.host/en/destinations/armenia",
       "planCount": 14,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Ucom",
         "Vivacell"
@@ -1118,39 +1117,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 138,
-          "sbpRub": 150,
-          "cardRub": 151
+          "retailRub": 136,
+          "sbpRub": 147,
+          "cardRub": 149
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 367,
-          "sbpRub": 397,
-          "cardRub": 401
+          "retailRub": 360,
+          "sbpRub": 389,
+          "cardRub": 393
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 611,
-          "sbpRub": 660,
-          "cardRub": 666
+          "retailRub": 600,
+          "sbpRub": 648,
+          "cardRub": 654
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 1116,
-          "sbpRub": 1206,
-          "cardRub": 1217
+          "retailRub": 1095,
+          "sbpRub": 1183,
+          "cardRub": 1194
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 2231,
-          "sbpRub": 2410,
-          "cardRub": 2432
+          "retailRub": 2190,
+          "sbpRub": 2366,
+          "cardRub": 2388
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 123,
-          "sbpRub": 133,
-          "cardRub": 135
+          "retailRub": 121,
+          "sbpRub": 131,
+          "cardRub": 132
         }
       }
     },
@@ -1160,10 +1159,10 @@
       "nameEn": "Azerbaijan",
       "slug": "azerbaijan",
       "urlRu": "https://esims.host/destinations/azerbaijan",
-      "urlEn": "https://esims.host/en/destinations/azerbaijan",
+      "urlEn": "https://esims.host/destinations/azerbaijan",
       "planCount": 17,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Azercell",
         "Bakcell"
@@ -1176,39 +1175,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 218,
-          "sbpRub": 236,
-          "cardRub": 238
+          "retailRub": 214,
+          "sbpRub": 232,
+          "cardRub": 234
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 580,
-          "sbpRub": 627,
-          "cardRub": 633
+          "retailRub": 569,
+          "sbpRub": 615,
+          "cardRub": 621
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 966,
-          "sbpRub": 1044,
-          "cardRub": 1053
+          "retailRub": 948,
+          "sbpRub": 1024,
+          "cardRub": 1034
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 1763,
-          "sbpRub": 1905,
-          "cardRub": 1922
+          "retailRub": 1730,
+          "sbpRub": 1869,
+          "cardRub": 1886
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 3235,
-          "sbpRub": 3494,
-          "cardRub": 3527
+          "retailRub": 3175,
+          "sbpRub": 3429,
+          "cardRub": 3461
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 206,
-          "sbpRub": 223,
-          "cardRub": 225
+          "retailRub": 202,
+          "sbpRub": 219,
+          "cardRub": 221
         }
       }
     },
@@ -1220,8 +1219,8 @@
       "urlRu": "https://esims.host/destinations/italy",
       "urlEn": "https://esims.host/en/destinations/italy",
       "planCount": 17,
-      "fromRetailRub": 41,
-      "fromSbpRub": 45,
+      "fromRetailRub": 40,
+      "fromSbpRub": 44,
       "operators": [
         "Iliad",
         "TIM",
@@ -1234,39 +1233,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 72,
-          "sbpRub": 78,
-          "cardRub": 79
+          "retailRub": 71,
+          "sbpRub": 77,
+          "cardRub": 78
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 188,
-          "sbpRub": 204,
-          "cardRub": 205
+          "retailRub": 185,
+          "sbpRub": 200,
+          "cardRub": 202
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 298,
-          "sbpRub": 322,
-          "cardRub": 325
+          "retailRub": 293,
+          "sbpRub": 317,
+          "cardRub": 320
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 536,
-          "sbpRub": 579,
-          "cardRub": 585
+          "retailRub": 526,
+          "sbpRub": 569,
+          "cardRub": 574
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 952,
-          "sbpRub": 1029,
-          "cardRub": 1038
+          "retailRub": 934,
+          "sbpRub": 1009,
+          "cardRub": 1019
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 68,
-          "sbpRub": 74,
-          "cardRub": 75
+          "retailRub": 67,
+          "sbpRub": 73,
+          "cardRub": 74
         }
       }
     },
@@ -1278,8 +1277,8 @@
       "urlRu": "https://esims.host/destinations/france",
       "urlEn": "https://esims.host/en/destinations/france",
       "planCount": 19,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "SFR"
       ],
@@ -1290,39 +1289,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 88,
-          "sbpRub": 96,
-          "cardRub": 96
+          "retailRub": 86,
+          "sbpRub": 93,
+          "cardRub": 94
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 213,
-          "sbpRub": 231,
-          "cardRub": 233
+          "retailRub": 209,
+          "sbpRub": 226,
+          "cardRub": 228
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 338,
-          "sbpRub": 366,
-          "cardRub": 369
+          "retailRub": 332,
+          "sbpRub": 359,
+          "cardRub": 362
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 589,
-          "sbpRub": 637,
-          "cardRub": 643
+          "retailRub": 578,
+          "sbpRub": 625,
+          "cardRub": 631
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 952,
-          "sbpRub": 1029,
-          "cardRub": 1038
+          "retailRub": 934,
+          "sbpRub": 1009,
+          "cardRub": 1019
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 82,
-          "sbpRub": 89,
-          "cardRub": 90
+          "retailRub": 80,
+          "sbpRub": 87,
+          "cardRub": 88
         }
       }
     },
@@ -1334,8 +1333,8 @@
       "urlRu": "https://esims.host/destinations/spain",
       "urlEn": "https://esims.host/en/destinations/spain",
       "planCount": 17,
-      "fromRetailRub": 41,
-      "fromSbpRub": 45,
+      "fromRetailRub": 40,
+      "fromSbpRub": 44,
       "operators": [
         "Movistar",
         "Orange"
@@ -1347,39 +1346,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 72,
-          "sbpRub": 78,
-          "cardRub": 79
+          "retailRub": 71,
+          "sbpRub": 77,
+          "cardRub": 78
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 188,
-          "sbpRub": 204,
-          "cardRub": 205
+          "retailRub": 185,
+          "sbpRub": 200,
+          "cardRub": 202
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 298,
-          "sbpRub": 322,
-          "cardRub": 325
+          "retailRub": 293,
+          "sbpRub": 317,
+          "cardRub": 320
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 536,
-          "sbpRub": 579,
-          "cardRub": 585
+          "retailRub": 526,
+          "sbpRub": 569,
+          "cardRub": 574
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 952,
-          "sbpRub": 1029,
-          "cardRub": 1038
+          "retailRub": 934,
+          "sbpRub": 1009,
+          "cardRub": 1019
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 68,
-          "sbpRub": 74,
-          "cardRub": 75
+          "retailRub": 67,
+          "sbpRub": 73,
+          "cardRub": 74
         }
       }
     },
@@ -1391,8 +1390,8 @@
       "urlRu": "https://esims.host/destinations/germany",
       "urlEn": "https://esims.host/en/destinations/germany",
       "planCount": 18,
-      "fromRetailRub": 41,
-      "fromSbpRub": 45,
+      "fromRetailRub": 40,
+      "fromSbpRub": 44,
       "operators": [
         "O2",
         "Vodafone"
@@ -1404,39 +1403,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 72,
-          "sbpRub": 78,
-          "cardRub": 79
+          "retailRub": 71,
+          "sbpRub": 77,
+          "cardRub": 78
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 188,
-          "sbpRub": 204,
-          "cardRub": 205
+          "retailRub": 185,
+          "sbpRub": 200,
+          "cardRub": 202
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 298,
-          "sbpRub": 322,
-          "cardRub": 325
+          "retailRub": 293,
+          "sbpRub": 317,
+          "cardRub": 320
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 536,
-          "sbpRub": 579,
-          "cardRub": 585
+          "retailRub": 526,
+          "sbpRub": 569,
+          "cardRub": 574
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 952,
-          "sbpRub": 1029,
-          "cardRub": 1038
+          "retailRub": 934,
+          "sbpRub": 1009,
+          "cardRub": 1019
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 68,
-          "sbpRub": 74,
-          "cardRub": 75
+          "retailRub": 67,
+          "sbpRub": 73,
+          "cardRub": 74
         }
       }
     },
@@ -1448,8 +1447,8 @@
       "urlRu": "https://esims.host/destinations/greece",
       "urlEn": "https://esims.host/en/destinations/greece",
       "planCount": 20,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "Vodafone",
         "Wind"
@@ -1461,39 +1460,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 72,
-          "sbpRub": 78,
-          "cardRub": 79
+          "retailRub": 71,
+          "sbpRub": 77,
+          "cardRub": 78
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 188,
-          "sbpRub": 204,
-          "cardRub": 205
+          "retailRub": 185,
+          "sbpRub": 200,
+          "cardRub": 202
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 298,
-          "sbpRub": 322,
-          "cardRub": 325
+          "retailRub": 293,
+          "sbpRub": 317,
+          "cardRub": 320
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 536,
-          "sbpRub": 579,
-          "cardRub": 585
+          "retailRub": 526,
+          "sbpRub": 569,
+          "cardRub": 574
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1185,
-          "sbpRub": 1280,
-          "cardRub": 1292
+          "retailRub": 1163,
+          "sbpRub": 1257,
+          "cardRub": 1268
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 68,
-          "sbpRub": 74,
-          "cardRub": 75
+          "retailRub": 67,
+          "sbpRub": 73,
+          "cardRub": 74
         }
       }
     },
@@ -1505,8 +1504,8 @@
       "urlRu": "https://esims.host/destinations/cyprus",
       "urlEn": "https://esims.host/en/destinations/cyprus",
       "planCount": 16,
-      "fromRetailRub": 41,
-      "fromSbpRub": 45,
+      "fromRetailRub": 40,
+      "fromSbpRub": 44,
       "operators": [
         "Epic",
         "Vodafone"
@@ -1518,39 +1517,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 72,
-          "sbpRub": 78,
-          "cardRub": 79
+          "retailRub": 71,
+          "sbpRub": 77,
+          "cardRub": 78
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 188,
-          "sbpRub": 204,
-          "cardRub": 205
+          "retailRub": 185,
+          "sbpRub": 200,
+          "cardRub": 202
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 298,
-          "sbpRub": 322,
-          "cardRub": 325
+          "retailRub": 293,
+          "sbpRub": 317,
+          "cardRub": 320
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 536,
-          "sbpRub": 579,
-          "cardRub": 585
+          "retailRub": 526,
+          "sbpRub": 569,
+          "cardRub": 574
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1185,
-          "sbpRub": 1280,
-          "cardRub": 1292
+          "retailRub": 1163,
+          "sbpRub": 1257,
+          "cardRub": 1268
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 68,
-          "sbpRub": 74,
-          "cardRub": 75
+          "retailRub": 67,
+          "sbpRub": 73,
+          "cardRub": 74
         }
       }
     },
@@ -1562,8 +1561,8 @@
       "urlRu": "https://esims.host/destinations/serbia",
       "urlEn": "https://esims.host/en/destinations/serbia",
       "planCount": 14,
-      "fromRetailRub": 41,
-      "fromSbpRub": 45,
+      "fromRetailRub": 40,
+      "fromSbpRub": 44,
       "operators": [
         "VIP"
       ],
@@ -1574,39 +1573,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 108,
-          "sbpRub": 117,
-          "cardRub": 118
+          "retailRub": 106,
+          "sbpRub": 115,
+          "cardRub": 116
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 287,
-          "sbpRub": 310,
-          "cardRub": 313
+          "retailRub": 282,
+          "sbpRub": 305,
+          "cardRub": 308
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 479,
-          "sbpRub": 518,
-          "cardRub": 523
+          "retailRub": 470,
+          "sbpRub": 508,
+          "cardRub": 513
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 874,
-          "sbpRub": 944,
-          "cardRub": 953
+          "retailRub": 858,
+          "sbpRub": 927,
+          "cardRub": 936
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1454,
-          "sbpRub": 1571,
-          "cardRub": 1585
+          "retailRub": 1427,
+          "sbpRub": 1542,
+          "cardRub": 1556
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 96,
-          "sbpRub": 104,
-          "cardRub": 105
+          "retailRub": 94,
+          "sbpRub": 102,
+          "cardRub": 103
         }
       }
     },
@@ -1618,8 +1617,8 @@
       "urlRu": "https://esims.host/destinations/montenegro",
       "urlEn": "https://esims.host/en/destinations/montenegro",
       "planCount": 12,
-      "fromRetailRub": 63,
-      "fromSbpRub": 69,
+      "fromRetailRub": 62,
+      "fromSbpRub": 67,
       "operators": [
         "m:tel CG"
       ],
@@ -1630,39 +1629,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 119,
-          "sbpRub": 129,
-          "cardRub": 130
+          "retailRub": 117,
+          "sbpRub": 127,
+          "cardRub": 128
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 288,
-          "sbpRub": 312,
-          "cardRub": 314
+          "retailRub": 283,
+          "sbpRub": 306,
+          "cardRub": 309
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 451,
-          "sbpRub": 488,
-          "cardRub": 492
+          "retailRub": 443,
+          "sbpRub": 479,
+          "cardRub": 483
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 827,
-          "sbpRub": 894,
-          "cardRub": 902
+          "retailRub": 811,
+          "sbpRub": 876,
+          "cardRub": 884
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1578,
-          "sbpRub": 1705,
-          "cardRub": 1721
+          "retailRub": 1548,
+          "sbpRub": 1672,
+          "cardRub": 1688
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 121,
-          "sbpRub": 131,
-          "cardRub": 132
+          "retailRub": 118,
+          "sbpRub": 128,
+          "cardRub": 129
         }
       }
     },
@@ -1674,8 +1673,8 @@
       "urlRu": "https://esims.host/destinations/qatar",
       "urlEn": "https://esims.host/en/destinations/qatar",
       "planCount": 16,
-      "fromRetailRub": 57,
-      "fromSbpRub": 62,
+      "fromRetailRub": 56,
+      "fromSbpRub": 61,
       "operators": [
         "ooredoo"
       ],
@@ -1686,39 +1685,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 188,
-          "sbpRub": 204,
-          "cardRub": 205
+          "retailRub": 185,
+          "sbpRub": 200,
+          "cardRub": 202
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 451,
-          "sbpRub": 488,
-          "cardRub": 492
+          "retailRub": 443,
+          "sbpRub": 479,
+          "cardRub": 483
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 729,
-          "sbpRub": 788,
-          "cardRub": 795
+          "retailRub": 716,
+          "sbpRub": 774,
+          "cardRub": 781
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 1329,
-          "sbpRub": 1436,
-          "cardRub": 1449
+          "retailRub": 1304,
+          "sbpRub": 1409,
+          "cardRub": 1422
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 2604,
-          "sbpRub": 2813,
-          "cardRub": 2839
+          "retailRub": 2556,
+          "sbpRub": 2761,
+          "cardRub": 2787
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 205,
-          "sbpRub": 222,
-          "cardRub": 224
+          "retailRub": 201,
+          "sbpRub": 218,
+          "cardRub": 220
         }
       }
     },
@@ -1728,10 +1727,10 @@
       "nameEn": "Oman",
       "slug": "oman",
       "urlRu": "https://esims.host/destinations/oman",
-      "urlEn": "https://esims.host/en/destinations/oman",
+      "urlEn": "https://esims.host/destinations/oman",
       "planCount": 13,
-      "fromRetailRub": 113,
-      "fromSbpRub": 123,
+      "fromRetailRub": 111,
+      "fromSbpRub": 120,
       "operators": [
         "Omantel"
       ],
@@ -1742,39 +1741,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 201,
-          "sbpRub": 218,
-          "cardRub": 220
+          "retailRub": 197,
+          "sbpRub": 213,
+          "cardRub": 215
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 476,
-          "sbpRub": 515,
-          "cardRub": 519
+          "retailRub": 467,
+          "sbpRub": 505,
+          "cardRub": 510
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 770,
-          "sbpRub": 832,
-          "cardRub": 840
+          "retailRub": 756,
+          "sbpRub": 817,
+          "cardRub": 825
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 1462,
-          "sbpRub": 1579,
-          "cardRub": 1594
+          "retailRub": 1435,
+          "sbpRub": 1550,
+          "cardRub": 1565
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 2879,
-          "sbpRub": 3110,
-          "cardRub": 3139
+          "retailRub": 2826,
+          "sbpRub": 3053,
+          "cardRub": 3081
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 176,
-          "sbpRub": 191,
-          "cardRub": 192
+          "retailRub": 172,
+          "sbpRub": 186,
+          "cardRub": 188
         }
       }
     },
@@ -1784,10 +1783,10 @@
       "nameEn": "Morocco",
       "slug": "morocco",
       "urlRu": "https://esims.host/destinations/morocco",
-      "urlEn": "https://esims.host/en/destinations/morocco",
+      "urlEn": "https://esims.host/destinations/morocco",
       "planCount": 18,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "IAM",
         "Orange Morocco"
@@ -1800,39 +1799,157 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 149,
-          "sbpRub": 161,
-          "cardRub": 163
+          "retailRub": 147,
+          "sbpRub": 159,
+          "cardRub": 161
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 397,
-          "sbpRub": 429,
-          "cardRub": 433
+          "retailRub": 390,
+          "sbpRub": 422,
+          "cardRub": 426
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 629,
-          "sbpRub": 680,
-          "cardRub": 686
+          "retailRub": 617,
+          "sbpRub": 667,
+          "cardRub": 673
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 1091,
-          "sbpRub": 1179,
-          "cardRub": 1190
+          "retailRub": 1071,
+          "sbpRub": 1157,
+          "cardRub": 1168
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1815,
-          "sbpRub": 1961,
-          "cardRub": 1979
+          "retailRub": 1782,
+          "sbpRub": 1925,
+          "cardRub": 1943
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 151,
-          "sbpRub": 164,
-          "cardRub": 165
+          "retailRub": 148,
+          "sbpRub": 160,
+          "cardRub": 162
+        }
+      }
+    },
+    {
+      "code": "ZA",
+      "nameRu": "ЮАР",
+      "nameEn": "South Africa",
+      "slug": "south-africa",
+      "urlRu": "https://esims.host/destinations/south-africa",
+      "urlEn": "https://esims.host/en/destinations/south-africa",
+      "planCount": 17,
+      "fromRetailRub": 84,
+      "fromSbpRub": 91,
+      "operators": [
+        "Cell C",
+        "Telkom",
+        "Vodacom"
+      ],
+      "speeds": [
+        "3G",
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 138,
+          "sbpRub": 150,
+          "cardRub": 151
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 369,
+          "sbpRub": 399,
+          "cardRub": 403
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 615,
+          "sbpRub": 665,
+          "cardRub": 671
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1121,
+          "sbpRub": 1211,
+          "cardRub": 1222
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 2150,
+          "sbpRub": 2322,
+          "cardRub": 2344
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 177,
+          "sbpRub": 192,
+          "cardRub": 193
+        }
+      }
+    },
+    {
+      "code": "MU",
+      "nameRu": "Маврикий",
+      "nameEn": "Mauritius",
+      "slug": "mauritius",
+      "urlRu": "https://esims.host/destinations/mauritius",
+      "urlEn": "https://esims.host/destinations/mauritius",
+      "planCount": 15,
+      "fromRetailRub": 158,
+      "fromSbpRub": 171,
+      "operators": [
+        "Emtel",
+        "my.t"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 225,
+          "sbpRub": 244,
+          "cardRub": 246
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 600,
+          "sbpRub": 648,
+          "cardRub": 654
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 1001,
+          "sbpRub": 1082,
+          "cardRub": 1092
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 1825,
+          "sbpRub": 1972,
+          "cardRub": 1990
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 3499,
+          "sbpRub": 3779,
+          "cardRub": 3814
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 262,
+          "sbpRub": 283,
+          "cardRub": 286
         }
       }
     },
@@ -1844,8 +1961,8 @@
       "urlRu": "https://esims.host/destinations/maldives",
       "urlEn": "https://esims.host/en/destinations/maldives",
       "planCount": 10,
-      "fromRetailRub": 735,
-      "fromSbpRub": 794,
+      "fromRetailRub": 722,
+      "fromSbpRub": 780,
       "operators": [
         "Dhiraagu"
       ],
@@ -1856,39 +1973,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 827,
-          "sbpRub": 894,
-          "cardRub": 902
+          "retailRub": 811,
+          "sbpRub": 876,
+          "cardRub": 884
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 2366,
-          "sbpRub": 2556,
-          "cardRub": 2579
+          "retailRub": 2322,
+          "sbpRub": 2508,
+          "cardRub": 2531
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 3975,
-          "sbpRub": 4293,
-          "cardRub": 4333
+          "retailRub": 3901,
+          "sbpRub": 4214,
+          "cardRub": 4253
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 6798,
-          "sbpRub": 7342,
-          "cardRub": 7410
+          "retailRub": 6673,
+          "sbpRub": 7207,
+          "cardRub": 7274
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 13038,
-          "sbpRub": 14082,
-          "cardRub": 14212
+          "retailRub": 12797,
+          "sbpRub": 13821,
+          "cardRub": 13949
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 735,
-          "sbpRub": 794,
-          "cardRub": 802
+          "retailRub": 722,
+          "sbpRub": 780,
+          "cardRub": 787
         }
       }
     },
@@ -1900,8 +2017,8 @@
       "urlRu": "https://esims.host/destinations/usa",
       "urlEn": "https://esims.host/en/destinations/usa",
       "planCount": 38,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "AT&T",
         "Verizon"
@@ -1913,39 +2030,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 97,
-          "sbpRub": 105,
-          "cardRub": 106
+          "retailRub": 95,
+          "sbpRub": 103,
+          "cardRub": 104
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 251,
-          "sbpRub": 272,
-          "cardRub": 274
+          "retailRub": 246,
+          "sbpRub": 266,
+          "cardRub": 269
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 405,
-          "sbpRub": 438,
-          "cardRub": 442
+          "retailRub": 397,
+          "sbpRub": 429,
+          "cardRub": 433
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 757,
-          "sbpRub": 818,
-          "cardRub": 826
+          "retailRub": 743,
+          "sbpRub": 803,
+          "cardRub": 810
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1365,
-          "sbpRub": 1475,
-          "cardRub": 1488
+          "retailRub": 1340,
+          "sbpRub": 1448,
+          "cardRub": 1461
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 86,
-          "sbpRub": 93,
-          "cardRub": 94
+          "retailRub": 84,
+          "sbpRub": 91,
+          "cardRub": 92
         }
       }
     },
@@ -1957,8 +2074,8 @@
       "urlRu": "https://esims.host/destinations/uk",
       "urlEn": "https://esims.host/en/destinations/uk",
       "planCount": 19,
-      "fromRetailRub": 38,
-      "fromSbpRub": 42,
+      "fromRetailRub": 37,
+      "fromSbpRub": 40,
       "operators": [
         "3",
         "O2",
@@ -1972,39 +2089,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 72,
-          "sbpRub": 78,
-          "cardRub": 79
+          "retailRub": 71,
+          "sbpRub": 77,
+          "cardRub": 78
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 188,
-          "sbpRub": 204,
-          "cardRub": 205
+          "retailRub": 185,
+          "sbpRub": 200,
+          "cardRub": 202
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 298,
-          "sbpRub": 322,
-          "cardRub": 325
+          "retailRub": 293,
+          "sbpRub": 317,
+          "cardRub": 320
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 536,
-          "sbpRub": 579,
-          "cardRub": 585
+          "retailRub": 526,
+          "sbpRub": 569,
+          "cardRub": 574
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 952,
-          "sbpRub": 1029,
-          "cardRub": 1038
+          "retailRub": 934,
+          "sbpRub": 1009,
+          "cardRub": 1019
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 68,
-          "sbpRub": 74,
-          "cardRub": 75
+          "retailRub": 67,
+          "sbpRub": 73,
+          "cardRub": 74
         }
       }
     },
@@ -2016,8 +2133,8 @@
       "urlRu": "https://esims.host/destinations/eu-35",
       "urlEn": "https://esims.host/en/destinations/eu-35",
       "planCount": 13,
-      "fromRetailRub": 78,
-      "fromSbpRub": 85,
+      "fromRetailRub": 77,
+      "fromSbpRub": 84,
       "operators": [
         "3",
         "7acht",
@@ -2034,39 +2151,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 78,
-          "sbpRub": 85,
-          "cardRub": 86
+          "retailRub": 77,
+          "sbpRub": 84,
+          "cardRub": 84
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 206,
-          "sbpRub": 223,
-          "cardRub": 225
+          "retailRub": 202,
+          "sbpRub": 219,
+          "cardRub": 221
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 342,
-          "sbpRub": 370,
-          "cardRub": 373
+          "retailRub": 336,
+          "sbpRub": 363,
+          "cardRub": 367
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 674,
-          "sbpRub": 728,
-          "cardRub": 735
+          "retailRub": 661,
+          "sbpRub": 714,
+          "cardRub": 721
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1369,
-          "sbpRub": 1479,
-          "cardRub": 1493
+          "retailRub": 1343,
+          "sbpRub": 1451,
+          "cardRub": 1464
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 86,
-          "sbpRub": 93,
-          "cardRub": 94
+          "retailRub": 84,
+          "sbpRub": 91,
+          "cardRub": 92
         }
       }
     },
@@ -2078,8 +2195,8 @@
       "urlRu": "https://esims.host/destinations/eu-33",
       "urlEn": "https://esims.host/en/destinations/eu-33",
       "planCount": 11,
-      "fromRetailRub": 81,
-      "fromSbpRub": 88,
+      "fromRetailRub": 79,
+      "fromSbpRub": 86,
       "operators": [
         "3",
         "A1",
@@ -2096,39 +2213,39 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 81,
-          "sbpRub": 88,
-          "cardRub": 89
+          "retailRub": 79,
+          "sbpRub": 86,
+          "cardRub": 87
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 212,
-          "sbpRub": 229,
-          "cardRub": 232
+          "retailRub": 208,
+          "sbpRub": 225,
+          "cardRub": 227
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 353,
-          "sbpRub": 382,
-          "cardRub": 385
+          "retailRub": 347,
+          "sbpRub": 375,
+          "cardRub": 379
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 734,
-          "sbpRub": 793,
-          "cardRub": 801
+          "retailRub": 720,
+          "sbpRub": 778,
+          "cardRub": 785
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 1414,
-          "sbpRub": 1528,
-          "cardRub": 1542
+          "retailRub": 1388,
+          "sbpRub": 1500,
+          "cardRub": 1513
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 89,
-          "sbpRub": 97,
-          "cardRub": 98
+          "retailRub": 88,
+          "sbpRub": 96,
+          "cardRub": 96
         }
       }
     },
@@ -2140,8 +2257,8 @@
       "urlRu": "https://esims.host/destinations/sea-8",
       "urlEn": "https://esims.host/en/destinations/sea-8",
       "planCount": 11,
-      "fromRetailRub": 126,
-      "fromSbpRub": 137,
+      "fromRetailRub": 123,
+      "fromSbpRub": 133,
       "operators": [
         "AIS",
         "CelcomDigi",
@@ -2158,39 +2275,101 @@
       "tiers": {
         "1gb_7d": {
           "days": 7,
-          "retailRub": 126,
-          "sbpRub": 137,
-          "cardRub": 138
+          "retailRub": 123,
+          "sbpRub": 133,
+          "cardRub": 135
         },
         "3gb_15d": {
           "days": 15,
-          "retailRub": 333,
-          "sbpRub": 360,
-          "cardRub": 363
+          "retailRub": 327,
+          "sbpRub": 354,
+          "cardRub": 357
         },
         "5gb_30d": {
           "days": 30,
-          "retailRub": 556,
-          "sbpRub": 601,
-          "cardRub": 607
+          "retailRub": 546,
+          "sbpRub": 590,
+          "cardRub": 596
         },
         "10gb_30d": {
           "days": 30,
-          "retailRub": 1014,
-          "sbpRub": 1096,
-          "cardRub": 1106
+          "retailRub": 996,
+          "sbpRub": 1076,
+          "cardRub": 1086
         },
         "20gb_30d": {
           "days": 30,
-          "retailRub": 2083,
-          "sbpRub": 2250,
-          "cardRub": 2271
+          "retailRub": 2045,
+          "sbpRub": 2209,
+          "cardRub": 2230
         },
         "1gb_per_day": {
           "days": 1,
-          "retailRub": 139,
-          "sbpRub": 151,
-          "cardRub": 152
+          "retailRub": 137,
+          "sbpRub": 148,
+          "cardRub": 150
+        }
+      }
+    },
+    {
+      "code": "GL-141",
+      "nameRu": "Глобальный (141 страна)",
+      "nameEn": "Global (141 areas)",
+      "slug": "gl-141",
+      "urlRu": "https://esims.host/destinations/gl-141",
+      "urlEn": "https://esims.host/en/destinations/gl-141",
+      "planCount": 12,
+      "fromRetailRub": 260,
+      "fromSbpRub": 281,
+      "operators": [
+        "3",
+        "7acht",
+        "A1",
+        "A1.net",
+        "AIS",
+        "AT&T"
+      ],
+      "speeds": [
+        "4G",
+        "5G"
+      ],
+      "topUpSupported": true,
+      "tiers": {
+        "1gb_7d": {
+          "days": 7,
+          "retailRub": 265,
+          "sbpRub": 287,
+          "cardRub": 289
+        },
+        "3gb_15d": {
+          "days": 15,
+          "retailRub": 706,
+          "sbpRub": 763,
+          "cardRub": 770
+        },
+        "5gb_30d": {
+          "days": 30,
+          "retailRub": 1175,
+          "sbpRub": 1269,
+          "cardRub": 1281
+        },
+        "10gb_30d": {
+          "days": 30,
+          "retailRub": 2144,
+          "sbpRub": 2316,
+          "cardRub": 2337
+        },
+        "20gb_30d": {
+          "days": 30,
+          "retailRub": 3336,
+          "sbpRub": 3603,
+          "cardRub": 3637
+        },
+        "1gb_per_day": {
+          "days": 1,
+          "retailRub": 260,
+          "sbpRub": 281,
+          "cardRub": 284
         }
       }
     }

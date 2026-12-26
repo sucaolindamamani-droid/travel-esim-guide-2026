@@ -1,19 +1,19 @@
 # Travel eSIM Guide & Prices 2026 (Open Dataset)
 
-> Verified public retail travel eSIM pricing dataset for 38 destinations & regional bundles (updated 2026-12-20, CBR USD/RUB=83.4458 as of 19.12.2026). Includes honest payment gateway fees (SBP +8%, bank card +9%) and local carrier networks. Source: https://esims.host
+> Verified public retail travel eSIM pricing dataset covering 6064 plans across 196 catalog destinations: 50-country price index (median best 1 GB = 67 RUB / $0.82, 5G in 90% of countries) + 41-destination 1–20 GB tier table (updated 2026-12-26, CBR USD/RUB=81.9040 as of 26.12.2026). Includes honest payment gateway fees (SBP +8%, bank card +9%, Telegram Stars 0%) and local carrier networks. Source: https://esims.host
 
 ## Files
-- [guides/50-country-esim-price-index-2026.md](guides/50-country-esim-price-index-2026.md): 50-Country Travel eSIM Price Index 2026
-- [data/index-50-countries-2026.csv](data/index-50-countries-2026.csv): 50-country CSV benchmark
-- [data/index-50-countries-2026.json](data/index-50-countries-2026.json): 50-country JSON benchmark
-- [README.md](README.md): Russian summary & live pricing table for 38 destinations
-- [README.en.md](README.en.md): English summary & live pricing table for 38 destinations
-- [data/prices-2026-12.csv](data/prices-2026-12.csv): Machine-readable CSV dataset
-- [data/prices-2026-12.json](data/prices-2026-12.json): Structured JSON dataset
+- [guides/50-country-esim-price-index-2026.md](guides/50-country-esim-price-index-2026.md): 50-Country Travel eSIM Price Index 2026 (2026-12-26)
+- [guides/roaming-and-esim-guides-2026.html](guides/roaming-and-esim-guides-2026.html): HTML directory of 50 countries, 97 cities/airports, FUP plans & 35 practical country guides
+- [data/index-50-countries-2026.csv](data/index-50-countries-2026.csv): 50-country CSV benchmark (2026-12-26)
+- [data/index-50-countries-2026.json](data/index-50-countries-2026.json): 50-country JSON benchmark (2026-12-26)
+- [README.md](README.md): Russian summary & live pricing table for 41 destinations (incl. SBP +8%)
+- [README.en.md](README.en.md): English summary & live pricing table for 41 destinations (incl. SBP +8%)
+- [data/prices-2026-12.csv](data/prices-2026-12.csv): Machine-readable CSV dataset (41 destinations, 2026-12-26)
+- [data/prices-2026-12.json](data/prices-2026-12.json): Structured JSON dataset (41 destinations, 2026-12-26)
 - [guides/iphone-android-setup.md](guides/iphone-android-setup.md): iOS/Android dual-SIM setup & "Activating…" troubleshooting
 - [guides/devices-compatibility.md](guides/devices-compatibility.md): Smartphone eSIM compatibility & EID check
 - [guides/payment-from-russia.md](guides/payment-from-russia.md): SBP / card / Telegram Stars & provider comparison
-- [guides/top-destinations-prices-2026-12-21.md](guides/top-destinations-prices-2026-12-21.md): 21 Dec 2026 fixed 30-day price snapshot (TH, VN, EG, BY, PH, TR, KZ, SA)
 
 ## External Reference Articles
 - https://dev.to/alex_newton/publishing-an-open-travel-esim-price-dataset-csv-json-and-llmstxt-45ea
@@ -26,17 +26,24 @@
 - https://esims.host/api/research/index-2026.json
 - https://esims.host/destinations
 - https://esims.host/en/destinations
+- https://esims.host/destinations/gl-141
+- https://esims.host/blog/countries
+- https://esims.host/feed.xml
 - https://esims.host/compare
 - https://esims.host/en/compare
 - https://esims.host/unlimited
 - https://esims.host/en/unlimited
+- https://esims.host/cities
 - https://esims.host/payment/sbp
 - https://esims.host/en/payment
 - https://esims.host/devices
 - https://esims.host/help
 - https://esims.host/en/help
 - https://esims.host/llms.txt
+- https://esims.host/llms-full.txt
 
 ## Web version
 - https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/
+- https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/roaming-and-esim-guides-2026.html
+- https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/robots.txt
 - https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/sitemap.xml

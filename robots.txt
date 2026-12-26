@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/sitemap.xml

@@ -1,39 +1,42 @@
 code,name_ru,name_en,from_retail_rub,from_sbp_rub,1gb_7d_sbp_rub,3gb_15d_sbp_rub,5gb_30d_sbp_rub,10gb_30d_sbp_rub,20gb_30d_sbp_rub,1gb_day_sbp_rub,topup_supported,speeds,operators,url_ru,url_en
-TH,Таиланд,Thailand,38,42,96,231,366,637,1191,110,yes,4G/5G,"AIS, DTAC, True Move, TrueMove H",https://esims.host/destinations/thailand,https://esims.host/en/destinations/thailand
-TR,Турция,Turkey,38,42,63,180,228,396,704,58,yes,5G,"Avea/Türk Telekom, Vodafone",https://esims.host/destinations/turkey,https://esims.host/en/destinations/turkey
-VN,Вьетнам,Vietnam,38,42,116,137,227,413,848,110,yes,4G/5G,"MobiFone, Viettel Mobile, Vinaphone",https://esims.host/destinations/vietnam,https://esims.host/en/destinations/vietnam
-EG,Египет,Egypt,38,42,177,488,745,1340,2299,197,yes,5G,Orange,https://esims.host/destinations/egypt,https://esims.host/en/destinations/egypt
-BY,Беларусь,Belarus,71,77,133,353,586,1071,2197,126,yes,5G,A1,https://esims.host/destinations/belarus,https://esims.host/en/destinations/belarus
-PH,Филиппины,Philippines,38,42,116,299,497,906,1786,102,yes,5G,"Globe, SMART",https://esims.host/destinations/philippines,https://esims.host/en/destinations/philippines
-AE,ОАЭ,UAE,38,42,238,633,1028,1542,2711,206,yes,5G,Du,https://esims.host/destinations/uae,https://esims.host/en/destinations/uae
-GE,Грузия,Georgia,68,74,117,336,518,1033,1936,127,yes,4G/5G,"Beeline, Geocell(Silknet), Magti",https://esims.host/destinations/georgia,https://esims.host/en/destinations/georgia
-KZ,Казахстан,Kazakhstan,38,42,105,279,465,847,1556,94,yes,4G,Beeline,https://esims.host/destinations/kazakhstan,https://esims.host/en/destinations/kazakhstan
-SA,Саудовская Аравия,Saudi Arabia,119,129,220,586,921,1556,2637,220,yes,5G,STC,https://esims.host/destinations/saudi-arabia,https://esims.host/en/destinations/saudi-arabia
-CN,Китай,China,38,42,96,258,401,792,1386,89,yes,5G,"China Mobile, China Telecom, China Unicom",https://esims.host/destinations/china,https://esims.host/en/destinations/china
-JP,Япония,Japan,38,42,96,231,366,637,1110,110,yes,5G,"KDDI/au, NTT docomo, Rakuten Mobile, SoftBank",https://esims.host/destinations/japan,https://esims.host/en/destinations/japan
-KR,Южная Корея,South Korea,38,42,96,231,366,637,1110,110,yes,5G,"LG Uplus, SKTelecom",https://esims.host/destinations/south-korea,https://esims.host/en/destinations/south-korea
-IN,Индия,India,52,57,164,434,722,1434,2496,145,yes,4G/5G,"AirTel, Jio",https://esims.host/destinations/india,https://esims.host/en/destinations/india
-ID,Индонезия,Indonesia,38,42,96,231,366,637,1110,101,yes,4G/5G,"Indosat, Telkomsel, XL",https://esims.host/destinations/indonesia,https://esims.host/en/destinations/indonesia
-MY,Малайзия,Malaysia,38,42,53,142,235,428,813,59,yes,5G,"CelcomDigi, Maxis, U Mobile",https://esims.host/destinations/malaysia,https://esims.host/en/destinations/malaysia
-SG,Сингапур,Singapore,38,42,75,197,327,637,840,69,yes,4G/5G,"M1, Starhub",https://esims.host/destinations/singapore,https://esims.host/en/destinations/singapore
-LK,Шри-Ланка,Sri Lanka,38,42,143,393,623,1069,2105,212,yes,4G,Hutch,https://esims.host/destinations/sri-lanka,https://esims.host/en/destinations/sri-lanka
-UZ,Узбекистан,Uzbekistan,38,42,96,251,393,789,1536,96,yes,5G,Beeline,https://esims.host/destinations/uzbekistan,https://esims.host/en/destinations/uzbekistan
-AM,Армения,Armenia,38,42,150,397,660,1206,2410,133,yes,5G,"Ucom, Vivacell",https://esims.host/destinations/armenia,https://esims.host/en/destinations/armenia
-AZ,Азербайджан,Azerbaijan,38,42,236,627,1044,1905,3494,223,yes,4G/5G,"Azercell, Bakcell",https://esims.host/destinations/azerbaijan,https://esims.host/en/destinations/azerbaijan
-IT,Италия,Italy,41,45,78,204,322,579,1029,74,yes,5G,"Iliad, TIM, Wind",https://esims.host/destinations/italy,https://esims.host/en/destinations/italy
-FR,Франция,France,38,42,96,231,366,637,1029,89,yes,5G,SFR,https://esims.host/destinations/france,https://esims.host/en/destinations/france
-ES,Испания,Spain,41,45,78,204,322,579,1029,74,yes,5G,"Movistar, Orange",https://esims.host/destinations/spain,https://esims.host/en/destinations/spain
-DE,Германия,Germany,41,45,78,204,322,579,1029,74,yes,5G,"O2, Vodafone",https://esims.host/destinations/germany,https://esims.host/en/destinations/germany
-GR,Греция,Greece,38,42,78,204,322,579,1280,74,yes,5G,"Vodafone, Wind",https://esims.host/destinations/greece,https://esims.host/en/destinations/greece
-CY,Кипр,Cyprus,41,45,78,204,322,579,1280,74,yes,5G,"Epic, Vodafone",https://esims.host/destinations/cyprus,https://esims.host/en/destinations/cyprus
-RS,Сербия,Serbia,41,45,117,310,518,944,1571,104,yes,5G,VIP,https://esims.host/destinations/serbia,https://esims.host/en/destinations/serbia
-ME,Черногория,Montenegro,63,69,129,312,488,894,1705,131,yes,5G,m:tel CG,https://esims.host/destinations/montenegro,https://esims.host/en/destinations/montenegro
-QA,Катар,Qatar,57,62,204,488,788,1436,2813,222,yes,5G,ooredoo,https://esims.host/destinations/qatar,https://esims.host/en/destinations/qatar
-OM,Оман,Oman,113,123,218,515,832,1579,3110,191,yes,5G,Omantel,https://esims.host/destinations/oman,https://esims.host/en/destinations/oman
-MA,Марокко,Morocco,38,42,161,429,680,1179,1961,164,yes,4G/5G,"IAM, Orange Morocco",https://esims.host/destinations/morocco,https://esims.host/en/destinations/morocco
-MV,Мальдивы,Maldives,735,794,894,2556,4293,7342,14082,794,yes,4G,Dhiraagu,https://esims.host/destinations/maldives,https://esims.host/en/destinations/maldives
-US,США,United States,38,42,105,272,438,818,1475,93,yes,5G,"AT&T, Verizon",https://esims.host/destinations/usa,https://esims.host/en/destinations/usa
-GB,Великобритания,United Kingdom,38,42,78,204,322,579,1029,74,yes,4G/5G,"3, O2, Vodafone",https://esims.host/destinations/uk,https://esims.host/en/destinations/uk
-EU-35,Европа (35 зон),Europe (35 areas),78,85,85,223,370,728,1479,93,yes,4G/5G,"3, 7acht, A1.net, Base, DNA, Eir",https://esims.host/destinations/eu-35,https://esims.host/en/destinations/eu-35
-EU-33,Европа (33 зоны),Europe (33 areas),81,88,88,229,382,793,1528,97,yes,4G/5G,"3, A1, Base, Digi.Mobil, Elisa, Epic",https://esims.host/destinations/eu-33,https://esims.host/en/destinations/eu-33
-SEA-8,Юго-Восточная Азия (8 зон),Southeast Asia (8 areas),126,137,137,360,601,1096,2250,151,yes,4G/5G,"AIS, CelcomDigi, Cellcard, DTAC, ETL(Best Telecom), Globe",https://esims.host/destinations/sea-8,https://esims.host/en/destinations/sea-8
+TH,Таиланд,Thailand,37,40,93,226,359,625,1169,107,yes,4G/5G,"AIS, DTAC, True Move, TrueMove H",https://esims.host/destinations/thailand,https://esims.host/en/destinations/thailand
+TR,Турция,Turkey,37,40,62,177,224,388,691,57,yes,5G,"Avea/Türk Telekom, Vodafone",https://esims.host/destinations/turkey,https://esims.host/en/destinations/turkey
+VN,Вьетнам,Vietnam,37,40,114,133,223,405,833,107,yes,4G/5G,"MobiFone, Viettel Mobile, Vinaphone",https://esims.host/destinations/vietnam,https://esims.host/en/destinations/vietnam
+EG,Египет,Egypt,37,40,173,479,731,1315,2257,194,yes,5G,Orange,https://esims.host/destinations/egypt,https://esims.host/en/destinations/egypt
+BY,Беларусь,Belarus,69,75,131,346,575,1050,2157,124,yes,5G,A1,https://esims.host/destinations/belarus,https://esims.host/en/destinations/belarus
+PH,Филиппины,Philippines,37,40,114,293,488,888,1752,101,yes,5G,"Globe, SMART",https://esims.host/destinations/philippines,https://esims.host/en/destinations/philippines
+AE,ОАЭ,UAE,37,40,233,621,1008,1514,2662,201,yes,5G,Du,https://esims.host/destinations/uae,https://esims.host/en/destinations/uae
+GE,Грузия,Georgia,67,73,115,330,508,1014,1900,125,yes,4G/5G,"Beeline, Geocell(Silknet), Magti",https://esims.host/destinations/georgia,https://esims.host/en/destinations/georgia
+KZ,Казахстан,Kazakhstan,37,40,103,275,456,832,1527,92,yes,4G,Beeline,https://esims.host/destinations/kazakhstan,https://esims.host/en/destinations/kazakhstan
+SA,Саудовская Аравия,Saudi Arabia,117,127,216,575,903,1527,2588,216,yes,5G,STC,https://esims.host/destinations/saudi-arabia,https://esims.host/en/destinations/saudi-arabia
+CN,Китай,China,37,40,93,253,394,777,1361,87,yes,5G,"China Mobile, China Telecom, China Unicom",https://esims.host/destinations/china,https://esims.host/en/destinations/china
+JP,Япония,Japan,37,40,93,226,359,625,1089,107,yes,5G,"KDDI/au, NTT docomo, Rakuten Mobile, SoftBank",https://esims.host/destinations/japan,https://esims.host/en/destinations/japan
+KR,Южная Корея,South Korea,37,40,93,226,359,625,1089,107,yes,5G,"LG Uplus, SKTelecom",https://esims.host/destinations/south-korea,https://esims.host/en/destinations/south-korea
+IN,Индия,India,51,56,160,426,708,1408,2450,143,yes,5G,AirTel,https://esims.host/destinations/india,https://esims.host/en/destinations/india
+ID,Индонезия,Indonesia,37,40,93,226,359,625,1089,99,yes,4G/5G,"Indosat, Telkomsel, XL",https://esims.host/destinations/indonesia,https://esims.host/en/destinations/indonesia
+MY,Малайзия,Malaysia,37,40,52,139,231,421,798,58,yes,5G,"CelcomDigi, Maxis, U Mobile",https://esims.host/destinations/malaysia,https://esims.host/en/destinations/malaysia
+SG,Сингапур,Singapore,37,40,74,194,321,625,823,67,yes,5G,"M1, StarHub",https://esims.host/destinations/singapore,https://esims.host/en/destinations/singapore
+LK,Шри-Ланка,Sri Lanka,37,40,140,386,612,1049,2067,208,yes,4G,Hutch,https://esims.host/destinations/sri-lanka,https://esims.host/en/destinations/sri-lanka
+UZ,Узбекистан,Uzbekistan,37,40,93,247,386,775,1508,93,yes,5G,Beeline,https://esims.host/destinations/uzbekistan,https://esims.host/en/destinations/uzbekistan
+AM,Армения,Armenia,37,40,147,389,648,1183,2366,131,yes,5G,"Ucom, Vivacell",https://esims.host/destinations/armenia,https://esims.host/en/destinations/armenia
+AZ,Азербайджан,Azerbaijan,37,40,232,615,1024,1869,3429,219,yes,4G/5G,"Azercell, Bakcell",https://esims.host/destinations/azerbaijan,https://esims.host/destinations/azerbaijan
+IT,Италия,Italy,40,44,77,200,317,569,1009,73,yes,5G,"Iliad, TIM, Wind",https://esims.host/destinations/italy,https://esims.host/en/destinations/italy
+FR,Франция,France,37,40,93,226,359,625,1009,87,yes,5G,SFR,https://esims.host/destinations/france,https://esims.host/en/destinations/france
+ES,Испания,Spain,40,44,77,200,317,569,1009,73,yes,5G,"Movistar, Orange",https://esims.host/destinations/spain,https://esims.host/en/destinations/spain
+DE,Германия,Germany,40,44,77,200,317,569,1009,73,yes,5G,"O2, Vodafone",https://esims.host/destinations/germany,https://esims.host/en/destinations/germany
+GR,Греция,Greece,37,40,77,200,317,569,1257,73,yes,5G,"Vodafone, Wind",https://esims.host/destinations/greece,https://esims.host/en/destinations/greece
+CY,Кипр,Cyprus,40,44,77,200,317,569,1257,73,yes,5G,"Epic, Vodafone",https://esims.host/destinations/cyprus,https://esims.host/en/destinations/cyprus
+RS,Сербия,Serbia,40,44,115,305,508,927,1542,102,yes,5G,VIP,https://esims.host/destinations/serbia,https://esims.host/en/destinations/serbia
+ME,Черногория,Montenegro,62,67,127,306,479,876,1672,128,yes,5G,m:tel CG,https://esims.host/destinations/montenegro,https://esims.host/en/destinations/montenegro
+QA,Катар,Qatar,56,61,200,479,774,1409,2761,218,yes,5G,ooredoo,https://esims.host/destinations/qatar,https://esims.host/en/destinations/qatar
+OM,Оман,Oman,111,120,213,505,817,1550,3053,186,yes,5G,Omantel,https://esims.host/destinations/oman,https://esims.host/destinations/oman
+MA,Марокко,Morocco,37,40,159,422,667,1157,1925,160,yes,4G/5G,"IAM, Orange Morocco",https://esims.host/destinations/morocco,https://esims.host/destinations/morocco
+ZA,ЮАР,South Africa,84,91,150,399,665,1211,2322,192,yes,3G/4G/5G,"Cell C, Telkom, Vodacom",https://esims.host/destinations/south-africa,https://esims.host/en/destinations/south-africa
+MU,Маврикий,Mauritius,158,171,244,648,1082,1972,3779,283,yes,4G/5G,"Emtel, my.t",https://esims.host/destinations/mauritius,https://esims.host/destinations/mauritius
+MV,Мальдивы,Maldives,722,780,876,2508,4214,7207,13821,780,yes,4G,Dhiraagu,https://esims.host/destinations/maldives,https://esims.host/en/destinations/maldives
+US,США,United States,37,40,103,266,429,803,1448,91,yes,5G,"AT&T, Verizon",https://esims.host/destinations/usa,https://esims.host/en/destinations/usa
+GB,Великобритания,United Kingdom,37,40,77,200,317,569,1009,73,yes,4G/5G,"3, O2, Vodafone",https://esims.host/destinations/uk,https://esims.host/en/destinations/uk
+EU-35,Европа (35 зон),Europe (35 areas),77,84,84,219,363,714,1451,91,yes,4G/5G,"3, 7acht, A1.net, Base, DNA, Eir",https://esims.host/destinations/eu-35,https://esims.host/en/destinations/eu-35
+EU-33,Европа (33 зоны),Europe (33 areas),79,86,86,225,375,778,1500,96,yes,4G/5G,"3, A1, Base, Digi.Mobil, Elisa, Epic",https://esims.host/destinations/eu-33,https://esims.host/en/destinations/eu-33
+SEA-8,Юго-Восточная Азия (8 зон),Southeast Asia (8 areas),123,133,133,354,590,1076,2209,148,yes,4G/5G,"AIS, CelcomDigi, Cellcard, DTAC, ETL(Best Telecom), Globe",https://esims.host/destinations/sea-8,https://esims.host/en/destinations/sea-8
+GL-141,Глобальный (141 страна),Global (141 areas),260,281,287,763,1269,2316,3603,281,yes,4G/5G,"3, 7acht, A1, A1.net, AIS, AT&T",https://esims.host/destinations/gl-141,https://esims.host/en/destinations/gl-141
