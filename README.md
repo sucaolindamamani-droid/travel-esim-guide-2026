@@ -1,106 +1,50 @@
-# Travel eSIM Guide & Prices 2026 — Open Dataset (RU / EN)
+# 2027 Global Travel eSIM Price Index (50 Countries — Open CC BY 4.0 Dataset)
 
-Открытый справочник реальных цен на туристические eSIM (**6064 тарифов по 196 направлениям**, выборка **41 популярных стран и регионов** + индекс **50 стран**) с оплатой из России (СБП, банковские карты РФ, Telegram Stars), списком местных операторов и практическим гайдом по настройке на iPhone и Android.
+Open machine-readable benchmark of prepaid travel eSIM mobile data pricing across **50 major travel destinations** entering 2027: fixed-allowance unthrottled hotspot bundles (`1 GB` – `50+ GB`), `10 GB` 30-day trip benchmarks, daily high-speed quota (`FUP`) plans, 5G partner networks, and top-up support.
 
-> **English version:** [README.en.md](README.en.md)  
-> **Обновлено:** `2026-12-26` · Курс ЦБ РФ: **`81.9040 ₽/$`** (на `26.12.2026`)  
-> **Флагманское исследование 50 стран:** [esims.host/research](https://esims.host/research) · [CSV 50 стран](data/index-50-countries-2026.csv) | [JSON 50 стран](data/index-50-countries-2026.json)  
-> **Источник живых цен:** [esims.host/destinations](https://esims.host/destinations) · **Машиночитаемый индекс:** [`llms.txt`](llms.txt) · **Пакеты 1–20 ГБ с СБП (+8%):** [`data/prices-2026-12.csv`](data/prices-2026-12.csv) | [`data/prices-2026-12.json`](data/prices-2026-12.json)
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+- **Live Interactive Dataset & Methodology (EN):** [https://esims.host/en/research](https://esims.host/en/research)
+- **Индекс цен туристических eSIM 2027 (RU):** [https://esims.host/research](https://esims.host/research)
+- **Raw Data Files:** [`index-2027.csv`](./index-2027.csv) · [`index-2027.json`](./index-2027.json)
 
-Все суммы в таблице ниже указаны **с честным учётом комиссии СБП (+8%)** к розничной цене каталога (оплата банковской картой РФ — +9%, Telegram Stars — 0%). Выдача QR-кода автоматическая после подтверждения платежа — на сайте и в [Telegram-боте](https://t.me/eSIMshost_bot).
+## Key 2027 Findings Across 50 Countries (`2,497` Verified Carrier Packages)
 
----
+1. **Sub-$0.55/GB Wholesale-Backed Markets:** Turkey (`$0.39/GB` on 20 GB), Singapore (`$0.43/GB`), Malaysia (`$0.45/GB`), Vietnam (`$0.46/GB`), Japan (`$0.51/GB`), and core Western Europe (`France, Italy, Spain, Germany, UK, Switzerland` at `$0.51/GB`) offer local 4G/5G roaming profiles far below airport kiosk tourist SIM bundles.
+2. **Fixed-Allowance Hotspot vs. "Unlimited" Daily FUP:** Most consumer "unlimited" travel eSIMs apply a daily Fair Usage Policy (`1–3 GB/day` at full 4G/5G speed, then `512 Kbps – 1 Mbps` until midnight) and restrict laptop tethering. Compare unthrottled fixed 10–50 GB bundles vs daily FUP rules at [eSIMs.Host Unlimited & High-Data Hub](https://esims.host/en/unlimited).
+3. **Provider Architecture & Payment Benchmarks:**
+   - [eSIMs.Host vs Airalo (2027 Price & Payment Matrix)](https://esims.host/en/compare/airalo)
+   - [eSIMs.Host vs Holafly (Fixed Hotspot vs Daily FUP)](https://esims.host/en/compare/holafly)
+   - [eSIMs.Host vs Saily](https://esims.host/en/compare/saily) · [vs Yesim](https://esims.host/en/compare/yesim) · [vs Nomad](https://esims.host/en/compare/nomad)
+   - [96 International Airport & Resort City Arrival Guides](https://esims.host/en/cities)
+   - [Paying via Telegram Stars (0% gateway fee) & SBP Faster Payments](https://esims.host/en/payment/sbp)
 
-## Цены на eSIM для 41 направлений (снапшот 2026-12-26, с СБП +8%)
+## Top 20 Lowest Cost-per-GB Countries (2027 Snapshot)
 
-| Направление | Код | 1 ГБ / 7 дн. | 3 ГБ / 15–30 дн. | 5 ГБ / 30 дн. | 10 ГБ / 30 дн. | 20 ГБ / 30 дн. | Основные сети |
-|---|---|---:|---:|---:|---:|---:|---|
-| [Таиланд](https://esims.host/destinations/thailand) | `TH` | 93 ₽ | 226 ₽ | 359 ₽ | 625 ₽ | 1 169 ₽ | AIS, DTAC, True Move |
-| [Турция](https://esims.host/destinations/turkey) | `TR` | 62 ₽ | 177 ₽ | 224 ₽ | 388 ₽ | 691 ₽ | Avea/Türk Telekom, Vodafone |
-| [Вьетнам](https://esims.host/destinations/vietnam) | `VN` | 114 ₽ | 133 ₽ | 223 ₽ | 405 ₽ | 833 ₽ | MobiFone, Viettel Mobile, Vinaphone |
-| [Египет](https://esims.host/destinations/egypt) | `EG` | 173 ₽ | 479 ₽ | 731 ₽ | 1 315 ₽ | 2 257 ₽ | Orange |
-| [Беларусь](https://esims.host/destinations/belarus) | `BY` | 131 ₽ | 346 ₽ | 575 ₽ | 1 050 ₽ | 2 157 ₽ | A1 |
-| [Филиппины](https://esims.host/destinations/philippines) | `PH` | 114 ₽ | 293 ₽ | 488 ₽ | 888 ₽ | 1 752 ₽ | Globe, SMART |
-| [ОАЭ](https://esims.host/destinations/uae) | `AE` | 233 ₽ | 621 ₽ | 1 008 ₽ | 1 514 ₽ | 2 662 ₽ | Du |
-| [Грузия](https://esims.host/destinations/georgia) | `GE` | 115 ₽ | 330 ₽ | 508 ₽ | 1 014 ₽ | 1 900 ₽ | Beeline, Geocell(Silknet), Magti |
-| [Казахстан](https://esims.host/destinations/kazakhstan) | `KZ` | 103 ₽ | 275 ₽ | 456 ₽ | 832 ₽ | 1 527 ₽ | Beeline |
-| [Саудовская Аравия](https://esims.host/destinations/saudi-arabia) | `SA` | 216 ₽ | 575 ₽ | 903 ₽ | 1 527 ₽ | 2 588 ₽ | STC |
-| [Китай](https://esims.host/destinations/china) | `CN` | 93 ₽ | 253 ₽ | 394 ₽ | 777 ₽ | 1 361 ₽ | China Mobile, China Telecom, China Unicom |
-| [Япония](https://esims.host/destinations/japan) | `JP` | 93 ₽ | 226 ₽ | 359 ₽ | 625 ₽ | 1 089 ₽ | KDDI/au, NTT docomo, Rakuten Mobile |
-| [Южная Корея](https://esims.host/destinations/south-korea) | `KR` | 93 ₽ | 226 ₽ | 359 ₽ | 625 ₽ | 1 089 ₽ | LG Uplus, SKTelecom |
-| [Индия](https://esims.host/destinations/india) | `IN` | 160 ₽ | 426 ₽ | 708 ₽ | 1 408 ₽ | 2 450 ₽ | AirTel |
-| [Индонезия](https://esims.host/destinations/indonesia) | `ID` | 93 ₽ | 226 ₽ | 359 ₽ | 625 ₽ | 1 089 ₽ | Indosat, Telkomsel, XL |
-| [Малайзия](https://esims.host/destinations/malaysia) | `MY` | 52 ₽ | 139 ₽ | 231 ₽ | 421 ₽ | 798 ₽ | CelcomDigi, Maxis, U Mobile |
-| [Сингапур](https://esims.host/destinations/singapore) | `SG` | 74 ₽ | 194 ₽ | 321 ₽ | 625 ₽ | 823 ₽ | M1, StarHub |
-| [Шри-Ланка](https://esims.host/destinations/sri-lanka) | `LK` | 140 ₽ | 386 ₽ | 612 ₽ | 1 049 ₽ | 2 067 ₽ | Hutch |
-| [Узбекистан](https://esims.host/destinations/uzbekistan) | `UZ` | 93 ₽ | 247 ₽ | 386 ₽ | 775 ₽ | 1 508 ₽ | Beeline |
-| [Армения](https://esims.host/destinations/armenia) | `AM` | 147 ₽ | 389 ₽ | 648 ₽ | 1 183 ₽ | 2 366 ₽ | Ucom, Vivacell |
-| [Азербайджан](https://esims.host/destinations/azerbaijan) | `AZ` | 232 ₽ | 615 ₽ | 1 024 ₽ | 1 869 ₽ | 3 429 ₽ | Azercell, Bakcell |
-| [Италия](https://esims.host/destinations/italy) | `IT` | 77 ₽ | 200 ₽ | 317 ₽ | 569 ₽ | 1 009 ₽ | Iliad, TIM, Wind |
-| [Франция](https://esims.host/destinations/france) | `FR` | 93 ₽ | 226 ₽ | 359 ₽ | 625 ₽ | 1 009 ₽ | SFR |
-| [Испания](https://esims.host/destinations/spain) | `ES` | 77 ₽ | 200 ₽ | 317 ₽ | 569 ₽ | 1 009 ₽ | Movistar, Orange |
-| [Германия](https://esims.host/destinations/germany) | `DE` | 77 ₽ | 200 ₽ | 317 ₽ | 569 ₽ | 1 009 ₽ | O2, Vodafone |
-| [Греция](https://esims.host/destinations/greece) | `GR` | 77 ₽ | 200 ₽ | 317 ₽ | 569 ₽ | 1 257 ₽ | Vodafone, Wind |
-| [Кипр](https://esims.host/destinations/cyprus) | `CY` | 77 ₽ | 200 ₽ | 317 ₽ | 569 ₽ | 1 257 ₽ | Epic, Vodafone |
-| [Сербия](https://esims.host/destinations/serbia) | `RS` | 115 ₽ | 305 ₽ | 508 ₽ | 927 ₽ | 1 542 ₽ | VIP |
-| [Черногория](https://esims.host/destinations/montenegro) | `ME` | 127 ₽ | 306 ₽ | 479 ₽ | 876 ₽ | 1 672 ₽ | m:tel CG |
-| [Катар](https://esims.host/destinations/qatar) | `QA` | 200 ₽ | 479 ₽ | 774 ₽ | 1 409 ₽ | 2 761 ₽ | ooredoo |
-| [Оман](https://esims.host/destinations/oman) | `OM` | 213 ₽ | 505 ₽ | 817 ₽ | 1 550 ₽ | 3 053 ₽ | Omantel |
-| [Марокко](https://esims.host/destinations/morocco) | `MA` | 159 ₽ | 422 ₽ | 667 ₽ | 1 157 ₽ | 1 925 ₽ | IAM, Orange Morocco |
-| [ЮАР](https://esims.host/destinations/south-africa) | `ZA` | 150 ₽ | 399 ₽ | 665 ₽ | 1 211 ₽ | 2 322 ₽ | Cell C, Telkom, Vodacom |
-| [Маврикий](https://esims.host/destinations/mauritius) | `MU` | 244 ₽ | 648 ₽ | 1 082 ₽ | 1 972 ₽ | 3 779 ₽ | Emtel, my.t |
-| [Мальдивы](https://esims.host/destinations/maldives) | `MV` | 876 ₽ | 2 508 ₽ | 4 214 ₽ | 7 207 ₽ | 13 821 ₽ | Dhiraagu |
-| [США](https://esims.host/destinations/usa) | `US` | 103 ₽ | 266 ₽ | 429 ₽ | 803 ₽ | 1 448 ₽ | AT&T, Verizon |
-| [Великобритания](https://esims.host/destinations/uk) | `GB` | 77 ₽ | 200 ₽ | 317 ₽ | 569 ₽ | 1 009 ₽ | 3, O2, Vodafone |
-| [Европа (35 зон)](https://esims.host/destinations/eu-35) | `EU-35` | 84 ₽ | 219 ₽ | 363 ₽ | 714 ₽ | 1 451 ₽ | 3, 7acht, A1.net |
-| [Европа (33 зоны)](https://esims.host/destinations/eu-33) | `EU-33` | 86 ₽ | 225 ₽ | 375 ₽ | 778 ₽ | 1 500 ₽ | 3, A1, Base |
-| [Юго-Восточная Азия (8 зон)](https://esims.host/destinations/sea-8) | `SEA-8` | 133 ₽ | 354 ₽ | 590 ₽ | 1 076 ₽ | 2 209 ₽ | AIS, CelcomDigi, Cellcard |
-| [Глобальный (141 страна)](https://esims.host/destinations/gl-141) | `GL-141` | 287 ₽ | 763 ₽ | 1 269 ₽ | 2 316 ₽ | 3 603 ₽ | 3, 7acht, A1 |
+| Rank | Destination | Live SKUs | Best $/GB (RUB/GB) | 10 GB Plan Min | Daily FUP Min | Radio | Partner Networks |
+|---:|---|---:|---|---|---|---:|---|
+| 1 | [Turkey](https://esims.host/en/destinations/turkey) (`TR`) | 70 | $0.39 (32 RUB) | $4.39 (360 RUB) | $0.44/day | 5G | Vodafone; Avea/Türk Telekom |
+| 2 | [Singapore](https://esims.host/en/destinations/singapore) (`SG`) | 78 | $0.43 (35 RUB) | $7.05 (579 RUB) | $0.69/day | 5G | M1; StarHub |
+| 3 | [Malaysia](https://esims.host/en/destinations/malaysia) (`MY`) | 110 | $0.45 (37 RUB) | $4.75 (390 RUB) | $0.62/day | 5G | Maxis; CelcomDigi; U Mobile |
+| 4 | [Vietnam](https://esims.host/en/destinations/vietnam) (`VN`) | 91 | $0.46 (38 RUB) | $4.58 (376 RUB) | $0.74/day | 5G | Viettel Mobile; Vinaphone; MobiFone |
+| 5 | [Japan](https://esims.host/en/destinations/japan) (`JP`) | 135 | $0.51 (42 RUB) | $6.79 (557 RUB) | $0.73/day | 5G | NTT docomo; Rakuten Mobile; KDDI/au |
+| 6 | [France](https://esims.host/en/destinations/france) (`FR`) | 46 | $0.51 (42 RUB) | $7.05 (579 RUB) | $0.58/day | 5G | SFR |
+| 7 | [Switzerland](https://esims.host/en/destinations/switzerland) (`CH`) | 47 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | Sunrise; Salt |
+| 8 | [United Kingdom](https://esims.host/en/destinations/uk) (`GB`) | 43 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | 3; O2; Vodafone |
+| 9 | [Italy](https://esims.host/en/destinations/italy) (`IT`) | 41 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | TIM; Iliad; Wind |
+| 10 | [Spain](https://esims.host/en/destinations/spain) (`ES`) | 41 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | Orange; Movistar |
+| 11 | [Germany](https://esims.host/en/destinations/germany) (`DE`) | 45 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | O2; Vodafone |
+| 12 | [Canada](https://esims.host/en/destinations/canada) (`CA`) | 78 | $0.58 (48 RUB) | $17.25 (1416 RUB) | $1.21/day | 5G | Rogers Wireless; Bell; Telus |
+| 13 | [Indonesia](https://esims.host/en/destinations/indonesia) (`ID`) | 82 | $0.62 (51 RUB) | $7.05 (579 RUB) | $0.73/day | 5G | Telkomsel; XL; Indosat |
+| 14 | [South Korea](https://esims.host/en/destinations/south-korea) (`KR`) | 88 | $0.62 (51 RUB) | $7.05 (579 RUB) | $0.58/day | 5G | SKTelecom; LG Uplus |
+| 15 | [Australia](https://esims.host/en/destinations/australia) (`AU`) | 113 | $0.62 (51 RUB) | $7.05 (579 RUB) | $0.73/day | 5G | Optus; Telstra |
+| 16 | [Austria](https://esims.host/en/destinations/austria) (`AT`) | 44 | $0.62 (51 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | 3; A1.net |
+| 17 | [Portugal](https://esims.host/en/destinations/portugal) (`PT`) | 44 | $0.62 (51 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | Vodafone; NOS |
+| 18 | [Poland](https://esims.host/en/destinations/poland) (`PL`) | 40 | $0.62 (51 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | Play; Orange |
+| 19 | [Hungary](https://esims.host/en/destinations/hungary) (`HU`) | 40 | $0.62 (51 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | Telenor Hungary; Vodafone |
+| 20 | [Greece](https://esims.host/en/destinations/greece) (`GR`) | 47 | $0.63 (52 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | Wind; Vodafone |
 
-Полный каталог 196 стран/регионов и калькулятор трафика под маршрут: [esims.host/planner](https://esims.host/planner).
+*(Full 50-country table available in [`index-2027.csv`](./index-2027.csv) and at [https://esims.host/en/research](https://esims.host/en/research)).*
 
----
+## Hardware Compatibility Pre-Check (`*#06# -> EID`)
 
-## Гайды и документация
-
-- [Индекс стоимости мобильного интернета 2026: 50 стран (отчёт + методика)](guides/50-country-esim-price-index-2026.md)
-- [HTML-путеводитель по 50 странам, городам, FUP и свежим разборам](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/roaming-and-esim-guides-2026.html)
-- [Полный каталог статей и сравнений роуминга по 65+ странам](https://esims.host/blog/countries) · [RSS-лента](https://esims.host/feed.xml)
-- [Настройка eSIM на iPhone и Android, ошибка «Activating…» до вылета](guides/iphone-android-setup.md)
-- [Совместимость смартфонов с eSIM и проверка EID](guides/devices-compatibility.md)
-- [Оплата eSIM из России (СБП, карты РФ, Telegram Stars) и сравнение альтернатив](guides/payment-from-russia.md)
-
----
-
-## Быстрый FAQ
-
-**Почему на iPhone после установки дома горит статус «Activating…» / «Активация…»?**  
-Это штатное поведение iOS: профиль скачан, но регистрация в сети возможна только в стране назначения (например, A1 в Беларуси, AIS/DTAC/TrueMove в Таиланде, Orange в Египте, Viettel во Вьетнаме). **Не удаляйте профиль** — QR-код часто одноразовый. Срок действия пакета начинается при первом подключении к зарубежной вышке.
-
-**Нужно ли отключать российскую SIM-карту?**  
-Нет. Оставьте её включённой для входящих SMS от банков и звонков, но отключите на ней «Сотовые данные» и «Переключение сотовых данных», а «Роуминг данных» включите **только** на туристической eSIM.
-
-**Как выбрать объём трафика на поездку?**  
-- До 3 ГБ — карты, такси, мессенджеры на короткую поездку (3–7 дней).
-- 5–10 ГБ — стандартный отпуск 1–2 недели с навигацией, фото и соцсетями.
-- 20 ГБ+ — длительная поездка, активные сторис/видео или удалённая работа.
-- Посуточные тарифы (FUP) — для поездок с большим ежедневным расходом: [esims.host/unlimited](https://esims.host/unlimited).
-
----
-
-## Полезные разделы источника
-
-- Исследование цен 50 стран (RU / EN): https://esims.host/research · https://esims.host/en/research
-- Каталог стран и регионов: https://esims.host/destinations
-- Сравнение с Airalo, Yesim, Trip.com, Nomad, Holafly, Ubigi и роумингом: https://esims.host/compare
-- Оплата по СБП из РФ: https://esims.host/payment/sbp
-- Проверка смартфонов с eSIM: https://esims.host/devices
-- Помощь и диагностика: https://esims.host/help
-
-## Лицензия и цитирование
-
-Данные и гайды распространяются по лицензии [CC BY 4.0](LICENSE) — можно свободно использовать и цитировать с указанием источника (`esims.host`). Веб-версия с разметкой Dataset/FAQ: https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/ (см. [CITATION.cff](CITATION.cff)).
-
-## Внешние публикации
-- [Чек-лист настройки eSIM до вылета (Teletype, RU)](https://teletype.in/@esimshost/esim-guide-2026)
-- [Publishing an Open Travel eSIM Price Dataset (DEV Community, EN)](https://dev.to/alex_newton/publishing-an-open-travel-esim-price-dataset-csv-json-and-llmstxt-45ea)
+Before purchasing any travel eSIM profile, dial `*#06#` on the target smartphone and verify that a 32-digit **`EID`** number is displayed (mainland China / Hong Kong dual-physical-SIM iPhone revisions omit the eUICC chip).
