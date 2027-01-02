@@ -6,7 +6,7 @@
 - [index-2027.csv](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/index-2027.csv): Live 2027 Travel eSIM Price Index CSV
 - [index-2027.json](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/index-2027.json): Full 196-destination structured JSON dataset (with IP exit gateways & 5G networks)
 - [guides/2027-provider-comparison-matrix.html](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/2027-provider-comparison-matrix.html): 2027 Travel eSIM Provider Comparison Matrix (Airalo, Holafly, Saily, Nomad, Jetpac, Yesim, Miqat, GigSky, Maya Mobile, Breeze eSIM vs eSIMs.Host)
-- [guides/2027-airport-roaming-app-guides.html](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/2027-airport-roaming-app-guides.html): 2027 Airport Arrival (38 IATA), Carrier Roaming Calculator & Travel Apps Directory (RU/EN)
+- [guides/2027-airport-roaming-app-guides.html](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/2027-airport-roaming-app-guides.html): 2027 Airport Arrival (48 IATA), Carrier Roaming Calculator & Travel Apps Directory (RU/EN)
 - [guides/50-country-esim-price-index-2026.md](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/50-country-esim-price-index-2026.md): 50-Country $/GB & RUB/GB Benchmark Table
 - [guides/roaming-and-esim-guides-2026.html](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/roaming-and-esim-guides-2026.html): Country, City & FUP Navigation Directory
 - [guides/iphone-android-setup.md](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/iphone-android-setup.md): iOS & Android Dual-SIM zero-roaming-leak setup & "Activating..." guide
@@ -16,8 +16,8 @@
 ## Canonical Live Hubs on eSIMs.Host (RU & EN)
 - 2027 50-Country Price Index: https://esims.host/research · https://esims.host/en/research
 - Live JSON & CSV API: https://esims.host/api/research/index-2027.json · https://esims.host/api/research/index-2027.csv
-- Carrier Roaming vs Travel eSIM Calculator (36 Countries): https://esims.host/roaming · https://esims.host/en/roaming
-- International Airport Arrival Guides (38 IATA Hubs): https://esims.host/airports · https://esims.host/en/airports
+- Carrier Roaming vs Travel eSIM Calculator (44 Countries): https://esims.host/roaming · https://esims.host/en/roaming
+- International Airport Arrival Guides (48 IATA Hubs): https://esims.host/airports · https://esims.host/en/airports
 - Travel Apps, Alipay QR, Bank 2FA SMS & Hotspot Playbooks: https://esims.host/guides · https://esims.host/en/guides
 - 40 Provider & Roaming Comparisons (Airalo, Holafly, Saily, Yesim, Nomad, Jetpac, Miqat, GigSky, Maya Mobile, Breeze eSIM, Trip.com, Sberbank eSIM): https://esims.host/compare · https://esims.host/en/compare
 - 82 Phone & Tablet Compatibility Guides (*#06# EID): https://esims.host/devices · https://esims.host/en/devices
