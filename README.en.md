@@ -7,7 +7,7 @@ Open dataset and practical guide comparing real travel eSIM retail prices across
 > **Flagship 50-Country Price Index:** [esims.host/en/research](https://esims.host/en/research) · [50-Country CSV](data/index-50-countries-2026.csv) | [50-Country JSON](data/index-50-countries-2026.json)  
 > **Live catalog source:** [esims.host/en/destinations](https://esims.host/en/destinations) · **AI index:** [`llms.txt`](llms.txt) · **1–20 GB tier datasets (incl. SBP +7%):** [`data/prices-2026-12.csv`](data/prices-2026-12.csv) | [`data/prices-2026-12.json`](data/prices-2026-12.json)
 
-Prices below include the **SBP payment gateway fee (+8%)** on top of catalog retail (bank cards add +8%, Telegram Stars 0%). QR codes are delivered automatically after payment confirmation on the website and in the [Telegram bot](https://t.me/eSIMshost_bot).
+Prices below are a **2026-12-26 snapshot** including the **SBP payment gateway fee (+7%)** on top of catalog retail (bank cards/MIR add +8%, Telegram Stars 0%). Live 2027 pricing: [`index-2027.csv`](index-2027.csv) · [`index-2027.json`](index-2027.json). QR codes are delivered automatically after payment confirmation on the website and in the [Telegram bot](https://t.me/eSIMshost_bot).
 
 ---
 
@@ -69,14 +69,17 @@ Browse all 196 destinations and the multi-country trip planner at [esims.host/en
 - [eSIM-compatible smartphones & EID check](guides/devices-compatibility.md)
 - [Payment methods & eSIM provider comparison (2026)](guides/payment-from-russia.md)
 
-## Key Links
+## 2027 Live Hubs & Key Links
 
-- 50-Country Price Study (EN / RU): https://esims.host/en/research · https://esims.host/research
-- EN catalog: https://esims.host/en/destinations
-- Compare vs Airalo, Yesim, Trip.com, Nomad, Holafly, Ubigi & roaming: https://esims.host/en/compare
-- Daily FUP & 10–50 GB plans: https://esims.host/en/unlimited
-- Payment options (SBP / cards / Stars): https://esims.host/en/payment
-- Help & troubleshooting: https://esims.host/en/help
+- **46-Provider Matrix (Airalo, Holafly, Saily, Nomad, Jetpac, aloSIM, Eskimo, ByteSIM, Firsty, Miqat, GigSky, Maya Mobile, Breeze eSIM):** [HTML Matrix](guides/2027-provider-comparison-matrix.html) · [EN](https://esims.host/en/compare) · [RU](https://esims.host/compare)
+- **48 IATA Airport Arrival Guides & 44 Roaming Calculators:** [HTML Directory](guides/2027-airport-roaming-app-guides.html) · [Airports EN](https://esims.host/en/airports) · [Roaming EN](https://esims.host/en/roaming)
+- **15 Travel App & Regulatory Playbooks (Turkey BTK/120d IMEI, Uzbekistan UZIMEI, Belarus Roaming, Alipay QR, Activating… Fix):** [EN](https://esims.host/en/guides) · [RU](https://esims.host/guides)
+- **82-Device Compatibility Directory (*#06# EID):** [EN](https://esims.host/en/devices) · [RU](https://esims.host/devices)
+- **50-Country Price Study (EN / RU):** https://esims.host/en/research · https://esims.host/research
+- **EN catalog:** https://esims.host/en/destinations
+- **Daily FUP & 10–50 GB plans:** https://esims.host/en/unlimited
+- **Payment options (Telegram Stars 0%, SBP +7%, MIR +8%):** https://esims.host/en/payment
+- **Help & troubleshooting:** https://esims.host/en/help
 
 ## License & Citation
 

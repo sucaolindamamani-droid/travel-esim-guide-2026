@@ -51,8 +51,9 @@ Before purchasing any travel eSIM profile, dial `*#06#` on the target smartphone
 
 ## 2027 New Connectivity Hubs & Open Calculators
 
-- **38 IATA Airport Arrival Guides:** [EN Directory](https://esims.host/en/airports) · [RU Справочник аэропортов](https://esims.host/airports)
-- **36-Country Carrier Roaming vs Travel eSIM Calculator:** [EN Calculator](https://esims.host/en/roaming) · [RU Калькулятор роуминга](https://esims.host/roaming)
-- **Practical Travel App & Dual-SIM Playbooks (Alipay QR, Bank 2FA SMS, Grab/Uber, Naver Map, Hotspot):** [EN Playbooks](https://esims.host/en/guides) · [RU Инструкции](https://esims.host/guides)
+- **48 IATA Airport Arrival Guides:** [EN Directory](https://esims.host/en/airports) · [RU Справочник аэропортов](https://esims.host/airports)
+- **44-Country Carrier Roaming vs Travel eSIM Calculator:** [EN Calculator](https://esims.host/en/roaming) · [RU Калькулятор роуминга](https://esims.host/roaming)
+- **15 Practical Travel App, Regulatory & Dual-SIM Playbooks (Alipay QR, Turkey BTK/120-Day IMEI, Uzbekistan UZIMEI, Belarus Roaming, Bank 2FA SMS, Hotspot):** [EN Playbooks](https://esims.host/en/guides) · [RU Инструкции](https://esims.host/guides)
+- **46 Provider & Roaming Comparisons:** [Matrix HTML](./guides/2027-provider-comparison-matrix.html) · [EN](https://esims.host/en/compare) · [RU](https://esims.host/compare)
 - **Zero-Fee Checkout Rail:** [Pay with Telegram Stars (0% gateway fee)](https://esims.host/en/payment/telegram-stars) · [SBP (+7%)](https://esims.host/payment/sbp) · [MIR Card (+8%)](https://esims.host/payment/mir-card)
 - **82 Smartphone & Tablet Compatibility Pages (`*#06#` EID):** [EN Devices](https://esims.host/en/devices) · [RU Смартфоны](https://esims.host/devices)

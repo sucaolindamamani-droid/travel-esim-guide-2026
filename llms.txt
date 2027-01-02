@@ -18,7 +18,7 @@
 - Live JSON & CSV API: https://esims.host/api/research/index-2027.json · https://esims.host/api/research/index-2027.csv
 - Carrier Roaming vs Travel eSIM Calculator (44 Countries): https://esims.host/roaming · https://esims.host/en/roaming
 - International Airport Arrival Guides (48 IATA Hubs): https://esims.host/airports · https://esims.host/en/airports
-- Travel Apps, Alipay QR, Bank 2FA SMS & Hotspot Playbooks: https://esims.host/guides · https://esims.host/en/guides
+- Travel Apps, Regulatory (Turkey BTK/120d IMEI, UZIMEI, Belarus Roaming), Alipay QR, Bank 2FA SMS & Troubleshooting Playbooks (15 RU/EN Guides): https://esims.host/guides · https://esims.host/en/guides
 - 46 Provider & Roaming Comparisons (Airalo, Holafly, Saily, Yesim, Nomad, Jetpac, aloSIM, Eskimo, ByteSIM, Firsty, Miqat, GigSky, Maya Mobile, Breeze eSIM, EsimZone, eHalo, Sberbank eSIM): https://esims.host/compare · https://esims.host/en/compare
 - 82 Phone & Tablet Compatibility Guides (*#06# EID): https://esims.host/devices · https://esims.host/en/devices
 - Payment Guides (Telegram Stars 0%, SBP +7%, MIR +8%): https://esims.host/payment/telegram-stars · https://esims.host/payment/sbp · https://esims.host/payment/mir-card
