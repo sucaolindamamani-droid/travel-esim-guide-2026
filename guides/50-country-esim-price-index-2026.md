@@ -2,7 +2,7 @@
 
 > **Каноническое интерактивное исследование (RU):** https://esims.host/research  
 > **English edition (EN):** https://esims.host/en/research  
-> **Живой API датасета:** [CSV](https://esims.host/api/research/index-2026.csv) · [JSON](https://esims.host/api/research/index-2026.json) · Лицензия: **CC BY 4.0**
+> **Живой API датасета:** [CSV](https://esims.host/api/research/index-2027.csv) · [JSON](https://esims.host/api/research/index-2027.json) · Лицензия: **CC BY 4.0**
 
 Сравнительный рейтинг **50 популярных туристических стран** из живого каталога (6064 пакетов по 196 направлениям, курс ЦБ РФ `81.9040 ₽/$` на `26.12.2026`, снапшот `2026-12-26`). В расчёт стоимости 1 ГБ включены только реальные фиксированные пакеты `1–100 ГБ` без синтетического умножения суточных тарифов с FUP.
 
@@ -23,7 +23,7 @@
 | 5 | [Япония](https://esims.host/destinations/japan) / [Japan](https://esims.host/en/destinations/japan) | `JP` | **42 ₽** ($0.51) | 30 ГБ · 10 дней | 37 ₽ | 556 ₽ | [59 ₽/дн.](https://esims.host/unlimited/japan) | NTT docomo, Rakuten Mobile, KDDI/au · `5G` |
 | 6 | [Франция](https://esims.host/destinations/france) / [France](https://esims.host/en/destinations/france) | `FR` | **42 ₽** ($0.51) | 50 ГБ · 30 дней | 37 ₽ | 578 ₽ | [48 ₽/дн.](https://esims.host/unlimited/france) | SFR · `5G` |
 | 7 | [Швейцария](https://esims.host/destinations/switzerland) / [Switzerland](https://esims.host/en/destinations/switzerland) | `CH` | **42 ₽** ($0.51) | 50 ГБ · 30 дней | 37 ₽ | 526 ₽ | 38 ₽/дн. | Sunrise, Salt · `5G` |
-| 8 | [Великобритания](https://esims.host/destinations/uk) / [United Kingdom](https://esims.host/en/destinations/uk) | `GB` | **42 ₽** ($0.51) | 50 ГБ · 30 дней | 37 ₽ | 526 ₽ | [38 ₽/дн.](https://esims.host/unlimited/uk) | 3, O2, Vodafone · `5G` |
+| 8 | [Великобритания](https://esims.host/destinations/united-kingdom) / [United Kingdom](https://esims.host/en/destinations/united-kingdom) | `GB` | **42 ₽** ($0.51) | 50 ГБ · 30 дней | 37 ₽ | 526 ₽ | [38 ₽/дн.](https://esims.host/unlimited/united-kingdom) | 3, O2, Vodafone · `5G` |
 | 9 | [Италия](https://esims.host/destinations/italy) / [Italy](https://esims.host/en/destinations/italy) | `IT` | **42 ₽** ($0.51) | 50 ГБ · 30 дней | 38 ₽ | 526 ₽ | [38 ₽/дн.](https://esims.host/unlimited/italy) | TIM, Iliad, Wind · `5G` |
 | 10 | [Испания](https://esims.host/destinations/spain) / [Spain](https://esims.host/en/destinations/spain) | `ES` | **42 ₽** ($0.51) | 50 ГБ · 30 дней | 38 ₽ | 526 ₽ | [38 ₽/дн.](https://esims.host/unlimited/spain) | Orange, Movistar · `5G` |
 | 11 | [Германия](https://esims.host/destinations/germany) / [Germany](https://esims.host/en/destinations/germany) | `DE` | **42 ₽** ($0.51) | 50 ГБ · 30 дней | 38 ₽ | 526 ₽ | [38 ₽/дн.](https://esims.host/unlimited/germany) | O2, Vodafone · `5G` |
@@ -41,7 +41,7 @@
 | 23 | [Чехия](https://esims.host/destinations/czechia) / [Czech Republic](https://esims.host/en/destinations/czechia) | `CZ` | **53 ₽** ($0.65) | 10 ГБ · 30 дней | 38 ₽ | 526 ₽ | 38 ₽/дн. | O2, Vodafone · `5G` |
 | 24 | [Таиланд](https://esims.host/destinations/thailand) / [Thailand](https://esims.host/en/destinations/thailand) | `TH` | **54 ₽** ($0.66) | 20 ГБ · 30 дней | 37 ₽ | 578 ₽ | [59 ₽/дн.](https://esims.host/unlimited/thailand) | TrueMove H, DTAC, AIS · `5G` |
 | 25 | [Китай](https://esims.host/destinations/china) / [China mainland](https://esims.host/en/destinations/china) | `CN` | **61 ₽** ($0.74) | 50 ГБ · 30 дней | 37 ₽ | 719 ₽ | [59 ₽/дн.](https://esims.host/unlimited/china) | China Mobile, China Unicom, China Telecom · `5G` |
-| 26 | [США](https://esims.host/destinations/usa) / [United States](https://esims.host/en/destinations/usa) | `US` | **67 ₽** ($0.82) | 20 ГБ · 30 дней | 37 ₽ | 743 ₽ | [54 ₽/дн.](https://esims.host/unlimited/usa) | Verizon, AT&T · `5G` |
+| 26 | [США](https://esims.host/destinations/united-states) / [United States](https://esims.host/en/destinations/united-states) | `US` | **67 ₽** ($0.82) | 20 ГБ · 30 дней | 37 ₽ | 743 ₽ | [54 ₽/дн.](https://esims.host/unlimited/united-states) | Verizon, AT&T · `5G` |
 | 27 | [Узбекистан](https://esims.host/destinations/uzbekistan) / [Uzbekistan](https://esims.host/en/destinations/uzbekistan) | `UZ` | **70 ₽** ($0.85) | 20 ГБ · 30 дней | 37 ₽ | 717 ₽ | [59 ₽/дн.](https://esims.host/unlimited/uzbekistan) | Beeline · `5G` |
 | 28 | [Казахстан](https://esims.host/destinations/kazakhstan) / [Kazakhstan](https://esims.host/en/destinations/kazakhstan) | `KZ` | **71 ₽** ($0.87) | 20 ГБ · 30 дней | 37 ₽ | 770 ₽ | [52 ₽/дн.](https://esims.host/unlimited/kazakhstan) | Beeline |
 | 29 | [Сербия](https://esims.host/destinations/serbia) / [Serbia](https://esims.host/en/destinations/serbia) | `RS` | **71 ₽** ($0.87) | 20 ГБ · 30 дней | 40 ₽ | 858 ₽ | [58 ₽/дн.](https://esims.host/unlimited/serbia) | VIP · `5G` |

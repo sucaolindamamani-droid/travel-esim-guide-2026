@@ -1,49 +1,26 @@
-# Travel eSIM Guide & Prices 2026 (Open Dataset)
+# 2027 Global Travel eSIM Price Index & Practical Guides (Open CC BY 4.0 Dataset)
 
-> Verified public retail travel eSIM pricing dataset covering 6064 plans across 196 catalog destinations: 50-country price index (median best 1 GB = 67 RUB / $0.82, 5G in 90% of countries) + 41-destination 1–20 GB tier table (updated 2026-12-26, CBR USD/RUB=81.9040 as of 26.12.2026). Includes honest payment gateway fees (SBP +8%, bank card +9%, Telegram Stars 0%) and local carrier networks. Source: https://esims.host
+> Verified public retail travel eSIM pricing dataset covering 6,000+ carrier plans across 196 destinations (updated 2027-01-02, CBR USD/RUB=82.00). Compares unthrottled fixed-GB hotspot bundles (1–50+ GB) against daily FUP plans and carrier roaming (~480–590 RUB/day). Transparent checkout fees: Telegram Stars (0% gateway fee), SBP Faster Payments (+7%), RUB/MIR bank cards (+8%). Primary live source: https://esims.host
 
-## Files
-- [guides/50-country-esim-price-index-2026.md](guides/50-country-esim-price-index-2026.md): 50-Country Travel eSIM Price Index 2026 (2026-12-26)
-- [guides/roaming-and-esim-guides-2026.html](guides/roaming-and-esim-guides-2026.html): HTML directory of 50 countries, 97 cities/airports, FUP plans & 35 practical country guides
-- [data/index-50-countries-2026.csv](data/index-50-countries-2026.csv): 50-country CSV benchmark (2026-12-26)
-- [data/index-50-countries-2026.json](data/index-50-countries-2026.json): 50-country JSON benchmark (2026-12-26)
-- [README.md](README.md): Russian summary & live pricing table for 41 destinations (incl. SBP +8%)
-- [README.en.md](README.en.md): English summary & live pricing table for 41 destinations (incl. SBP +8%)
-- [data/prices-2026-12.csv](data/prices-2026-12.csv): Machine-readable CSV dataset (41 destinations, 2026-12-26)
-- [data/prices-2026-12.json](data/prices-2026-12.json): Structured JSON dataset (41 destinations, 2026-12-26)
-- [guides/iphone-android-setup.md](guides/iphone-android-setup.md): iOS/Android dual-SIM setup & "Activating…" troubleshooting
-- [guides/devices-compatibility.md](guides/devices-compatibility.md): Smartphone eSIM compatibility & EID check
-- [guides/payment-from-russia.md](guides/payment-from-russia.md): SBP / card / Telegram Stars & provider comparison
+## Machine-Readable Data & Guides in This Repository
+- [index-2027.csv](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/index-2027.csv): Live 2027 Travel eSIM Price Index CSV
+- [index-2027.json](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/index-2027.json): Full 196-destination structured JSON dataset (with IP exit gateways & 5G networks)
+- [guides/2027-airport-roaming-app-guides.html](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/2027-airport-roaming-app-guides.html): 2027 Airport Arrival (38 IATA), Carrier Roaming Calculator & Travel Apps Directory (RU/EN)
+- [guides/50-country-esim-price-index-2026.md](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/50-country-esim-price-index-2026.md): 50-Country $/GB & RUB/GB Benchmark Table
+- [guides/roaming-and-esim-guides-2026.html](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/roaming-and-esim-guides-2026.html): Country, City & FUP Navigation Directory
+- [guides/iphone-android-setup.md](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/iphone-android-setup.md): iOS & Android Dual-SIM zero-roaming-leak setup & "Activating..." guide
+- [guides/devices-compatibility.md](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/devices-compatibility.md): 82 Smartphone Models eSIM Compatibility & *#06# EID Check
+- [guides/payment-from-russia.md](https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/payment-from-russia.md): Paying via SBP (+7%), MIR (+8%), and Telegram Stars (0%)
 
-## External Reference Articles
-- https://dev.to/alex_newton/publishing-an-open-travel-esim-price-dataset-csv-json-and-llmstxt-45ea
-- https://teletype.in/@esimshost/esim-guide-2026
-
-## Canonical Live Pages
-- https://esims.host/research
-- https://esims.host/en/research
-- https://esims.host/api/research/index-2026.csv
-- https://esims.host/api/research/index-2026.json
-- https://esims.host/destinations
-- https://esims.host/en/destinations
-- https://esims.host/destinations/gl-141
-- https://esims.host/blog/countries
-- https://esims.host/feed.xml
-- https://esims.host/compare
-- https://esims.host/en/compare
-- https://esims.host/unlimited
-- https://esims.host/en/unlimited
-- https://esims.host/cities
-- https://esims.host/payment/sbp
-- https://esims.host/en/payment
-- https://esims.host/devices
-- https://esims.host/help
-- https://esims.host/en/help
-- https://esims.host/llms.txt
-- https://esims.host/llms-full.txt
-
-## Web version
-- https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/
-- https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/guides/roaming-and-esim-guides-2026.html
-- https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/robots.txt
-- https://sucaolindamamani-droid.github.io/travel-esim-guide-2026/sitemap.xml
+## Canonical Live Hubs on eSIMs.Host (RU & EN)
+- 2027 50-Country Price Index: https://esims.host/research · https://esims.host/en/research
+- Live JSON & CSV API: https://esims.host/api/research/index-2027.json · https://esims.host/api/research/index-2027.csv
+- Carrier Roaming vs Travel eSIM Calculator (36 Countries): https://esims.host/roaming · https://esims.host/en/roaming
+- International Airport Arrival Guides (38 IATA Hubs): https://esims.host/airports · https://esims.host/en/airports
+- Travel Apps, Alipay QR, Bank 2FA SMS & Hotspot Playbooks: https://esims.host/guides · https://esims.host/en/guides
+- 32 Provider & Roaming Comparisons (Airalo, Holafly, Saily, Yesim, Trip.com, Sberbank eSIM): https://esims.host/compare · https://esims.host/en/compare
+- 82 Phone & Tablet Compatibility Guides (*#06# EID): https://esims.host/devices · https://esims.host/en/devices
+- Payment Guides (Telegram Stars 0%, SBP +7%, MIR +8%): https://esims.host/payment/telegram-stars · https://esims.host/payment/sbp · https://esims.host/payment/mir-card
+- Multi-Country Trip Data Planner: https://esims.host/planner · https://esims.host/en/planner
+- Travel Agencies & Creators B2B Program: https://esims.host/partners · https://esims.host/en/partners
+- Full AI Knowledge Indices: https://esims.host/llms.txt · https://esims.host/llms-full.txt

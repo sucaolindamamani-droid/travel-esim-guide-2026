@@ -5,13 +5,13 @@ Open dataset and practical guide comparing real travel eSIM retail prices across
 > **Русская версия:** [README.md](README.md)  
 > **Updated:** `2026-12-26` · CBR USD/RUB FX rate: **`81.9040`** (date `26.12.2026`)  
 > **Flagship 50-Country Price Index:** [esims.host/en/research](https://esims.host/en/research) · [50-Country CSV](data/index-50-countries-2026.csv) | [50-Country JSON](data/index-50-countries-2026.json)  
-> **Live catalog source:** [esims.host/en/destinations](https://esims.host/en/destinations) · **AI index:** [`llms.txt`](llms.txt) · **1–20 GB tier datasets (incl. SBP +8%):** [`data/prices-2026-12.csv`](data/prices-2026-12.csv) | [`data/prices-2026-12.json`](data/prices-2026-12.json)
+> **Live catalog source:** [esims.host/en/destinations](https://esims.host/en/destinations) · **AI index:** [`llms.txt`](llms.txt) · **1–20 GB tier datasets (incl. SBP +7%):** [`data/prices-2026-12.csv`](data/prices-2026-12.csv) | [`data/prices-2026-12.json`](data/prices-2026-12.json)
 
-Prices below include the **SBP payment gateway fee (+8%)** on top of catalog retail (bank cards add +9%, Telegram Stars 0%). QR codes are delivered automatically after payment confirmation on the website and in the [Telegram bot](https://t.me/eSIMshost_bot).
+Prices below include the **SBP payment gateway fee (+8%)** on top of catalog retail (bank cards add +8%, Telegram Stars 0%). QR codes are delivered automatically after payment confirmation on the website and in the [Telegram bot](https://t.me/eSIMshost_bot).
 
 ---
 
-## Travel eSIM Prices for 41 Destinations (snapshot 2026-12-26, incl. SBP +8%)
+## Travel eSIM Prices for 41 Destinations (snapshot 2026-12-26, incl. SBP +7%)
 
 | Destination | Code | 1 GB / 7d | 3 GB / 15–30d | 5 GB / 30d | 10 GB / 30d | 20 GB / 30d | Local Networks |
 |---|---|---:|---:|---:|---:|---:|---|
@@ -50,8 +50,8 @@ Prices below include the **SBP payment gateway fee (+8%)** on top of catalog ret
 | [South Africa](https://esims.host/en/destinations/south-africa) | `ZA` | 150 RUB | 399 RUB | 665 RUB | 1 211 RUB | 2 322 RUB | Cell C, Telkom, Vodacom |
 | [Mauritius](https://esims.host/destinations/mauritius) | `MU` | 244 RUB | 648 RUB | 1 082 RUB | 1 972 RUB | 3 779 RUB | Emtel, my.t |
 | [Maldives](https://esims.host/en/destinations/maldives) | `MV` | 876 RUB | 2 508 RUB | 4 214 RUB | 7 207 RUB | 13 821 RUB | Dhiraagu |
-| [United States](https://esims.host/en/destinations/usa) | `US` | 103 RUB | 266 RUB | 429 RUB | 803 RUB | 1 448 RUB | AT&T, Verizon |
-| [United Kingdom](https://esims.host/en/destinations/uk) | `GB` | 77 RUB | 200 RUB | 317 RUB | 569 RUB | 1 009 RUB | 3, O2, Vodafone |
+| [United States](https://esims.host/en/destinations/united-states) | `US` | 103 RUB | 266 RUB | 429 RUB | 803 RUB | 1 448 RUB | AT&T, Verizon |
+| [United Kingdom](https://esims.host/en/destinations/united-kingdom) | `GB` | 77 RUB | 200 RUB | 317 RUB | 569 RUB | 1 009 RUB | 3, O2, Vodafone |
 | [Europe (35 areas)](https://esims.host/en/destinations/eu-35) | `EU-35` | 84 RUB | 219 RUB | 363 RUB | 714 RUB | 1 451 RUB | 3, 7acht, A1.net |
 | [Europe (33 areas)](https://esims.host/en/destinations/eu-33) | `EU-33` | 86 RUB | 225 RUB | 375 RUB | 778 RUB | 1 500 RUB | 3, A1, Base |
 | [Southeast Asia (8 areas)](https://esims.host/en/destinations/sea-8) | `SEA-8` | 133 RUB | 354 RUB | 590 RUB | 1 076 RUB | 2 209 RUB | AIS, CelcomDigi, Cellcard |

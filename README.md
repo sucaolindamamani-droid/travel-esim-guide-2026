@@ -29,7 +29,7 @@ Open machine-readable benchmark of prepaid travel eSIM mobile data pricing acros
 | 5 | [Japan](https://esims.host/en/destinations/japan) (`JP`) | 135 | $0.51 (42 RUB) | $6.79 (557 RUB) | $0.73/day | 5G | NTT docomo; Rakuten Mobile; KDDI/au |
 | 6 | [France](https://esims.host/en/destinations/france) (`FR`) | 46 | $0.51 (42 RUB) | $7.05 (579 RUB) | $0.58/day | 5G | SFR |
 | 7 | [Switzerland](https://esims.host/en/destinations/switzerland) (`CH`) | 47 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | Sunrise; Salt |
-| 8 | [United Kingdom](https://esims.host/en/destinations/uk) (`GB`) | 43 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | 3; O2; Vodafone |
+| 8 | [United Kingdom](https://esims.host/en/destinations/united-kingdom) (`GB`) | 43 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | 3; O2; Vodafone |
 | 9 | [Italy](https://esims.host/en/destinations/italy) (`IT`) | 41 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | TIM; Iliad; Wind |
 | 10 | [Spain](https://esims.host/en/destinations/spain) (`ES`) | 41 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | Orange; Movistar |
 | 11 | [Germany](https://esims.host/en/destinations/germany) (`DE`) | 45 | $0.51 (42 RUB) | $6.42 (527 RUB) | $0.46/day | 5G | O2; Vodafone |
@@ -48,3 +48,11 @@ Open machine-readable benchmark of prepaid travel eSIM mobile data pricing acros
 ## Hardware Compatibility Pre-Check (`*#06# -> EID`)
 
 Before purchasing any travel eSIM profile, dial `*#06#` on the target smartphone and verify that a 32-digit **`EID`** number is displayed (mainland China / Hong Kong dual-physical-SIM iPhone revisions omit the eUICC chip).
+
+## 2027 New Connectivity Hubs & Open Calculators
+
+- **38 IATA Airport Arrival Guides:** [EN Directory](https://esims.host/en/airports) · [RU Справочник аэропортов](https://esims.host/airports)
+- **36-Country Carrier Roaming vs Travel eSIM Calculator:** [EN Calculator](https://esims.host/en/roaming) · [RU Калькулятор роуминга](https://esims.host/roaming)
+- **Practical Travel App & Dual-SIM Playbooks (Alipay QR, Bank 2FA SMS, Grab/Uber, Naver Map, Hotspot):** [EN Playbooks](https://esims.host/en/guides) · [RU Инструкции](https://esims.host/guides)
+- **Zero-Fee Checkout Rail:** [Pay with Telegram Stars (0% gateway fee)](https://esims.host/en/payment/telegram-stars) · [SBP (+7%)](https://esims.host/payment/sbp) · [MIR Card (+8%)](https://esims.host/payment/mir-card)
+- **82 Smartphone & Tablet Compatibility Pages (`*#06#` EID):** [EN Devices](https://esims.host/en/devices) · [RU Смартфоны](https://esims.host/devices)
